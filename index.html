@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111419">
+<title>Эфир • Прямые трансляции</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(1440px,93%);background:#101216;color:#fafafa;font:16px/1.45 system-ui,sans-serif;--accent:#bcf46f;--muted:#a9afb9;--line:#30353d;color-scheme:dark}
+header,.bar,.title,.tools,.row{display:flex;align-items:center;gap:12px}
+header{height:92px;border-bottom:1px solid var(--line);margin-bottom:30px}
+.logo{margin-right:auto;display:flex;align-items:center;font-size:26px;font-weight:800;letter-spacing:-1px;gap:11px}
+.logo i{width:7px;height:20px;background:var(--accent);box-shadow:10px -6px var(--accent),20px 0 var(--accent);transform:skew(-12deg);margin:7px 21px 0 2px}
+button,input,select,a{font:inherit;color:inherit;background:#1e2128;border:1px solid var(--line);padding:11px 15px;border-radius:8px;cursor:pointer;text-decoration:none}
+button:hover,a:hover{background:#353b45}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+header a,#start{background:var(--accent);color:#15210a;font-weight:650;border:0}header a:hover,#start:hover{background:#defbb5}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,31%,425px);gap:32px}
+.screen{position:relative;aspect-ratio:16/9;background:#020304;border-radius:14px;overflow:hidden}
+video{width:100%;height:100%;display:block}
+#cover{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:19px;background:radial-gradient(ellipse at 108% -40%,#91c740 0%,transparent 55%),radial-gradient(ellipse at -15% 130%,#3761bd,transparent 58%),#121a26}
+#cover:before{content:'';position:absolute;inset:-50%;background:repeating-radial-gradient(ellipse 42% 33% at 75% 53%,transparent 0 12px,#e6fffa26 13px,transparent 14px);transform:rotate(-25deg);pointer-events:none}
+#cover[hidden]{display:none}#splash{font-size:clamp(23px,4vw,62px);font-weight:770;letter-spacing:-.04em;text-align:center;line-height:1.12;text-wrap:balance;max-width:90%;z-index:1}
+#start{padding:14px 23px;z-index:1}.title{margin-top:22px;justify-content:space-between}
+h1,h2,p{margin:0}h1{font-size:clamp(21px,2.4vw,34px);line-height:1.2;letter-spacing:-.04em}
+#category,#count,#msg,footer,.num{color:var(--muted)}#category{font-size:14px;margin-bottom:6px}
+#msg{margin-top:14px;font-size:15px}#msg.live{color:var(--accent)}
+.bar{justify-content:space-between;margin-bottom:16px}h2{font-size:21px}.tools{margin-bottom:12px;gap:8px}
+input{width:46%;cursor:text}select{width:54%;min-width:0}input,select{padding:11px 9px;font-size:15px}
+#list{overflow:auto;max-height:calc(100dvh - 274px);min-height:220px;scrollbar-color:#48505d transparent;padding:4px}
+.row{width:100%;border:0;background:transparent;text-align:left;padding:13px 10px;font-weight:550;gap:16px}
+.num{font:14px ui-monospace,monospace}.row[aria-current=true]{background:#263320;color:var(--accent)}.row[aria-current=true] .num{color:inherit}.row[aria-current=true]:after{content:'◀';margin-left:auto;font-size:12px}
+footer{padding:21px 0;border-top:1px solid var(--line);margin-top:24px;font-size:14px}footer a{color:inherit;background:none;padding:0;border:0;text-decoration:underline}
+@media(max-width:850px){header{height:70px;margin-bottom:15px;gap:6px}header button,header a{font-size:13px;padding:9px}.logo{font-size:21px}main{display:block}.title{margin-top:13px}aside{margin-top:24px}.bar{margin-bottom:10px}#list{max-height:52dvh}.row{padding:12px 8px}#cover{gap:12px}#start{padding:10px 14px}.screen{border-radius:8px}#category{margin:0}#msg{margin-top:8px}#link{font-size:13px;padding:8px;white-space:nowrap}}
+@media(max-width:400px){.logo i{display:none}header button,header a{padding:8px 6px}}
+</style>
+<script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.13/dist/hls.min.js"></script>
+</head>
+<body>
+<header><div class="logo"><i></i>Эфир</div><button id="copy">Ссылка M3U</button><a download href="playlist.m3u">Скачать M3U</a></header>
+<main>
+<section>
+<div class="screen">
+<video id="video" playsinline controls aria-label="Прямой эфир"></video>
+<div id="cover"><div id="splash">Эфир</div><button id="start" disabled>▶ &nbsp; Смотреть</button></div>
+</div>
+<div class="title"><div><p id="category"></p><h1 id="name">Открываем список…</h1></div><button id="link" disabled>Ссылка на эфир</button></div>
+<p role="status" id="msg"></p>
+</section>
+<aside>
+<div class="bar"><h2>Каналы</h2><span id="count"></span></div>
+<div class="tools"><input type="search" id="q" placeholder="Поиск" aria-label="Поиск канала"><select id="group" aria-label="Категория"><option value="">Все категории</option></select></div>
+<div id="list"></div>
+</aside>
+</main>
+<footer>Если эфир недоступен в браузере, добавьте ссылку M3U в IPTV-плеер. Доступность зависит от региона и вещателя. &nbsp; <a href="https://github.com/SargeRyz/iptv">GitHub</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+const video=$('video'),list=$('list'),statusLine=$('msg');
+const source='https://raw.githubusercontent.com/SargeRyz/iptv/main/playlist.m3u';
+let channels=[],current,hls,timer,run=0;
+function message(s,live=false){statusLine.textContent=s;statusLine.classList.toggle('live',live)}
+function select(c){
+ current=c;
+ $('category').textContent=c.group;
+ $('splash').textContent=$('name').textContent=c.name;
+ $('start').disabled=$('link').disabled=false;
+ for(const b of list.querySelectorAll('button'))b.setAttribute('aria-current',String(+b.value===c.n));
+}
+function play(c){
+ const session=++run;
+ clearTimeout(timer);
+ video.onerror=video.onplaying=video.onpause=null;
+ if(hls){hls.destroy();hls=null}
+ video.pause();video.removeAttribute('src');video.load();
+ select(c);$('cover').hidden=true;message('Подключаемся…');
+ function fail(){
+  if(run!==session)return;
+  run++;clearTimeout(timer);video.onplaying=video.onerror=video.onpause=null;
+  if(hls){hls.destroy();hls=null}
+  video.pause();video.removeAttribute('src');video.load();
+  $('cover').hidden=false;$('start').textContent='Повторить';
+  message('Эфир не открылся. Попробуйте ещё раз или скопируйте ссылку для VLC.');
+ }
+ video.onplaying=()=>{clearTimeout(timer);message('●  В эфире  ·  '+video.videoHeight+'p',true)};
+ video.onpause=()=>{if(video.readyState>=2)message('Пауза')};
+ video.onerror=fail;
+ timer=setTimeout(fail,25000);
+ if(video.canPlayType('application/vnd.apple.mpegurl'))video.src=c.url;
+ else if(window.Hls&&Hls.isSupported()){
+  hls=new Hls({maxBufferLength:18});
+  hls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)fail()});
+  hls.loadSource(c.url);hls.attachMedia(video);
+ }else return fail();
+ video.play().catch(e=>{
+  if(run!==session)return;
+  if(e.name==='NotAllowedError'){clearTimeout(timer);message('Нажмите ▶ на панели видео.')}
+  else if(e.name!=='AbortError')fail();
+ });
+}
+const norm=s=>s.toLowerCase().replaceAll('ё','е').trim();
+function show(){
+ const group=$('group').value,q=norm($('q').value);
+ const visible=channels.filter(c=>(!group||c.group===group)&&norm(c.name).includes(q));
+ $('count').textContent=visible.length+' из '+channels.length;
+ list.replaceChildren();list.scrollTop=0;
+ if(!visible.length)list.textContent='Каналы не найдены';
+ for(const c of visible){
+  const b=document.createElement('button'),num=document.createElement('span');
+  b.value=c.n;b.className='row';num.className='num';num.textContent=String(c.n).padStart(2,'0');
+  b.append(num,c.name);b.setAttribute('aria-current',String(c===current));
+  b.onclick=()=>play(c);list.append(b);
+ }
+}
+list.onkeydown=e=>{
+ if(!['ArrowDown','ArrowUp'].includes(e.key))return;
+ e.preventDefault();(e.key==='ArrowDown'?e.target.nextElementSibling:e.target.previousElementSibling)?.focus();
+};
+async function copy(b,url,label){
+ try{await navigator.clipboard.writeText(url);b.textContent='Скопировано';setTimeout(()=>b.textContent=label,1800)}
+ catch{prompt('Скопируйте ссылку',url)}
+}
+$('copy').onclick=()=>copy($('copy'),source,'Ссылка M3U');
+$('link').onclick=()=>copy($('link'),current.url,'Ссылка на эфир');
+$('start').onclick=()=>play(current);
+$('q').oninput=$('group').onchange=show;
+async function load(){
+ for(const url of ['playlist.m3u',source]){
+  try{
+   const res=await fetch(url,{cache:'no-cache'});
+   if(!res.ok)continue;
+   const lines=(await res.text()).split(/\r?\n/);
+   for(const [i,line] of lines.entries()){
+    if(!line.startsWith('#EXTINF:')||!lines[i+1]?.startsWith('https://'))continue;
+    channels.push({n:channels.length+1,name:line.slice(line.indexOf(',')+1),group:line.match(/group-title="([^"]+)"/)?.[1]||'Другие',url:lines[i+1].trim()});
+   }
+   if(channels.length)break;
+  }catch{}
+ }
+ if(!channels.length){$('name').textContent='Список недоступен';message('Обновите страницу или откройте ссылку M3U в плеере.');return}
+ for(const g of new Set(channels.map(c=>c.group)))$('group').add(new Option(g,g));
+ select(channels[0]);show();
+}
+load();
+</script></body></html>
