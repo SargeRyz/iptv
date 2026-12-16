@@ -1,0 +1,37 @@
+name: IPTV
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/iptv.yml', 'catalogue.txt', 'check.cjs', 'guide.py']
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: iptv-main
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - name: Проверить эфиры и телегид
+        run: node check.cjs
+      - name: Проверить файлы и сохранить
+        run: |
+          node verify.cjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- playlist.m3u backup.m3u badges/ status.json guide.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Обновить эфиры и телегид"
+            git push origin HEAD:main
+          fi
+      - name: Обновить GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent

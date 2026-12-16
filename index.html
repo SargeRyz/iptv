@@ -32,19 +32,28 @@ input{width:46%;cursor:text}select{width:54%;min-width:0}input,select{padding:11
 footer{padding:21px 0;border-top:1px solid var(--line);margin-top:24px;font-size:14px}footer a{color:inherit;background:none;padding:0;border:0;text-decoration:underline}
 @media(max-width:850px){header{height:70px;margin-bottom:15px;gap:6px}header button,header a{font-size:13px;padding:9px}.logo{font-size:21px}main{display:block}.title{margin-top:13px}aside{margin-top:24px}.bar{margin-bottom:10px}#list{max-height:52dvh}.row{padding:12px 8px}#cover{gap:12px}#start{padding:10px 14px}.screen{border-radius:8px}#category{margin:0}#msg{margin-top:8px}#link{font-size:13px;padding:8px;white-space:nowrap}}
 @media(max-width:400px){.logo i{display:none}header button,header a{padding:8px 6px}}
+
+#guide{margin-top:16px;display:grid;gap:7px;font-size:15px}
+#guide:empty{display:none}
+#guide div{display:flex;align-items:baseline;gap:12px}
+#guide time{font-variant-numeric:tabular-nums;color:var(--accent)}
+#guide div+div,#guide div+div time{color:var(--muted)}
+.row img{background:#242935;border-radius:4px;padding:2px}
+.row{gap:11px}
+@media(max-width:600px){#guide{font-size:14px}.row{font-size:15px}}
 </style>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.13/dist/hls.min.js"></script>
 </head>
 <body>
-<header><div class="logo"><i></i>Эфир</div><button id="copy">Ссылка M3U</button><a download href="playlist.m3u">Скачать M3U</a></header>
+<header><div class="logo"><i></i>Эфир</div><button id="copy">Ссылка M3U</button><a href="https://github.com/SargeRyz/iptv/raw/refs/heads/main/playlist.m3u">Скачать M3U</a></header>
 <main>
 <section>
 <div class="screen">
-<video id="video" playsinline controls aria-label="Прямой эфир"></video>
+<video data-efir="v2" id="video" playsinline controls aria-label="Прямой эфир"></video>
 <div id="cover"><div id="splash">Эфир</div><button id="start" disabled>▶ &nbsp; Смотреть</button></div>
 </div>
 <div class="title"><div><p id="category"></p><h1 id="name">Открываем список…</h1></div><button id="link" disabled>Ссылка на эфир</button></div>
-<p role="status" id="msg"></p>
+<p role="status" id="msg"></p><div id="guide" aria-label="Сейчас и далее"></div>
 </section>
 <aside>
 <div class="bar"><h2>Каналы</h2><span id="count"></span></div>
@@ -57,39 +66,59 @@ footer{padding:21px 0;border-top:1px solid var(--line);margin-top:24px;font-size
 const $=id=>document.getElementById(id);
 const video=$('video'),list=$('list'),statusLine=$('msg');
 const source='https://raw.githubusercontent.com/SargeRyz/iptv/main/playlist.m3u';
-let channels=[],current,hls,timer,run=0;
+let channels=[],current,hls,timer,run=0,schedule={};
+function guide(){
+ const box=$('guide');box.replaceChildren();
+ if(!current)return;
+ const now=Date.now()/1000,items=schedule[current.id]||[];
+ const pos=items.findIndex(([a,b])=>a<=now&&now<b);
+ if(pos<0)return;
+ for(const [a,b,title] of items.slice(pos,pos+2)){
+  const line=document.createElement('div'),clock=document.createElement('time');
+  clock.textContent=new Date(a*1000).toLocaleTimeString('ru-RU',{hour:'2-digit',minute:'2-digit'});
+  line.append(clock,title);box.append(line);
+ }
+}
+async function loadGuide(){
+ for(const url of [new URL('guide.json',source),'guide.json']){
+  try{const res=await fetch(url,{cache:'no-cache'});if(res.ok){schedule=await res.json();guide();return}}catch{}
+ }
+}
+loadGuide();setInterval(guide,30000);setInterval(loadGuide,3600000);
+
 function message(s,live=false){statusLine.textContent=s;statusLine.classList.toggle('live',live)}
 function select(c){
- current=c;
+ current=c;guide();
  $('category').textContent=c.group;
  $('splash').textContent=$('name').textContent=c.name;
  $('start').disabled=$('link').disabled=false;
  for(const b of list.querySelectorAll('button'))b.setAttribute('aria-current',String(+b.value===c.n));
 }
-function play(c){
+function play(c,index=0){
+ const streams=[c.url,...(c.backup||[])],stream=streams[index];
  const session=++run;
  clearTimeout(timer);
  video.onerror=video.onplaying=video.onpause=null;
  if(hls){hls.destroy();hls=null}
  video.pause();video.removeAttribute('src');video.load();
- select(c);$('cover').hidden=true;message('Подключаемся…');
+ select(c);$('link').onclick=()=>copy($('link'),stream,'Ссылка на эфир');$('cover').hidden=true;message(index?'Пробуем резерв '+index+'…':'Подключаемся…');
  function fail(){
   if(run!==session)return;
-  run++;clearTimeout(timer);video.onplaying=video.onerror=video.onpause=null;
+  run++;clearTimeout(timer);if(streams[index+1])return play(c,index+1);video.onplaying=video.onerror=video.onpause=null;
   if(hls){hls.destroy();hls=null}
   video.pause();video.removeAttribute('src');video.load();
   $('cover').hidden=false;$('start').textContent='Повторить';
   message('Эфир не открылся в этом браузере. Попробуйте Safari или скопируйте ссылку на эфир для VLC.');
  }
- video.onplaying=()=>{clearTimeout(timer);message('●  В эфире  ·  '+video.videoHeight+'p',true)};
+ video.onplaying=()=>{clearTimeout(timer);message((index?'●  Резерв '+index+'  ·  ':'●  В эфире  ·  ')+video.videoHeight+'p',true)};
  video.onpause=()=>{if(video.readyState>=2)message('Пауза')};
  video.onerror=fail;
- timer=setTimeout(fail,25000);
- if(video.canPlayType('application/vnd.apple.mpegurl'))video.src=c.url;
+ timer=setTimeout(fail,streams[index+1]?11000:23000);
+ if(video.canPlayType('application/vnd.apple.mpegurl'))video.src=stream;
  else if(window.Hls&&Hls.isSupported()){
   hls=new Hls({maxBufferLength:18});
   hls.on(Hls.Events.ERROR,(_,data)=>{if(data.fatal)fail()});
-  hls.loadSource(c.url);hls.attachMedia(video);
+  hls.loadSource(stream);hls.attachMedia(video);
  }else return fail();
  video.play().catch(e=>{
   if(run!==session)return;
@@ -107,7 +136,7 @@ function show(){
  for(const c of visible){
   const b=document.createElement('button'),num=document.createElement('span');
   b.value=c.n;b.className='row';num.className='num';num.textContent=String(c.n).padStart(2,'0');
-  b.append(num,c.name);b.setAttribute('aria-current',String(c===current));
+  b.append(num);if(c.logo){const icon=new Image();icon.loading='lazy';icon.alt='';icon.width=38;icon.height=30;icon.style.objectFit='contain';icon.onerror=()=>icon.remove();icon.src=c.logo.replace('https://raw.githubusercontent.com/SargeRyz/iptv/main/badges/','badges/');b.append(icon)}b.append(c.name);b.setAttribute('aria-current',String(c===current));
   b.onclick=()=>play(c);list.append(b);
  }
 }
@@ -124,14 +153,14 @@ $('link').onclick=()=>copy($('link'),current.url,'Ссылка на эфир');
 $('start').onclick=()=>play(current);
 $('q').oninput=$('group').onchange=show;
 async function load(){
- for(const url of ['playlist.m3u',source]){
+ for(const url of [source,'playlist.m3u']){
   try{
    const res=await fetch(url,{cache:'no-cache'});
    if(!res.ok)continue;
    const lines=(await res.text()).split(/\r?\n/);
    for(const [i,line] of lines.entries()){
     if(!line.startsWith('#EXTINF:')||!lines[i+1]?.startsWith('https://'))continue;
-    channels.push({n:channels.length+1,name:line.slice(line.indexOf(',')+1),group:line.match(/group-title="([^"]+)"/)?.[1]||'Другие',url:lines[i+1].trim()});
+    channels.push({id:line.match(/tvg-id="([^"]+)"/)?.[1],n:channels.length+1,name:line.slice(line.indexOf(',')+1),group:line.match(/group-title="([^"]+)"/)?.[1]||'Другие',url:lines[i+1].trim(),backup:(line.match(/x-backup="([^"]*)"/)?.[1]||'').split('|').filter(x=>x.startsWith('https://')),logo:line.match(/tvg-logo="(https:\/\/[^"]+)"/)?.[1]});
    }
    if(channels.length)break;
   }catch{}

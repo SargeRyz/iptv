@@ -1,0 +1,26 @@
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const read=f=>fs.readFileSync(f,'utf8');
+const status=JSON.parse(read('status.json')),guide=JSON.parse(read('guide.json'));
+const catalogue=new Map(read('catalogue.txt').trim().split('\n').map(l=>{const r=l.split('|');return [r[0],r.slice(5)]}));
+const names=new Set(),urls=new Set(),ids=new Set(),reserve=new Set();
+for(const name of ['playlist.m3u','backup.m3u']){
+ const [header,...lines]=read(name).trim().split('\n');
+ assert(header.startsWith('#EXTM3U url-tvg="https://iptvx.one/EPG_LITE"'));assert.equal(lines.length%2,0);
+ for(let i=0;i<lines.length;i+=2){
+  const tag=lines[i],url=lines[i+1];
+  const attrs=Object.fromEntries([...tag.matchAll(/([\w-]+)="([^"]*)"/g)].map(m=>[m[1],m[2]]));
+  const title=attrs['tvg-name'];
+  assert(tag.startsWith('#EXTINF:-1 '));assert(attrs['tvg-id']&&title&&attrs['group-title']);
+  assert(attrs['tvg-logo'].startsWith('https://'));assert(catalogue.get(title)?.includes(url),title);
+  assert(!urls.has(url));urls.add(url);
+  if(name==='playlist.m3u'){
+   assert(!names.has(title));names.add(title);
+   assert(!ids.has(attrs['tvg-id']),title);ids.add(attrs['tvg-id']);
+   for(const u of (attrs['x-backup']||'').split('|').filter(Boolean)){assert(catalogue.get(title).includes(u));reserve.add(u)}
+  }else assert(reserve.delete(url));
+ }
+}
+assert.equal(reserve.size,0);assert(names.size>=72&&names.size<=300);assert.equal(names.size,status.channels);
+assert(Object.keys(guide).length>10);
+new Function(read('lampa.js'));new Function(read('index.html').split('<script>').pop().split('</script>')[0]);
+console.log(names.size,'каналов,',urls.size-names.size,'запасных адресов,',Object.keys(guide).length,'программ');
