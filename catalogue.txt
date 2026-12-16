@@ -296,13 +296,13 @@ Weathernews|13||Weathernews.jp||https://rch01e-alive-hls.akamaized.net/38fb45b25
 NHK World-Japan|14||NHKWorldJapan.jp||https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8|https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8|https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 ABC News|14||ABCNews.au||https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 ticker News|14||tickerNews.au||https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
-Africanews English|14||AfricanewsEnglish.fr||https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
-Euronews English|14||EuronewsEnglish.fr||https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
+Africanews English|14||AfricanewsEnglish.fr|https://i.imgur.com/5UxU4zc.png|https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+Euronews English|14||EuronewsEnglish.fr|https://i.imgur.com/8t9mdg9.png|https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 Euronews French|14||EuronewsFrench.fr||https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
 Euronews German|14||EuronewsGerman.fr||https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 Euronews Italian|14||EuronewsItalian.fr||https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
 Euronews Portuguese|14||EuronewsPortuguese.fr||https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
-Euronews Spanish|14||EuronewsSpanish.fr||https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
+Euronews Spanish|14||EuronewsSpanish.fr|https://i.imgur.com/8t9mdg9.png|https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 DW|14||DW.de||https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
 TRT World|14||TRTWorld.tr||https://tv-trtworld.medya.trt.com.tr/master.m3u8
 CGTN|14||CGTN.cn||https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8|https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8

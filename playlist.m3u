@@ -513,9 +513,9 @@ https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 #EXTINF:-1 tvg-chno="257" tvg-id="efir-tickernews" tvg-name="ticker News" tvg-logo="https://i.imgur.com/z7M0QxV.png" group-title="Мир • Новости" x-backup="",ticker News
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
-#EXTINF:-1 tvg-chno="258" tvg-id="efir-africanewsenglish" tvg-name="Africanews English" tvg-logo="https://a.jsrdn.com/hls/22886/africanews/extras/1080_logo.png" group-title="Мир • Новости" x-backup="",Africanews English
+#EXTINF:-1 tvg-chno="258" tvg-id="efir-africanewsenglish" tvg-name="Africanews English" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="Мир • Новости" x-backup="",Africanews English
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
-#EXTINF:-1 tvg-chno="259" tvg-id="efir-euronewsenglish" tvg-name="Euronews English" tvg-logo="https://a.jsrdn.com/hls/22886/euronews/extras/1080_logo.png" group-title="Мир • Новости" x-backup="",Euronews English
+#EXTINF:-1 tvg-chno="259" tvg-id="efir-euronewsenglish" tvg-name="Euronews English" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews English
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 #EXTINF:-1 tvg-chno="260" tvg-id="efir-euronewsfrench" tvg-name="Euronews French" tvg-logo="https://i.imgur.com/5A0Wnrv.png" group-title="Мир • Новости" x-backup="",Euronews French
 https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
@@ -525,7 +525,7 @@ https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
 #EXTINF:-1 tvg-chno="263" tvg-id="efir-euronewsportuguese" tvg-name="Euronews Portuguese" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews Portuguese
 https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
-#EXTINF:-1 tvg-chno="264" tvg-id="efir-euronewsspanish" tvg-name="Euronews Spanish" tvg-logo="https://a.jsrdn.com/hls/22886/euronews-spa/extras/1080_logo.png" group-title="Мир • Новости" x-backup="",Euronews Spanish
+#EXTINF:-1 tvg-chno="264" tvg-id="efir-euronewsspanish" tvg-name="Euronews Spanish" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews Spanish
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 #EXTINF:-1 tvg-chno="265" tvg-id="efir-dw" tvg-name="DW" tvg-logo="https://i.imgur.com/MNKkgfa.png" group-title="Мир • Новости" x-backup="",DW
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
