@@ -26,7 +26,18 @@ for(const name of ['web.m3u','backup.m3u']){
   }else assert(reserve.delete(url));
  }
 }
-assert.equal(reserve.size,0);assert(names.size>=72&&names.size<=300);assert.equal(names.size,status.channels);
+assert.equal(reserve.size,0);assert(names.size>=72&&names.size<=catalogue.size);assert.equal(names.size,status.channels);
+const [header,...lines]=main.trim().split('\n');
+const nature=[header];
+let count=0;
+for(const group of ['Природа и наука','Природа и наука • EN']){
+ const start=count;
+ for(let i=0;i<lines.length;i+=2){
+  if(lines[i].includes('group-title="'+group+'"'))nature.push(lines[i].replace(/tvg-chno="\d+"/,'tvg-chno="'+(++count)+'"'),lines[i+1]);
+ }
+ assert(count>start,'Нет каналов в группе '+group);
+}
+assert.equal(read('nature.m3u'),nature.join('\n')+'\n');
 assert(Object.keys(guide).length>10);
 new Function(read('lampa.js'));new Function(read('index.html').split('<script>').pop().split('</script>')[0]);
 console.log(names.size,'каналов,',urls.size-names.size,'запасных адресов,',Object.keys(guide).length,'программ');

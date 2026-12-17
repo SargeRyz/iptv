@@ -119,7 +119,7 @@ https://cdn.ntv.ru/vitrina/index.m3u8
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-chno="60" tvg-id="muzhskoy" tvg-name="Мужской" tvg-logo="https://abc.doas.top/picons/muzhskoy.png" group-title="Познавательные и шоу",Мужской
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
-#EXTINF:-1 tvg-chno="61" tvg-id="nasha-tema" tvg-name="Наша тема" tvg-logo="https://abc.doas.top/picons/nasha-tema.png" group-title="Познавательные и шоу",Наша тема
+#EXTINF:-1 tvg-chno="61" tvg-id="nasha-tema" tvg-name="Наша тема" tvg-logo="https://abc.doas.top/picons/nasha-tema.png" group-title="Природа и наука",Наша тема
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 tvg-chno="62" tvg-id="nadezhda" tvg-name="Надежда" tvg-logo="https://abc.doas.top/picons/nadezhda.png" group-title="Познавательные и шоу",Надежда
 https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
@@ -213,7 +213,7 @@ https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist
 https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-chno="107" tvg-id="shayantv" tvg-name="Шаян ТВ" tvg-logo="https://abc.doas.top/picons/shayantv.png" group-title="Детям",Шаян ТВ
 https://shayan.bonus-tv.ru/cdn/shayan/index.m3u8
-#EXTINF:-1 tvg-chno="108" tvg-id="neizvestnaya-rosia" tvg-name="Неизвестная Россия" tvg-logo="https://abc.doas.top/picons/neizvestnaya-rosia.png" group-title="Познавательные и шоу",Неизвестная Россия
+#EXTINF:-1 tvg-chno="108" tvg-id="neizvestnaya-rosia" tvg-name="Неизвестная Россия" tvg-logo="https://abc.doas.top/picons/neizvestnaya-rosia.png" group-title="Природа и наука",Неизвестная Россия
 https://cdn.ntv.ru/unknown_russia/playlist.m3u8
 #EXTINF:-1 tvg-chno="109" tvg-id="ntv-pravo" tvg-name="НТВ Право" tvg-logo="https://abc.doas.top/picons/ntv-pravo.png" group-title="Познавательные и шоу",НТВ Право
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
@@ -231,7 +231,7 @@ https://cdn-dvr.ntv.ru/Super/tracks-v1a1/rewind-240.ts.m3u8
 https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/index.m3u8
 #EXTINF:-1 tvg-chno="116" tvg-id="kongresstv" tvg-name="Конгресс ТВ" tvg-logo="https://abc.doas.top/picons/kongresstv.png" group-title="Познавательные и шоу",Конгресс ТВ
 https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8
-#EXTINF:-1 tvg-chno="117" tvg-id="neizvestnaya-planeta" tvg-name="Неизвестная планета" tvg-logo="https://abc.doas.top/picons/neizvestnaya-planeta.png" group-title="Познавательные и шоу",Неизвестная планета
+#EXTINF:-1 tvg-chno="117" tvg-id="neizvestnaya-planeta" tvg-name="Неизвестная планета" tvg-logo="https://abc.doas.top/picons/neizvestnaya-planeta.png" group-title="Природа и наука",Неизвестная планета
 https://stitch.teletarget.ru/peerstv/terra/index.m3u8
 #EXTINF:-1 tvg-chno="118" tvg-id="prnk-tv" tvg-name="ПРНК" tvg-logo="https://abc.doas.top/picons/prnk-tv.png" group-title="Познавательные и шоу",ПРНК
 https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
@@ -243,9 +243,9 @@ https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 https://api.alpaca.t62a.com/hls/9110/index.m3u8
 #EXTINF:-1 tvg-chno="122" tvg-id="foodman-club" tvg-name="Joy Cook" tvg-logo="https://abc.doas.top/picons/foodman-club.png" group-title="Познавательные и шоу",Joy Cook
 https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
-#EXTINF:-1 tvg-chno="123" tvg-id="bolshaya-azia" tvg-name="Большая Азия" tvg-logo="https://abc.doas.top/picons/bolshaya-azia.png" group-title="Познавательные и шоу",Большая Азия
+#EXTINF:-1 tvg-chno="123" tvg-id="bolshaya-azia" tvg-name="Большая Азия" tvg-logo="https://abc.doas.top/picons/bolshaya-azia.png" group-title="Природа и наука",Большая Азия
 https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="124" tvg-id="rtd-ru" tvg-name="RT Д" tvg-logo="https://abc.doas.top/picons/rtd-ru.png" group-title="Познавательные и шоу",RT Д
+#EXTINF:-1 tvg-chno="124" tvg-id="rtd-ru" tvg-name="RT Д" tvg-logo="https://abc.doas.top/picons/rtd-ru.png" group-title="Природа и наука",RT Д
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-chno="125" tvg-id="the-explorers" tvg-name="The Explorers" tvg-logo="https://abc.doas.top/picons/the-explorers.png" group-title="Познавательные и шоу",The Explorers
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
@@ -557,3 +557,83 @@ http://178.134.1.158:8081/nauka/index.m3u8
 http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-chno="279" tvg-id="oxota-i-rybalka" tvg-name="Охота и рыбалка" tvg-logo="https://abc.doas.top/picons/oxota-i-rybalka.png" group-title="Природа и наука",Охота и рыбалка
 http://178.134.1.158:8081/oxotaribalka/index.m3u8
+#EXTINF:-1 tvg-chno="280" tvg-id="moya-planeta" tvg-name="Моя Планета" tvg-logo="https://abc.doas.top/picons/moya-planeta.png" group-title="Природа и наука",Моя Планета
+https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+#EXTINF:-1 tvg-chno="281" tvg-id="texno-24" tvg-name="Т24" tvg-logo="https://abc.doas.top/picons/texno-24.png" group-title="Природа и наука",Т24
+http://178.134.1.158:8081/t24/index.m3u8
+#EXTINF:-1 tvg-chno="282" tvg-id="doktor" tvg-name="Доктор" tvg-logo="https://abc.doas.top/picons/doktor.png" group-title="Природа и наука",Доктор
+http://178.134.1.158:8081/doktor/index.m3u8
+#EXTINF:-1 tvg-chno="283" tvg-id="avto24" tvg-name="Авто 24" tvg-logo="https://abc.doas.top/picons/avto24.png" group-title="Природа и наука",Авто 24
+https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:-1 tvg-chno="284" tvg-id="bobior" tvg-name="Бобёр" tvg-logo="https://abc.doas.top/picons/bobior.png" group-title="Природа и наука",Бобёр
+https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
+#EXTINF:-1 tvg-chno="285" tvg-id="zhivi-aktivno" tvg-name="Живи активно" tvg-logo="https://abc.doas.top/picons/zhivi-aktivno.png" group-title="Природа и наука",Живи активно
+https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+#EXTINF:-1 tvg-chno="286" tvg-id="uspex" tvg-name="Успех" tvg-logo="https://abc.doas.top/picons/uspex.png" group-title="Природа и наука",Успех
+https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
+#EXTINF:-1 tvg-chno="287" tvg-id="zagorodnaya-zhizn" tvg-name="Загородная жизнь" tvg-logo="https://abc.doas.top/picons/zagorodnaya-zhizn.png" group-title="Природа и наука",Загородная жизнь
+https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
+#EXTINF:-1 tvg-chno="288" tvg-id="mosfilm" tvg-name="Мосфильм. Золотая коллекция" tvg-logo="https://abc.doas.top/picons/mosfilm.png" group-title="Кино и сериалы",Мосфильм. Золотая коллекция
+http://178.134.1.158:8081/mosfilm/index.m3u8
+#EXTINF:-1 tvg-chno="289" tvg-id="kinoxit" tvg-name="Кинохит" tvg-logo="https://abc.doas.top/picons/kinoxit.png" group-title="Кино и сериалы",Кинохит
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+#EXTINF:-1 tvg-chno="290" tvg-id="amedia-hit" tvg-name="Amedia Hit HD" tvg-logo="https://abc.doas.top/picons/amedia-hit.png" group-title="Кино и сериалы",Amedia Hit HD
+https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+#EXTINF:-1 tvg-chno="291" tvg-id="vip-comedy" tvg-name="viju+ Comedy HD" tvg-logo="https://abc.doas.top/picons/vip-comedy.png" group-title="Кино и сериалы",viju+ Comedy HD
+https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+#EXTINF:-1 tvg-chno="292" tvg-id="vip-megahit" tvg-name="viju+ Megahit HD" tvg-logo="https://abc.doas.top/picons/vip-megahit.png" group-title="Кино и сериалы",viju+ Megahit HD
+https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+#EXTINF:-1 tvg-chno="293" tvg-id="russky-detektiv" tvg-name="Русский детектив" tvg-logo="https://abc.doas.top/picons/russky-detektiv.png" group-title="Кино и сериалы",Русский детектив
+https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1 tvg-chno="294" tvg-id="tvxxi" tvg-name="ТВ21" tvg-logo="https://abc.doas.top/picons/tvxxi.png" group-title="Кино и сериалы",ТВ21
+http://178.134.1.158:8081/TVXXI/index.m3u8
+#EXTINF:-1 tvg-chno="295" tvg-id="evrokino" tvg-name="Еврокино" tvg-logo="https://abc.doas.top/picons/evrokino.png" group-title="Кино и сериалы",Еврокино
+http://178.134.1.158:8081/eurokino/index.m3u8
+#EXTINF:-1 tvg-chno="296" tvg-id="tv1000" tvg-name="viju TV1000" tvg-logo="https://abc.doas.top/picons/tv1000.png" group-title="Кино и сериалы",viju TV1000
+http://178.134.1.158:8081/tv1000/index.m3u8
+#EXTINF:-1 tvg-chno="297" tvg-id="baby-time" tvg-name="Baby Time" tvg-logo="https://abc.doas.top/picons/baby-time.png" group-title="Детям",Baby Time
+http://178.134.1.158:8081/babytime/index.m3u8
+#EXTINF:-1 tvg-chno="298" tvg-id="gulli-girl" tvg-name="Gulli Girl" tvg-logo="https://abc.doas.top/picons/gulli-girl.png" group-title="Детям",Gulli Girl
+https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
+#EXTINF:-1 tvg-chno="299" tvg-id="tiji" tvg-name="TiJi" tvg-logo="https://abc.doas.top/picons/tiji.png" group-title="Детям",TiJi
+https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
+#EXTINF:-1 tvg-chno="300" tvg-id="multimania" tvg-name="Мультиландия" tvg-logo="https://abc.doas.top/picons/multimania.png" group-title="Детям",Мультиландия
+https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+#EXTINF:-1 tvg-chno="301" tvg-id="malysh" tvg-name="СуперГерои" tvg-logo="https://abc.doas.top/picons/malysh.png" group-title="Детям",СуперГерои
+https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
+#EXTINF:-1 tvg-chno="302" tvg-id="viasat-sport" tvg-name="viju+ Sport" tvg-logo="https://abc.doas.top/picons/viasat-sport.png" group-title="Спорт",viju+ Sport
+http://178.134.1.158:8081/viasatsport/index.m3u8
+#EXTINF:-1 tvg-chno="303" tvg-id="extreme-sports-ru" tvg-name="Extreme Sports" tvg-logo="https://abc.doas.top/picons/extreme-sports-ru.png" group-title="Спорт",Extreme Sports
+https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+#EXTINF:-1 tvg-chno="304" tvg-id="match-arena" tvg-name="Матч! Арена" tvg-logo="https://abc.doas.top/picons/match-arena.png" group-title="Спорт",Матч! Арена
+https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
+#EXTINF:-1 tvg-chno="305" tvg-id="match-igra" tvg-name="Матч! Игра" tvg-logo="https://abc.doas.top/picons/match-igra.png" group-title="Спорт",Матч! Игра
+https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
+#EXTINF:-1 tvg-chno="306" tvg-id="match-premier" tvg-name="Матч! Премьер" tvg-logo="https://abc.doas.top/picons/match-premiere.png" group-title="Спорт",Матч! Премьер
+https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
+#EXTINF:-1 tvg-chno="307" tvg-id="match-nash-sport" tvg-name="Матч! Страна" tvg-logo="https://abc.doas.top/picons/match-strana.png" group-title="Спорт",Матч! Страна
+https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
+#EXTINF:-1 tvg-chno="308" tvg-id="kxl" tvg-name="КХЛ ТВ" tvg-logo="https://abc.doas.top/picons/kxl.png" group-title="Спорт",КХЛ ТВ
+https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
+#EXTINF:-1 tvg-chno="309" tvg-id="bridge-tv" tvg-name="Bridge TV" tvg-logo="https://abc.doas.top/picons/bridge-tv.png" group-title="Музыка",Bridge TV
+http://178.134.1.158:8081/BRIDGE/index.m3u8
+#EXTINF:-1 tvg-chno="310" tvg-id="bridge-tv-rock" tvg-name="Bridge Rock" tvg-logo="https://abc.doas.top/picons/bridge-tv-rock.png" group-title="Музыка",Bridge Rock
+http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+#EXTINF:-1 tvg-chno="311" tvg-id="ru-tv" tvg-name="RU.TV HD" tvg-logo="https://abc.doas.top/picons/ru-tv.png" group-title="Музыка",RU.TV HD
+https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
+#EXTINF:-1 tvg-chno="312" tvg-id="zhara" tvg-name="Жара" tvg-logo="https://abc.doas.top/picons/zhara.png" group-title="Музыка",Жара
+https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
+#EXTINF:-1 tvg-chno="313" tvg-id="tochka-tv" tvg-name="Точка ТВ" tvg-logo="https://abc.doas.top/picons/tochka-tv.png" group-title="Познавательные и шоу",Точка ТВ
+https://flussonic.mkpnet.ru/tv-297099e2d5179304/video.m3u8
+#EXTINF:-1 tvg-chno="314" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN",Animal Planet (EN)
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 tvg-chno="315" tvg-id="efir-discoverychannelen" tvg-name="Discovery Channel (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Природа и наука • EN",Discovery Channel (EN)
+http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
+#EXTINF:-1 tvg-chno="316" tvg-id="efir-natgeowilden" tvg-name="Nat Geo Wild (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Природа и наука • EN",Nat Geo Wild (EN)
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+#EXTINF:-1 tvg-chno="317" tvg-id="efir-nationalgeographicen" tvg-name="National Geographic (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Природа и наука • EN",National Geographic (EN)
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
+#EXTINF:-1 tvg-chno="318" tvg-id="efir-investigationdiscoveryen" tvg-name="Investigation Discovery (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Природа и наука • EN",Investigation Discovery (EN)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+#EXTINF:-1 tvg-chno="319" tvg-id="efir-travelchannelen" tvg-name="Travel Channel (EN)" tvg-logo="https://i.imgur.com/RmHGeP1.png" group-title="Природа и наука • EN",Travel Channel (EN)
+http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8

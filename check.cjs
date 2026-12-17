@@ -1,6 +1,6 @@
-const groups=["Основные","Новости","Кино и сериалы","Детям","Познавательные и шоу","Спорт","Музыка","Города и регионы","Беларусь","Казахстан","Другие страны","Музыка мира","Мир • Спорт","Мир • Познавательные","Мир • Новости","Природа и наука"];
+const groups=["Основные","Новости","Кино и сериалы","Детям","Познавательные и шоу","Спорт","Музыка","Города и регионы","Беларусь","Казахстан","Другие страны","Музыка мира","Мир • Спорт","Мир • Познавательные","Мир • Новости","Природа и наука","Природа и наука • EN"];
 // Only these public IPTV origins are allowed to use plain HTTP.
-const httpOrigins=new Set(['http://178.134.1.158:8081','http://185.23.80.23:8080']);
+const httpOrigins=new Set(['http://178.134.1.158:8081', 'http://185.23.80.23:8080', 'http://23.237.104.106:8080', 'http://23.237.104.27:8080', 'http://85.237.89.70:9590', 'http://edge01.cdn.omxx.net', 'http://vod.tuva.ru']);
 function streamURL(value){
  try{
   const u=new URL(value);
@@ -28,7 +28,7 @@ function ordered(rows){
  return rows.sort((a,b)=>rank(a)-rank(b));
 }
 function choose(items,ok,previous,existingTags){
- let published=[];
+ const published=[];
  for(const c of items){
   const confirmed=c.urls.filter(u=>ok.has(u));
   const old=c.urls.find(u=>previous.has(u));
@@ -37,11 +37,7 @@ function choose(items,ok,previous,existingTags){
   const primary=(ok.has(old)&&old.startsWith('https://')&&old)||secure||(ok.has(old)&&old)||confirmed[0]||old||c.urls[0];
   const saved=existingTags.get(old)?.match(/x-backup="([^"]*)"/)?.[1]?.split('|')||[];
   const alternatives=c.urls.filter(u=>u!==primary&&(ok.has(u)||saved.includes(u)||u===old)).sort((a,b)=>Number(ok.has(b))-Number(ok.has(a)));
-  published.push({...c,primary,alternatives,verified:ok.has(primary),old:!!old});
- }
- if(published.length>300){
-  const priority=[...published].sort((a,b)=>Number(b.base)-Number(a.base)||Number(b.old)-Number(a.old));
-  const keep=new Set(priority.slice(0,300));published=published.filter(c=>keep.has(c));
+  published.push({...c,primary,alternatives,verified:ok.has(primary)});
  }
  return ordered(published);
 }
@@ -63,6 +59,8 @@ function writePlaylists(rows){
  put('web.m3u',web);
  put('playlist.m3u',main);
  put('federal.m3u',main.split('\n').slice(0,1+2*federal.length).join('\n')+'\n');
+ const nature=[groups[15],groups[16]].flatMap(group=>rows.filter(c=>c.group===group));
+ put('nature.m3u',playlist(nature).replace(/ x-backup="[^"]*"/g,''));
  put('backup.m3u',playlist(rows,true));
 }
 function mediaBytes(bytes){

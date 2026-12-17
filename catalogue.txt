@@ -1,12 +1,12 @@
-Россия 1|0|rossia1|Russia1.ru|~rossiya_1.png|https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8|https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
-НТВ|0|ntv|NTV.ru|~ntv.png|https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8|https://cdn.ntv.ru/ntv-msk_hd/index.m3u8|https://cdn.ntv.ru/ntv0/index.m3u8|https://cdn.ntv.ru/ntv0/playlist.m3u8
+Россия 1|0|rossia1|Russia1.ru|~rossiya_1.png|https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8|https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8|https://flussonic.mkpnet.ru/tv-d696bdfd6a0e4373/video.m3u8
+НТВ|0|ntv|NTV.ru|~ntv.png|https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8|https://cdn.ntv.ru/ntv-msk_hd/index.m3u8|https://cdn.ntv.ru/ntv0/index.m3u8|https://cdn.ntv.ru/ntv0/playlist.m3u8|https://flussonic.mkpnet.ru/tv-1bc5d712ea5ace74/video.m3u8
 Россия К|0|kultura|RussiaK.ru|~rossiya_k.png|https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8|https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8|https://flussonic.mkpnet.ru/tv-111deaa2142146ee/video.m3u8
 ТВ Центр|0|tvcentr|TVCentr.ru|~tv_tsentr.png|https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8|https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 Звезда|0|zvezda|Zvezda.ru|~zvezda.png|https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8|https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 Спас|0|spas|Spas.ru|~spas.png|https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8|https://bonusspas.mediacdn.ru/cdn/spas/playlist.m3u8|https://spas.mediacdn.ru/cdn/spas/playlist.m3u8
 Союзный|0||Soyuzny.ru||https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 Мир|0|mir|Mir.ru|~mir.png|https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
-Россия 24|0|rossia-24|Russia24.ru|~rossiya_24.png|https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8|https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8|https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8|https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8|https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8|https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
+Россия 24|0|rossia-24|Russia24.ru|~rossiya_24.png|https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8|https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8|https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8|https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8|https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8|https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8|https://flussonic.mkpnet.ru/tv-6c5b49dbcf811fc6/video.m3u8
 Москва 24|1|moskva-24|Moskva24.ru|~m24.png|https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8|https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8|https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
 РБК Санкт-Петербург|1||RBKTV.ru||https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 Про Бизнес|1||ProBusiness.ru||https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
@@ -25,8 +25,8 @@
 Шеф|2||Shef.ru||https://cdn-dvr.ntv.ru/Shef/index.m3u8
 Скорая помощь|2||Skorayapomoshch.ru||https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8|https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
 Клюква ТВ|2||KlukvaTV.ru||https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
-Карусель|0|karusel|Carousel.ru|~karusel.png|https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
-Солнце|3|solnce|Solnce.ru|~solnce.png|https://tv.mediacdn.ru/live/solntse/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
+Карусель|0|karusel|Carousel.ru|~karusel.png|https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8|https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8
+Солнце|3|solnce|Solnce.ru|~solnce.png|https://tv.mediacdn.ru/live/solntse/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8|https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8
 100% Детское|3|smotrim-100-detskoe|Smotrim100Detskoe.ru||https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8|https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8|https://stream.smotrim.ru/hls3/fasttv05/playlist_1.m3u8
 Радость моя|3||RadostMoya.ru||https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
 Смайл ТВ|3|smaylik-tv|SmileTV.ru||https://5d23269b3ec0c.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
@@ -40,8 +40,8 @@
 Мой мир|4||Moymir.ru||https://moymir.ru/hls/onair.m3u8
 НТВ Витрина|4||NTVVitrina.ru||https://cdn.ntv.ru/vitrina/index.m3u8
 Союз|4||Soyuz.ru||https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
-Мужской|4||Muzhskoy.ru||https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
-Наша тема|4||NashaTema.ru||https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
+Мужской|4||Muzhskoy.ru||https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8|https://flussonic.mkpnet.ru/tv-55c94e838b306657/tracks-v1a1/mono.ts.m3u8
+Наша тема|15||NashaTema.ru||https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8|https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8
 Надежда|4||Nadezhda.ru||https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8|https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
 Три Ангела|4||TriAngela.ru||https://hls.tv.3angels.ru/stream.m3u8
 FON TV|5||FONTV.ru||https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8|https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
@@ -75,30 +75,30 @@ FON TV|5||FONTV.ru||https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3
 Матч ТВ|0|match-tv||~match.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
 Пятый канал|0|5kanal-ru||~pyatiy.png|https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
 ОТР|0|otr||~otr.png|https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
-РЕН ТВ|0|rentv||~ren_tv.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
-СТС|0|sts||~sts.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+РЕН ТВ|0|rentv||~ren_tv.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8|https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8
+СТС|0|sts||~sts.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8|https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
 Домашний|0|domashny||~domashniy.png|https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 ТВ-3|0|tv3-ru||~tv3.png|https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 Пятница!|0|piatnica||~pyatnica.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 ТНТ|0|tnt||~tnt.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 МУЗ-ТВ|0|muztv||~muz_tv.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
-Че!|0|che||~che.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
-Суббота!|0|super||~subbota.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
-ТНТ4|0|tnt4||~tnt4.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
-СТС Love|0|sts-love||~sts_love.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
-Ю|0|yu||~you.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8|https://cdn-01.bonus-tv.ru/u/index.m3u8
-2x2|0|2na2||~2x2.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
+Че!|0|che||~che.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8|https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
+Суббота!|0|super||~subbota.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8|https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
+ТНТ4|0|tnt4||~tnt4.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8|https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8
+СТС Love|0|sts-love||~sts_love.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8|https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
+Ю|0|yu||~you.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8|https://cdn-01.bonus-tv.ru/u/index.m3u8|https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8|http://178.134.1.158:8081/U/index.m3u8
+2x2|0|2na2||~2x2.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8|https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8|http://185.23.80.23:8080/2x2/index.m3u8
 360° Новости|1||360News.ru||https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
 Вместе РФ|1||VmesteRF.ru||https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
 ОСН|1||||https://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 ТАСС|1||||https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8|https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8
 Известия|1||||https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
 Эхо|1||||https://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
-Красная линия|1||||https://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8|https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+Красная линия|1||||https://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8|https://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8|https://flussonic.mkpnet.ru/tv-3c6edc849aea7c07/video.m3u8
 Euronews на русском|1|euronews|EuronewsRussian.fr||https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8
 Соловьёв Live|1||SolovyovLive.ru||https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8
 НТВ Сериал|2||NTVSeries.ru||https://cdn.ntv.ru/th_serial/playlist.m3u8
-НТВ Хит|2||NTVHit.ru||https://cdn.ntv.ru/th_hit/playlist.m3u8
+НТВ Хит|2||NTVHit.ru||https://cdn.ntv.ru/th_hit/playlist.m3u8|http://178.134.1.158:8081/ntvhit/index.m3u8
 КиноМеню|2||||https://stitch.teletarget.ru/vintera/kinomenu/index.m3u8
 Киносезон|2||||https://stitch.teletarget.ru/vintera/movieseason/index.m3u8
 Классика кино|2||||https://serv25.vintera.tv/dai/k_kino_dai_scte-35/playlist.m3u8|https://stitch.teletarget.ru/vintera/movieclassic/index.m3u8
@@ -108,10 +108,10 @@ Euronews на русском|1|euronews|EuronewsRussian.fr||https://cdn-euronews
 DuckTV|3||||https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8
 Шаян ТВ|3||||https://shayan.bonus-tv.ru/cdn/shayan/index.m3u8
 RU.TV Kids|3||RUTVKids.ru||https://rutvkids.ru/live/efir/index.m3u8
-Неизвестная Россия|4||UnknownRussia.ru||https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+Неизвестная Россия|15||UnknownRussia.ru||https://cdn.ntv.ru/unknown_russia/playlist.m3u8|http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 НТВ Право|4||NTVLaw.ru||https://cdn.ntv.ru/th_pravo/playlist.m3u8
 НТВ Стиль|4||NTVStyle.ru||https://cdn.ntv.ru/th_style/playlist.m3u8
-Продвижение|4||||https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8
+Продвижение|4||||https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8|https://flussonic.mkpnet.ru/tv-86cc4bfff941b275/video.m3u8
 Твоё ТВ|4||TvoeTV.ru||https://tvoetv.space/tvoetv/index.m3u8
 Тео ТВ|4||||https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/playlist.m3u8
 7 TV|4||||https://v4.proofix.ru/7tv-live/index.m3u8
@@ -119,20 +119,20 @@ RU.TV Kids|3||RUTVKids.ru||https://rutvkids.ru/live/efir/index.m3u8
 Звезда Плюс|4|zvezda-plus||~zvezda.png|https://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/index.m3u8
 Открытый мир|4||||https://v4.proofix.ru/0mir/index.m3u8
 Конгресс ТВ|4||KongressTV.ru||https://stitch.teletarget.ru/api/v1/hls/504/135/index.m3u8|https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8
-Неизвестная планета|4||||https://stitch.teletarget.ru/peerstv/terra/index.m3u8|https://stitch.teletarget.ru/vintera/terra/index.m3u8
+Неизвестная планета|15||||https://stitch.teletarget.ru/peerstv/terra/index.m3u8|https://stitch.teletarget.ru/vintera/terra/index.m3u8
 ПРНК|4||||https://serv25.vintera.tv/1pnk/prnk/playlist.m3u8
-TV BRICS|4||||https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8|https://origin5.mediacdn.ru/live/brics/index.m3u8
+TV BRICS|4||||https://rusbrics.mediacdn.ru/cdn/brics/russian/playlist.m3u8|https://origin5.mediacdn.ru/live/brics/index.m3u8|http://185.23.80.23:8080/TVBRICS/index.m3u8
 Просвещение|4||||https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 Кулинар TV|4||KulinarTV.ru||https://api.alpaca.t62a.com/hls/9110/index.m3u8|https://api.alpaca.t62a.com/hls/9110/stream0.m3u8
 Joy Cook|4||||https://stitch.teletarget.ru/peerstv/joycook/index.m3u8
-Большая Азия|4||BigAsia.ru||https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
-RT Д|4||||https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8|https://cdn-01.bonus-tv.ru/rtdoc/index.m3u8
+Большая Азия|15||BigAsia.ru||https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8|https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
+RT Д|15||||https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8|https://cdn-01.bonus-tv.ru/rtdoc/index.m3u8|https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
 The Explorers|4||||https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 ТБН|4|tbn-ru|||https://5d23269b3ec0c.streamlock.net/WEB_TBN/TBN.stream/playlist.m3u8
 Небеса ТВ7|4||NebesaTV7.ru||https://vod.tv7.fi/tv7-ru/tv7-ru.smil/playlist.m3u8
 MMA|5||||https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 Мото Драйв|5|moto-drive|||https://stitch.teletarget.ru/vintera/motodrive/index.m3u8
-FON Music|6||||https://tntm.mediacdn.ru/cdn/tntmusic/index.m3u8|https://cdn-01.bonus-tv.ru/tntmusic/index.m3u8
+FON Music|6||||https://tntm.mediacdn.ru/cdn/tntmusic/index.m3u8|https://cdn-01.bonus-tv.ru/tntmusic/index.m3u8|https://flussonic.mkpnet.ru/tv-6683d71aa818d0a0/video.m3u8
 Страна FM|6|radio-strana-fm-tv|||https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8
 Шансон ТВ|6|shanson-tv|||https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/index.m3u8
 Курай|6||||https://bsttv.bonus-tv.ru/cdn/kurai/index.m3u8
@@ -312,6 +312,46 @@ viju Nature|15|viasat-nature|||http://178.134.1.158:8081/viasatnatur/index.m3u8
 ZooПарк|15|zoopark|||http://178.134.1.158:8081/zoopark/index.m3u8
 viju Explore|15|viasat-explore|||https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8|http://178.134.1.158:8081/viasatexplor/index.m3u8
 viju History|15|viasat-history|||https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8|http://178.134.1.158:8081/viasathistory/index.m3u8
-Наука|15|nauka-20|||http://178.134.1.158:8081/nauka/index.m3u8
-Nano HD|15|nano-hd|||http://185.23.80.23:8080/NANO_HD/index.m3u8
+Наука|15|nauka-20|||http://178.134.1.158:8081/nauka/index.m3u8|http://vod.tuva.ru/nauka2/index.m3u8
+Nano HD|15|nano-hd|||http://185.23.80.23:8080/NANO_HD/index.m3u8|http://178.134.1.158:8081/nano/index.m3u8
 Охота и рыбалка|15|oxota-i-rybalka|||http://178.134.1.158:8081/oxotaribalka/index.m3u8
+Моя Планета|15|moya-planeta|||https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8|http://vod.tuva.ru/myplanet/index.m3u8
+Т24|15|texno-24|||http://178.134.1.158:8081/t24/index.m3u8
+Доктор|15|doktor|||http://178.134.1.158:8081/doktor/index.m3u8
+Авто 24|15|avto24|||https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+Бобёр|15|bobior|||https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
+Живи активно|15|zhivi-aktivno|||https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+Успех|15|uspex|||https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
+Загородная жизнь|15|zagorodnaya-zhizn|||https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8
+Мосфильм. Золотая коллекция|2|mosfilm|||http://178.134.1.158:8081/mosfilm/index.m3u8
+Кинохит|2|kinoxit|||https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
+Amedia Hit HD|2|amedia-hit|||https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+viju+ Comedy HD|2|vip-comedy|||https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+viju+ Megahit HD|2|vip-megahit|||https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
+Русский детектив|2|russky-detektiv|||https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+ТВ21|2|tvxxi|||http://178.134.1.158:8081/TVXXI/index.m3u8
+Еврокино|2|evrokino|||http://178.134.1.158:8081/eurokino/index.m3u8
+viju TV1000|2|tv1000|||http://178.134.1.158:8081/tv1000/index.m3u8
+Baby Time|3|baby-time|||http://178.134.1.158:8081/babytime/index.m3u8
+Gulli Girl|3|gulli-girl|||https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
+TiJi|3|tiji|||https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
+Мультиландия|3|multimania|||https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+СуперГерои|3|malysh|||https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8
+viju+ Sport|5|viasat-sport|||http://178.134.1.158:8081/viasatsport/index.m3u8
+Extreme Sports|5|extreme-sports-ru|||https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+Матч! Арена|5|match-arena|||https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
+Матч! Игра|5|match-igra|||https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
+Матч! Премьер|5|match-premier|||https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8|http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+Матч! Страна|5|match-nash-sport|||https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
+КХЛ ТВ|5|kxl|||https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8
+Bridge TV|6|bridge-tv|||http://178.134.1.158:8081/BRIDGE/index.m3u8
+Bridge Rock|6|bridge-tv-rock|||http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
+RU.TV HD|6|ru-tv|||https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
+Жара|6|zhara|||https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
+Точка ТВ|4|tochka-tv|||https://flussonic.mkpnet.ru/tv-297099e2d5179304/video.m3u8
+Animal Planet (EN)|16||AnimalPlanet.uk||http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8|http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+Discovery Channel (EN)|16||DiscoveryChannel.us||http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8|http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
+Nat Geo Wild (EN)|16||NationalGeographicWild.us||http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8|http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+National Geographic (EN)|16||NationalGeographic.us||http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8|http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+Investigation Discovery (EN)|16||InvestigationDiscovery.uk||http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+Travel Channel (EN)|16||TravelChannel.us||http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8

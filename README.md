@@ -1,6 +1,6 @@
 # Эфир ТВ
 
-[Смотреть онлайн](https://sargeryz.github.io/iptv/) · [Основной плейлист](https://raw.githubusercontent.com/SargeRyz/iptv/main/playlist.m3u) · [Резервные потоки](https://raw.githubusercontent.com/SargeRyz/iptv/main/backup.m3u) · [Отчёт проверки](status.json)
+[Смотреть онлайн](https://sargeryz.github.io/iptv/) · [Основной плейлист](https://raw.githubusercontent.com/SargeRyz/iptv/main/playlist.m3u) · [Природа и наука](https://raw.githubusercontent.com/SargeRyz/iptv/main/nature.m3u) · [Резервные потоки](https://raw.githubusercontent.com/SargeRyz/iptv/main/backup.m3u) · [Отчёт проверки](status.json)
 
 ## Телевизор, приставка и VLC
 
@@ -16,7 +16,9 @@ https://raw.githubusercontent.com/SargeRyz/iptv/main/playlist.m3u
 
 ## Природа и наука
 
-В группе собраны русскоязычные каналы о животных, науке, истории и путешествиях. Часть потоков использует HTTP. На сайте они отмечены «IPTV». Для них доступно копирование адреса. Откройте основной плейлист в IPTV-плеере или VLC с поддержкой HTTP, MPEG-2 и MP2. Доступность зависит от провайдера.
+В [тематическом плейлисте](https://raw.githubusercontent.com/SargeRyz/iptv/main/nature.m3u) сначала идут русскоязычные каналы, включая «Мою Планету», viju Nature и «Науку». В конце — отдельная группа с пометкой EN. В неё входят Animal Planet, Discovery Channel, Nat Geo Wild, National Geographic, Investigation Discovery и Travel Channel. Подтвердить русскую озвучку у этих шести каналов не удалось. На некоторых региональных версиях есть арабские субтитры. У резервных эфиров может отличаться расписание.
+
+Все каналы из этой подборки есть и в основном списке. Часть потоков использует HTTP. На сайте они отмечены «IPTV». Для них доступно копирование адреса. Откройте основной плейлист в IPTV-плеере или VLC с поддержкой HTTP, MPEG-2 и MP2. Доступность зависит от провайдера.
 
 ## Lampa
 
