@@ -75,7 +75,7 @@ FON TV|5||FONTV.ru||https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3
 Матч ТВ|0|match-tv||~match.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
 Пятый канал|0|5kanal-ru||~pyatiy.png|https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
 ОТР|0|otr||~otr.png|https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
-РЕН ТВ|0|rentv||~ren_tv.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8|https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8
+РЕН ТВ|0|rentv||~ren_tv.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8|https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8|http://185.23.80.23:8080/REN/index.m3u8
 СТС|0|sts||~sts.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8|https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
 Домашний|0|domashny||~domashniy.png|https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 ТВ-3|0|tv3-ru||~tv3.png|https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
@@ -349,9 +349,10 @@ Bridge Rock|6|bridge-tv-rock|||http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
 RU.TV HD|6|ru-tv|||https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
 Жара|6|zhara|||https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
 Точка ТВ|4|tochka-tv|||https://flussonic.mkpnet.ru/tv-297099e2d5179304/video.m3u8
-Animal Planet (EN)|16||AnimalPlanet.uk||http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8|http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
+Animal Planet (EN)|16||AnimalPlanet.uk||http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8|http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8|http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 Discovery Channel (EN)|16||DiscoveryChannel.us||http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8|http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 Nat Geo Wild (EN)|16||NationalGeographicWild.us||http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8|http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 National Geographic (EN)|16||NationalGeographic.us||http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8|http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 Investigation Discovery (EN)|16||InvestigationDiscovery.uk||http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 Travel Channel (EN)|16||TravelChannel.us||http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+History & Warfare Now (EN)|16||||https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8

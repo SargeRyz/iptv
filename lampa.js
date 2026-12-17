@@ -46,6 +46,8 @@
      function groups(){
       var names=[];
       rows.forEach(function(r){if(names.indexOf(r.group)<0)names.push(r.group)});
+      var first=['Основные','Природа и наука','Природа и наука • EN'];
+      names=first.filter(function(g){return names.indexOf(g)>=0}).concat(names.filter(function(g){return first.indexOf(g)<0}));
       var menu=names.map(function(g){return {title:g}});
       if(!backup)menu.push({title:'Резервные источники',reserve:true});
       Lampa.Select.show({title:backup?'Резерв':'Эфир ТВ',items:menu,

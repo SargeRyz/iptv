@@ -21,7 +21,7 @@ https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8
 https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
 #EXTINF:-1 tvg-chno="11" tvg-id="tvcentr" tvg-name="ТВ Центр" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png" group-title="Основные" x-backup="https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8",ТВ Центр
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="12" tvg-id="rentv" tvg-name="РЕН ТВ" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png" group-title="Основные" x-backup="https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8",РЕН ТВ
+#EXTINF:-1 tvg-chno="12" tvg-id="rentv" tvg-name="РЕН ТВ" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png" group-title="Основные" x-backup="https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8|http://185.23.80.23:8080/REN/index.m3u8",РЕН ТВ
 https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 #EXTINF:-1 tvg-chno="13" tvg-id="spas" tvg-name="Спас" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png" group-title="Основные" x-backup="https://bonusspas.mediacdn.ru/cdn/spas/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8",Спас
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
@@ -631,7 +631,7 @@ https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
 https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
 #EXTINF:-1 tvg-chno="316" tvg-id="tochka-tv" tvg-name="Точка ТВ" tvg-logo="https://abc.doas.top/picons/tochka-tv.png" group-title="Познавательные и шоу" x-backup="",Точка ТВ
 https://flussonic.mkpnet.ru/tv-297099e2d5179304/video.m3u8
-#EXTINF:-1 tvg-chno="317" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN" x-backup="http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8",Animal Planet (EN)
+#EXTINF:-1 tvg-chno="317" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN" x-backup="http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8|http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",Animal Planet (EN)
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-chno="318" tvg-id="efir-discoverychannelen" tvg-name="Discovery Channel (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Природа и наука • EN" x-backup="http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8",Discovery Channel (EN)
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
@@ -643,3 +643,5 @@ http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-chno="322" tvg-id="efir-travelchannelen" tvg-name="Travel Channel (EN)" tvg-logo="https://i.imgur.com/RmHGeP1.png" group-title="Природа и наука • EN" x-backup="",Travel Channel (EN)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+#EXTINF:-1 tvg-chno="323" tvg-id="efir-historywarfarenowen" tvg-name="History & Warfare Now (EN)" tvg-logo="https://sargeryz.github.io/iptv/badges/486973746f727920262057617266617265204e6f772028454e29.svg" group-title="Природа и наука • EN" x-backup="",History & Warfare Now (EN)
+https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8

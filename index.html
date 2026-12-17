@@ -26,7 +26,7 @@ h1,h2,p{margin:0}h1{font-size:clamp(21px,2.4vw,34px);line-height:1.2;letter-spac
 #msg{margin-top:14px;font-size:15px}#msg.live{color:var(--accent)}
 .bar{justify-content:space-between;margin-bottom:16px}h2{font-size:21px}.tools{margin-bottom:12px;gap:8px}
 input{width:46%;cursor:text}select{width:54%;min-width:0}input,select{padding:11px 9px;font-size:15px}
-#list{overflow:auto;max-height:calc(100dvh - 274px);min-height:220px;scrollbar-color:#48505d transparent;padding:4px}
+#list{overflow:auto;max-height:calc(100dvh - 321px);min-height:220px;scrollbar-color:#48505d transparent;padding:4px}
 .row{width:100%;border:0;background:transparent;text-align:left;padding:13px 10px;font-weight:550;gap:16px}
 .num{font:14px ui-monospace,monospace}.row[aria-current=true]{background:#263320;color:var(--accent)}.row[aria-current=true] .num{color:inherit}.row[aria-current=true]:after{content:'◀';margin-left:auto;font-size:12px}
 footer{padding:21px 0;border-top:1px solid var(--line);margin-top:24px;font-size:14px}footer a{color:inherit;background:none;padding:0;border:0;text-decoration:underline}
@@ -39,7 +39,20 @@ footer{padding:21px 0;border-top:1px solid var(--line);margin-top:24px;font-size
 #guide time{font-variant-numeric:tabular-nums;color:var(--accent)}
 #guide div+div,#guide div+div time{color:var(--muted)}
 .row img{background:#242935;border-radius:4px;padding:2px}
-.row{gap:11px}
+.row{gap:10px;padding-block:10px}
+.row img,.num{flex-shrink:0}.num{text-align:right;min-width:3ch}
+.caption{min-width:0;flex:1;overflow-wrap:anywhere}
+.onair{display:block;color:var(--muted);font-size:13px;font-weight:400;line-height:1.55;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tabs{display:flex;gap:5px;margin-bottom:10px}
+.tabs button{flex:auto;font-weight:550;font-size:13px;padding:8px 4px;line-height:1.35}
+.tabs button[aria-pressed=true]{color:var(--accent);border-color:#617d41;background:#263320}
+#favorite{font:26px/1 system-ui,sans-serif;padding:7px 10px;flex-shrink:0}
+#favorite[aria-pressed=true],.star{color:var(--accent)}
+.title>div{flex:1;min-width:0;overflow-wrap:anywhere}
+#link{white-space:nowrap}
+#list:empty{color:var(--muted)}
+footer a{line-height:2}
+@media(max-width:480px){.title{flex-wrap:wrap;gap:8px}.title>div{flex-basis:70%}#link{padding:7px 10px}.tabs button{font-size:12px}.num{min-width:2ch}.tools input,.tools select{font-size:16px}}
 @media(max-width:600px){#guide{font-size:14px}.row{font-size:15px}}
 </style>
 <script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.6.13/dist/hls.min.js"></script>
@@ -52,21 +65,52 @@ footer{padding:21px 0;border-top:1px solid var(--line);margin-top:24px;font-size
 <video data-efir="v2" id="video" playsinline controls aria-label="Прямой эфир"></video>
 <div id="cover"><div id="splash">Эфир</div><button id="start" disabled>▶ &nbsp; Смотреть</button></div>
 </div>
-<div class="title"><div><p id="category"></p><h1 id="name">Открываем список…</h1></div><button id="link" disabled>Ссылка на эфир</button></div>
+<div class="title"><div><p id="category"></p><h1 id="name">Открываем список…</h1></div><button id="favorite" aria-label="Добавить в избранное" aria-pressed="false" disabled>☆</button><button id="link" disabled>Ссылка на эфир</button></div>
 <p role="status" id="msg"></p><div id="guide" aria-label="Сейчас и далее"></div>
 </section>
 <aside>
 <div class="bar"><h2>Каналы</h2><span id="count"></span></div>
-<div class="tools"><input type="search" id="q" placeholder="Поиск" aria-label="Поиск канала"><select id="group" aria-label="Категория"><option value="">Все категории</option></select></div>
+<div class="tools"><input type="search" id="q" placeholder="Поиск или №" aria-label="Поиск канала"><select id="group" aria-label="Категория"><option value="">Все категории</option></select></div>
+<div class="tabs" role="group" aria-label="Быстрый выбор">
+<button id="all" aria-pressed="true">Все</button>
+<button id="nature" aria-pressed="false">Природа и наука</button>
+<button id="saved" aria-pressed="false">★ Избранное</button>
+</div>
 <div id="list"></div>
 </aside>
 </main>
-<footer>Если эфир недоступен в браузере, добавьте ссылку M3U в IPTV-плеер. Доступность зависит от региона и вещателя. &nbsp; <a href="https://github.com/SargeRyz/iptv">GitHub</a></footer>
+<footer><a href="https://raw.githubusercontent.com/SargeRyz/iptv/main/federal.m3u">20 федеральных</a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/SargeRyz/iptv/main/nature.m3u">Природа и наука</a> &nbsp;·&nbsp; <a href="https://raw.githubusercontent.com/SargeRyz/iptv/main/backup.m3u">Резервные потоки</a><br>Если эфир недоступен в браузере, добавьте ссылку M3U в IPTV-плеер. Доступность зависит от региона и вещателя. &nbsp; <a href="https://github.com/SargeRyz/iptv">GitHub</a></footer>
 <script>
 const $=id=>document.getElementById(id);
 const video=$('video'),list=$('list'),statusLine=$('msg');
 const source='https://raw.githubusercontent.com/SargeRyz/iptv/main/playlist.m3u';
 let channels=[],current,hls,timer,run=0,schedule={};
+const tabs=['all','nature','saved'],favoritesKey='efir.favorites.v1';
+let mode='all',favorites=new Set(),captions=new Map();
+try{
+ const stored=JSON.parse(localStorage.getItem(favoritesKey));
+ if(Array.isArray(stored))favorites=new Set(stored.filter(s=>typeof s==='string'));
+}catch{}
+function star(){
+ const saved=favorites.has(current.name),b=$('favorite');
+ b.disabled=false;b.textContent=saved?'★':'☆';b.setAttribute('aria-pressed',String(saved));
+ b.title=saved?'Удалить из избранного':'Добавить в избранное';
+ b.setAttribute('aria-label',b.title);
+}
+$('favorite').onclick=()=>{
+ if(!current)return;
+ if(favorites.has(current.name))favorites.delete(current.name);else favorites.add(current.name);
+ try{localStorage.setItem(favoritesKey,JSON.stringify([...favorites]))}catch{message('Избранное сохранится только до закрытия страницы.')}
+ star();show(true);
+};
+function airing(){
+ const time=Date.now()/1000;
+ for(const [c,el] of captions){
+  const entry=schedule[c.id]?.find(([a,b])=>a<=time&&time<b);
+  const title=entry?.[2]||'';
+  if(el.textContent!==title)el.textContent=el.title=title;
+ }
+}
 function guide(){
  const box=$('guide');box.replaceChildren();
  if(!current)return;
@@ -81,15 +125,22 @@ function guide(){
 }
 async function loadGuide(){
  for(const url of [new URL('guide.json',source),'guide.json']){
-  try{const res=await fetch(url,{cache:'no-cache'});if(res.ok){schedule=await res.json();guide();return}}catch{}
+  try{const res=await fetch(url,{cache:'no-cache'});if(res.ok){schedule=await res.json();guide();airing();return}}catch{}
  }
 }
-loadGuide();setInterval(guide,30000);setInterval(loadGuide,3600000);
+loadGuide();setInterval(()=>{guide();airing()},30000);setInterval(loadGuide,3600000);
 
 function message(s,live=false){statusLine.textContent=s;statusLine.classList.toggle('live',live)}
 function select(c){
- current=c;guide();
+ current=c;star();guide();
  $('category').textContent=c.group;
+ if(current.id){
+  const page=new URL(location.href);
+  if(c!==channels[0]||page.searchParams.has('channel')){
+   page.searchParams.set('channel',c.id);
+   try{history.replaceState(null,'',page)}catch{}
+  }
+ }
  $('splash').textContent=$('name').textContent=c.name;
  $('start').disabled=$('link').disabled=false;
  for(const b of list.querySelectorAll('button'))b.setAttribute('aria-current',String(+b.value===c.n));
@@ -134,22 +185,52 @@ function play(c,index=0){
   else if(e.name!=='AbortError')fail();
  });
 }
-const norm=s=>s.toLowerCase().replaceAll('ё','е').trim();
-function show(){
- const group=$('group').value,q=norm($('q').value);
- const visible=channels.filter(c=>(!group||c.group===group)&&norm(c.name).includes(q));
+const norm=s=>s.toLowerCase().replaceAll('ё','е').replace(/[^a-zа-я0-9+іқңғүөұә]/g,'');
+const aliases={
+ 'Animal Planet (EN)':['энимал планет','анимал планет','энимал плэнет','планета животных'],
+ 'Discovery Channel (EN)':['дискавери','дискавери ченнел','дискавери канал'],
+ 'Nat Geo Wild (EN)':['нат гео вайлд','нат гео уайлд','натгеовайлд','national geographic wild','natgeo wild'],
+ 'National Geographic (EN)':['нат гео','нэшнл географик','nat geo'],
+ 'Investigation Discovery (EN)':['дискавери расследования','инвестигейшн дискавери'],
+ 'Travel Channel (EN)':['тревел','трэвел'],
+ 'НТВ':['ntv'],'Россия 1':['россия один','russia 1'],'Домашний':['domashniy'],
+ 'Т24':['техно 24','t24'],'Наука':['наука 2.0'],'ZooПарк':['зоопарк'],'Моя Планета':['moya planeta'],
+ 'viju Nature':['виасат природа','виасат нейчер','viasat nature'],'viju History':['виасат история','viasat history','хистори','история','виджу хистори','вижу хистори'],
+ 'History & Warfare Now (EN)':['хистори','военная история'],
+ 'viju Explore':['виасат эксплор','viasat explore']
+};
+function show(keepPosition=false){
+ const group=$('group').value,query=$('q').value.trim(),q=norm(query);
+ const byNumber=/^#?\d+$/.test(query);
+ const visible=channels.filter(c=>{
+  if(mode==='saved'&&!favorites.has(c.name))return false;
+  if(mode==='nature'&&!c.group.startsWith('Природа и наука'))return false;
+  if(group&&c.group!==group)return false;
+  if(byNumber&&c.n===Number(q))return true;
+  return !query.startsWith('#')&&(!q||[c.name,...(aliases[c.name]||[])].some(label=>norm(label).includes(q)));
+ });
+ if(byNumber)visible.sort((a,b)=>Number(b.n===Number(q))-Number(a.n===Number(q)));
+ for(const id of tabs)$(id).setAttribute('aria-pressed',String(id===mode));
  $('count').textContent=visible.length+' из '+channels.length;
- list.replaceChildren();list.scrollTop=0;
- if(!visible.length)list.textContent='Каналы не найдены';
+ const offset=keepPosition?list.scrollTop:0;
+ list.replaceChildren();captions.clear();
+ if(!visible.length)list.textContent=mode==='saved'&&!favorites.size?'Выберите канал и нажмите ☆ рядом с его названием.':'Каналы не найдены';
  for(const c of visible){
   const b=document.createElement('button'),num=document.createElement('span');
   b.value=c.n;b.className='row';num.className='num';num.textContent=String(c.n).padStart(2,'0');
-  b.append(num);if(c.logo){const icon=new Image();icon.loading='lazy';icon.alt='';icon.width=38;icon.height=30;icon.style.objectFit='contain';icon.onerror=()=>icon.remove();icon.src=c.logo.replace('https://raw.githubusercontent.com/SargeRyz/iptv/main/badges/','badges/');b.append(icon)}b.append(c.name);b.setAttribute('aria-current',String(c===current));
+  b.append(num);if(c.logo){const icon=new Image();icon.loading='lazy';icon.alt='';icon.width=38;icon.height=30;icon.style.objectFit='contain';icon.onerror=()=>icon.remove();icon.src=c.logo.replace('https://raw.githubusercontent.com/SargeRyz/iptv/main/badges/','badges/');b.append(icon)}
+  const caption=document.createElement('span'),now=document.createElement('span');
+  caption.className='caption';now.className='onair';captions.set(c,now);
+  if(favorites.has(c.name)){
+   const mark=document.createElement('span');mark.className='star';mark.textContent='★ ';caption.append(mark);
+  }
+  caption.append(c.name,now);b.append(caption);b.setAttribute('aria-current',String(c===current));
   if(c.url.startsWith('http:')){
    const tag=document.createElement('small');tag.textContent='IPTV';tag.style.color='var(--muted)';tag.style.marginLeft='auto';b.append(tag);
   }
   b.onclick=()=>play(c);list.append(b);
  }
+ airing();list.scrollTop=offset;
 }
 list.onkeydown=e=>{
  if(!['ArrowDown','ArrowUp'].includes(e.key))return;
@@ -162,7 +243,11 @@ async function copy(b,url,label){
 $('copy').onclick=()=>copy($('copy'),source,'Ссылка M3U');
 $('link').onclick=()=>copy($('link'),current.url,'Ссылка на эфир');
 $('start').onclick=()=>play(current);
-$('q').oninput=$('group').onchange=show;
+$('q').oninput=()=>show();
+$('group').onchange=()=>{mode='all';show()};
+for(const id of tabs)$(id).onclick=()=>{
+ mode=id;$('group').value='';$('q').value='';show();
+};
 async function load(){
  for(const url of [new URL('web.m3u',source),'web.m3u',source,'playlist.m3u']){
   try{
@@ -177,17 +262,22 @@ async function load(){
   }catch{}
  }
  if(!channels.length){$('name').textContent='Список недоступен';message('Обновите страницу или откройте ссылку M3U в плеере.');return}
- // These two feeds started reliably in the browser. Keep the IPTV source as a fallback.
+ // Try every HTTPS option before offering an HTTP link to an external player.
  for(const c of channels){
-  if(c.name!=='НТВ'&&c.name!=='Домашний')continue;
-  const i=c.backup.findIndex(url=>url.startsWith('https://zabava-htlive.cdn.ngenix.net/'));
-  if(i>=0){
-   const [preferred]=c.backup.splice(i,1);
-   c.backup.unshift(c.url);c.url=preferred;
-  }
+  const streams=[c.url,...c.backup];
+  const preferZabava=c.name==='НТВ'||c.name==='Домашний'||c.url.startsWith('https://flussonic.mkpnet.ru/');
+  const rank=u=>u.startsWith('http:')?2:preferZabava&&u.startsWith('https://zabava-htlive.cdn.ngenix.net/')?0:1;
+  streams.sort((a,b)=>rank(a)-rank(b));
+  [c.url,...c.backup]=streams;
  }
  for(const g of new Set(channels.map(c=>c.group)))$('group').add(new Option(g,g));
- select(channels[0]);show();
+ const target=new URLSearchParams(location.search).get('channel');
+ const selected=channels.find(c=>c.id===target)||channels[0];
+ select(selected);show();
+ if(target&&selected.id===target){
+  const active=list.querySelector('[aria-current=true]');
+  if(active)list.scrollTop+=active.getBoundingClientRect().top-list.getBoundingClientRect().top;
+ }
 }
 load();
 </script></body></html>
