@@ -3,7 +3,11 @@ const read=f=>fs.readFileSync(f,'utf8');
 const status=JSON.parse(read('status.json')),guide=JSON.parse(read('guide.json'));
 const catalogue=new Map(read('catalogue.txt').trim().split('\n').map(l=>{const r=l.split('|');return [r[0],r.slice(5)]}));
 const names=new Set(),urls=new Set(),ids=new Set(),reserve=new Set();
-for(const name of ['playlist.m3u','backup.m3u']){
+const main=read('playlist.m3u');
+assert.equal(main,read('web.m3u').replace(/ x-backup="[^"]*"/g,''));
+assert.equal(read('federal.m3u'),main.split('\n').slice(0,41).join('\n')+'\n');
+assert.deepEqual([...main.matchAll(/tvg-name="([^"]+)"/g)].slice(0,3).map(m=>m[1]),['Россия 1','НТВ','Домашний']);
+for(const name of ['web.m3u','backup.m3u']){
  const [header,...lines]=read(name).trim().split('\n');
  assert(header.startsWith('#EXTM3U url-tvg="https://iptvx.one/EPG_LITE"'));assert.equal(lines.length%2,0);
  for(let i=0;i<lines.length;i+=2){
@@ -13,7 +17,9 @@ for(const name of ['playlist.m3u','backup.m3u']){
   assert(tag.startsWith('#EXTINF:-1 '));assert(attrs['tvg-id']&&title&&attrs['group-title']);
   assert(attrs['tvg-logo'].startsWith('https://'));assert(catalogue.get(title)?.includes(url),title);
   assert(!urls.has(url));urls.add(url);
-  if(name==='playlist.m3u'){
+  if(name==='web.m3u'){
+   assert.equal(+attrs['tvg-chno'],1+i/2);
+   if(i<40)assert.equal(attrs['group-title'],'Основные');
    assert(!names.has(title));names.add(title);
    assert(!ids.has(attrs['tvg-id']),title);ids.add(attrs['tvg-id']);
    for(const u of (attrs['x-backup']||'').split('|').filter(Boolean)){assert(catalogue.get(title).includes(u));reserve.add(u)}

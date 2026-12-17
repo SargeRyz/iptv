@@ -1,12 +1,12 @@
 Россия 1|0|rossia1|Russia1.ru|~rossiya_1.png|https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8|https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 НТВ|0|ntv|NTV.ru|~ntv.png|https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8|https://cdn.ntv.ru/ntv-msk_hd/index.m3u8|https://cdn.ntv.ru/ntv0/index.m3u8|https://cdn.ntv.ru/ntv0/playlist.m3u8
-Россия К|0|kultura|RussiaK.ru|~rossiya_k.png|https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8|https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8
+Россия К|0|kultura|RussiaK.ru|~rossiya_k.png|https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8|https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8|https://flussonic.mkpnet.ru/tv-111deaa2142146ee/video.m3u8
 ТВ Центр|0|tvcentr|TVCentr.ru|~tv_tsentr.png|https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8|https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
 Звезда|0|zvezda|Zvezda.ru|~zvezda.png|https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8|https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 Спас|0|spas|Spas.ru|~spas.png|https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8|https://bonusspas.mediacdn.ru/cdn/spas/playlist.m3u8|https://spas.mediacdn.ru/cdn/spas/playlist.m3u8
 Союзный|0||Soyuzny.ru||https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 Мир|0|mir|Mir.ru|~mir.png|https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
-Россия 24|1|rossia-24|Russia24.ru|~rossiya_24.png|https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8|https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8|https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8|https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8|https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8|https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
+Россия 24|0|rossia-24|Russia24.ru|~rossiya_24.png|https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8|https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8|https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8|https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8|https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8|https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
 Москва 24|1|moskva-24|Moskva24.ru|~m24.png|https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8|https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8|https://stream.smotrim.ru/hls/moscow_24/playlist_3.m3u8
 РБК Санкт-Петербург|1||RBKTV.ru||https://online-video.rbc.ru/spb/rbctv_spb.m3u8
 Про Бизнес|1||ProBusiness.ru||https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
@@ -25,7 +25,7 @@
 Шеф|2||Shef.ru||https://cdn-dvr.ntv.ru/Shef/index.m3u8
 Скорая помощь|2||Skorayapomoshch.ru||https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8|https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8
 Клюква ТВ|2||KlukvaTV.ru||https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8
-Карусель|3|karusel|Carousel.ru|~karusel.png|https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+Карусель|0|karusel|Carousel.ru|~karusel.png|https://stream.smotrim.ru/hls2/karusel/playlist_3.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
 Солнце|3|solnce|Solnce.ru|~solnce.png|https://tv.mediacdn.ru/live/solntse/playlist.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8
 100% Детское|3|smotrim-100-detskoe|Smotrim100Detskoe.ru||https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8|https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8|https://stream.smotrim.ru/hls3/fasttv05/playlist_1.m3u8
 Радость моя|3||RadostMoya.ru||https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
@@ -71,14 +71,14 @@ FON TV|5||FONTV.ru||https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3
 Белгород 24|7||Belgorod24.ru||https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8
 Хузур ТВ|7||HuzurTV.ru||https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
 360°|1||360.ru||https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
-Первый канал|0|pervy||~perviy.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8|https://serv30.vintera.tv/restream/1_old/playlist.m3u8
+Первый канал|0|pervy||~perviy.png|https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8|https://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8|https://serv30.vintera.tv/restream/1_old/playlist.m3u8
 Матч ТВ|0|match-tv||~match.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
-Пятый канал|0|5kanal-ru||~pyatiy.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
-ОТР|0|otr||~otr.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
+Пятый канал|0|5kanal-ru||~pyatiy.png|https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+ОТР|0|otr||~otr.png|https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 РЕН ТВ|0|rentv||~ren_tv.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 СТС|0|sts||~sts.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
-Домашний|0|domashny||~domashniy.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
-ТВ-3|0|tv3-ru||~tv3.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+Домашний|0|domashny||~domashniy.png|https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+ТВ-3|0|tv3-ru||~tv3.png|https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8|https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
 Пятница!|0|piatnica||~pyatnica.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 ТНТ|0|tnt||~tnt.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 МУЗ-ТВ|0|muztv||~muz_tv.png|https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8

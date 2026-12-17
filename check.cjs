@@ -22,6 +22,11 @@ function parse(data,groups){
  if(new Set(items.map(c=>normal(c.name))).size!==items.length)throw Error('Повтор канала');
  return items;
 }
+const federal=['Россия 1','НТВ','Домашний','Первый канал','Матч ТВ','Пятый канал','Россия К','Россия 24','Карусель','ОТР','ТВ Центр','РЕН ТВ','Спас','СТС','ТВ-3','Пятница!','Звезда','Мир','ТНТ','МУЗ-ТВ'];
+function ordered(rows){
+ const rank=c=>federal.includes(c.name)?federal.indexOf(c.name):federal.length+(c.group==='Основные'?0:1);
+ return rows.sort((a,b)=>rank(a)-rank(b));
+}
 function choose(items,ok,previous,existingTags){
  let published=[];
  for(const c of items){
@@ -38,7 +43,7 @@ function choose(items,ok,previous,existingTags){
   const priority=[...published].sort((a,b)=>Number(b.base)-Number(a.base)||Number(b.old)-Number(a.old));
   const keep=new Set(priority.slice(0,300));published=published.filter(c=>keep.has(c));
  }
- return published;
+ return ordered(published);
 }
 function playlist(channels,backup=false){
  const lines=['#EXTM3U url-tvg="'+EPG+'" x-tvg-url="'+EPG+'"'];
@@ -51,6 +56,14 @@ function playlist(channels,backup=false){
   });
  });
  return lines.join('\n')+'\n';
+}
+function writePlaylists(rows){
+ if(!federal.every((name,i)=>rows[i]?.name===name))throw Error('Неполный список федеральных каналов');
+ const web=playlist(rows),main=web.replace(/ x-backup="[^"]*"/g,'');
+ put('web.m3u',web);
+ put('playlist.m3u',main);
+ put('federal.m3u',main.split('\n').slice(0,1+2*federal.length).join('\n')+'\n');
+ put('backup.m3u',playlist(rows,true));
 }
 function mediaBytes(bytes){
  for(let i=0;i<188 && i+376<bytes.length;i++)
@@ -162,7 +175,7 @@ function fallback(c){
 const local=process.argv.includes('--local');
 async function main(){
  const entries=parse(catalogue,groups);
- const old=fs.readFileSync('playlist.m3u','utf8').trim().split(/\r?\n/);
+ const old=fs.readFileSync('web.m3u','utf8').trim().split(/\r?\n/);
  const permitted=new Set(entries.flatMap(c=>c.urls));
  const prev=new Set(old.filter(l=>/^https?:\/\//.test(l)));
  if(prev.size<72||[...prev].some(u=>!permitted.has(u)))throw Error('Проверьте изменения списка вручную. Исходный файл сохранён.');
@@ -204,8 +217,7 @@ async function main(){
   if(result.status===0)report.guide=Number(result.stdout);else console.warn('XMLTV:',result.stderr.slice(0,200));
   fs.unlinkSync('.guide.xml');
  }
- put('playlist.m3u',playlist(rows));
- put('backup.m3u',playlist(rows,true));
+ writePlaylists(rows);
  put('status.json',JSON.stringify(report,null,2)+'\n');
  console.log(JSON.stringify(report));
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,

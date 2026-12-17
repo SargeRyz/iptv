@@ -164,7 +164,7 @@ $('link').onclick=()=>copy($('link'),current.url,'Ссылка на эфир');
 $('start').onclick=()=>play(current);
 $('q').oninput=$('group').onchange=show;
 async function load(){
- for(const url of [source,'playlist.m3u']){
+ for(const url of [new URL('web.m3u',source),'web.m3u',source,'playlist.m3u']){
   try{
    const res=await fetch(url,{cache:'no-cache'});
    if(!res.ok)continue;
@@ -178,7 +178,7 @@ async function load(){
  }
  if(!channels.length){$('name').textContent='Список недоступен';message('Обновите страницу или откройте ссылку M3U в плеере.');return}
  for(const g of new Set(channels.map(c=>c.group)))$('group').add(new Option(g,g));
- select(channels.find(c=>c.name==='Мир')||channels[0]);show();
+ select(channels[0]);show();
 }
 load();
 </script></body></html>
