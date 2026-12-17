@@ -2,11 +2,17 @@ const assert=require('node:assert/strict'),fs=require('node:fs');
 const read=f=>fs.readFileSync(f,'utf8');
 const status=JSON.parse(read('status.json')),guide=JSON.parse(read('guide.json'));
 const catalogue=new Map(read('catalogue.txt').trim().split('\n').map(l=>{const r=l.split('|');return [r[0],r.slice(5)]}));
+const {federal,groups,hd,parse,choose}=require('./check.cjs');
+const quality=new Map(Object.entries(JSON.parse(read('quality.json'))));
+assert.equal(status.minHeight,720);
+assert.equal(quality.size,status.streams);
+const expected=choose(parse(read('catalogue.txt'),groups),quality,new Set());
+const national=federal.filter(name=>expected.some(c=>c.name===name));
 const names=new Set(),urls=new Set(),ids=new Set(),reserve=new Set();
 const main=read('playlist.m3u');
 assert.equal(main,read('web.m3u').replace(/ x-backup="[^"]*"/g,''));
-assert.equal(read('federal.m3u'),main.split('\n').slice(0,41).join('\n')+'\n');
-assert.deepEqual([...main.matchAll(/tvg-name="([^"]+)"/g)].slice(0,3).map(m=>m[1]),['Россия 1','НТВ','Домашний']);
+assert.equal(read('federal.m3u'),main.split('\n').slice(0,1+national.length*2).join('\n')+'\n');
+assert.deepEqual([...main.matchAll(/tvg-name="([^"]+)"/g)].slice(0,national.length).map(m=>m[1]),national);
 for(const name of ['web.m3u','backup.m3u']){
  const [header,...lines]=read(name).trim().split('\n');
  assert(header.startsWith('#EXTM3U url-tvg="https://iptvx.one/EPG_LITE"'));assert.equal(lines.length%2,0);
@@ -16,27 +22,33 @@ for(const name of ['web.m3u','backup.m3u']){
   const title=attrs['tvg-name'];
   assert(tag.startsWith('#EXTINF:-1 '));assert(attrs['tvg-id']&&title&&attrs['group-title']);
   assert(attrs['tvg-logo'].startsWith('https://'));assert(catalogue.get(title)?.includes(url),title);
+  const video=quality.get(url);
+  assert(hd(video)&&video.height>=720,title+' — нет HD');
+  assert.equal(attrs['x-resolution'],video.width+'x'+video.height,title);
   assert(!urls.has(url));urls.add(url);
   if(name==='web.m3u'){
    assert.equal(+attrs['tvg-chno'],1+i/2);
-   if(i<40)assert.equal(attrs['group-title'],'Основные');
+   assert.equal(title,expected[i/2].name);
+   assert.equal(video.height,quality.get(expected[i/2].primary).height);
+   if(i<national.length*2)assert.equal(attrs['group-title'],'Основные');
    assert(!names.has(title));names.add(title);
    assert(!ids.has(attrs['tvg-id']),title);ids.add(attrs['tvg-id']);
    for(const u of (attrs['x-backup']||'').split('|').filter(Boolean)){assert(catalogue.get(title).includes(u));reserve.add(u)}
   }else assert(reserve.delete(url));
  }
 }
-assert.equal(reserve.size,0);assert(names.size>=72&&names.size<=catalogue.size);assert.equal(names.size,status.channels);
+assert.equal(reserve.size,0);assert.equal(names.size,expected.length);assert.equal(urls.size,status.passed);assert.equal(urls.size-names.size,status.backupStreams);assert.equal(names.size,status.channels);
 const [header,...lines]=main.trim().split('\n');
 const nature=[header];
 let count=0;
 for(const group of ['Природа и наука','Природа и наука • EN']){
- const start=count;
+
  for(let i=0;i<lines.length;i+=2){
   if(lines[i].includes('group-title="'+group+'"'))nature.push(lines[i].replace(/tvg-chno="\d+"/,'tvg-chno="'+(++count)+'"'),lines[i+1]);
  }
- assert(count>start,'Нет каналов в группе '+group);
+
 }
+assert.equal(count,status.nature);assert.equal(national.length,status.federal);
 assert.equal(read('nature.m3u'),nature.join('\n')+'\n');
 assert(Object.keys(guide).length>10);
 new Function(read('lampa.js'));new Function(read('index.html').split('<script>').pop().split('</script>')[0]);

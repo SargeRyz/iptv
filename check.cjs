@@ -17,7 +17,7 @@ function parse(data,groups){
  const items=data.trim().split('\n').map((line,i)=>{
   const [name,g,epg,cid,logo,...urls]=line.split('|');
   if(!name||!groups[g]||!urls.length||urls.some(u=>!streamURL(u)||!/^https?:\/\/[a-z0-9.-]+(:\d+)?\/[^"\s?#]+\.m3u8$/i.test(u)))throw Error('Некорректная запись '+(i+1));
-  return {name,group:groups[g],epg,cid,logo:logo.replace(/^~/,'https://ngrch.github.io/iptv/logos/'),urls,base:i<72};
+  return {name,group:groups[g],epg,cid,logo:logo.replace(/^~/,'https://ngrch.github.io/iptv/logos/'),urls};
  });
  if(new Set(items.map(c=>normal(c.name))).size!==items.length)throw Error('Повтор канала');
  return items;
@@ -27,17 +27,20 @@ function ordered(rows){
  const rank=c=>federal.includes(c.name)?federal.indexOf(c.name):federal.length+(c.group==='Основные'?0:1);
  return rows.sort((a,b)=>rank(a)-rank(b));
 }
-function choose(items,ok,previous,existingTags){
+const minHeight=720;
+function hd(record){
+ return record && Number.isInteger(record.height) && record.height>=minHeight &&
+  record.width>0 && record.video && record.audio && !record.error;
+}
+function choose(items,quality,previous){
  const published=[];
  for(const c of items){
-  const confirmed=c.urls.filter(u=>ok.has(u));
-  const old=c.urls.find(u=>previous.has(u));
-  if(!confirmed.length&&!old&&!c.base)continue;
-  const secure=confirmed.find(u=>u.startsWith('https://'));
-  const primary=(ok.has(old)&&old.startsWith('https://')&&old)||secure||(ok.has(old)&&old)||confirmed[0]||old||c.urls[0];
-  const saved=existingTags.get(old)?.match(/x-backup="([^"]*)"/)?.[1]?.split('|')||[];
-  const alternatives=c.urls.filter(u=>u!==primary&&(ok.has(u)||saved.includes(u)||u===old)).sort((a,b)=>Number(ok.has(b))-Number(ok.has(a)));
-  published.push({...c,primary,alternatives,verified:ok.has(primary)});
+  const confirmed=c.urls.filter(u=>hd(quality.get(u)));
+  if(!confirmed.length)continue;
+  confirmed.sort((a,b)=>quality.get(b).height-quality.get(a).height ||
+   Number(b.startsWith('https:'))-Number(a.startsWith('https:')) || Number(previous.has(b))-Number(previous.has(a)));
+  const [primary,...alternatives]=confirmed;
+  published.push({...c,primary,alternatives,quality});
  }
  return ordered(published);
 }
@@ -46,49 +49,24 @@ function playlist(channels,backup=false){
  channels.forEach((c,i)=>{
   const sources=backup?c.alternatives:[c.primary];
   sources.forEach((url,j)=>{
+   const info=c.quality.get(url);
+   if(!hd(info))throw Error("Нет подтверждения HD для "+c.name);
    const label=c.name+(backup?' • резерв '+(j+1):'');
    const alt=backup?'':' x-backup="'+c.alternatives.join('|')+'"';
-   lines.push('#EXTINF:-1 tvg-chno="'+(i+1)+'" tvg-id="'+clean(c.epg||('efir-'+normal(c.name)))+'" tvg-name="'+clean(c.name)+'" tvg-logo="'+clean(c.logo)+'" group-title="'+clean(c.group)+'"'+alt+','+clean(label),url);
+   lines.push('#EXTINF:-1 tvg-chno="'+(i+1)+'" x-resolution="'+info.width+'x'+info.height+'" tvg-id="'+clean(c.epg||('efir-'+normal(c.name)))+'" tvg-name="'+clean(c.name)+'" tvg-logo="'+clean(c.logo)+'" group-title="'+clean(c.group)+'"'+alt+','+clean(label),url);
   });
  });
  return lines.join('\n')+'\n';
 }
 function writePlaylists(rows){
- if(!federal.every((name,i)=>rows[i]?.name===name))throw Error('Неполный список федеральных каналов');
+ const national=rows.filter(c=>federal.includes(c.name));
  const web=playlist(rows),main=web.replace(/ x-backup="[^"]*"/g,'');
  put('web.m3u',web);
  put('playlist.m3u',main);
- put('federal.m3u',main.split('\n').slice(0,1+2*federal.length).join('\n')+'\n');
+ put('federal.m3u',main.split('\n').slice(0,1+2*national.length).join('\n')+'\n');
  const nature=[groups[15],groups[16]].flatMap(group=>rows.filter(c=>c.group===group));
  put('nature.m3u',playlist(nature).replace(/ x-backup="[^"]*"/g,''));
  put('backup.m3u',playlist(rows,true));
-}
-function mediaBytes(bytes){
- for(let i=0;i<188 && i+376<bytes.length;i++)
-  if(bytes[i]===71&&bytes[i+188]===71&&bytes[i+376]===71)return true;
- return bytes.length>=512&&['moof','styp','ftyp','sidx','mdat','emsg'].includes(String.fromCharCode(...bytes.slice(4,8)));
-}
-async function test(url,get,resolve,depth=0){
- if(depth>3)return false;
- const [body,final]=await get(url,1024*1024);
- const lines=body.toString('utf8').trim().split(/\r?\n/).map(x=>x.trim()).filter(Boolean);
- if(lines[0]!=='#EXTM3U'||lines.includes('#EXT-X-ENDLIST')||lines.some(x=>x.startsWith('#EXT-X-KEY')&&!x.includes('METHOD=NONE')))return false;
- const variants=[],parts=[];
- for(let i=0;i<lines.length;i++){
-  if(lines[i].startsWith('#EXT-X-STREAM-INF:')&&lines[i+1]&&!lines[i+1].startsWith('#'))variants.push(lines[i+1]);
-  if(lines[i].startsWith('#EXTINF:')){
-   const part=lines.slice(i+1).find(x=>!x.startsWith('#'));if(part)parts.push(part);
-  }
- }
- if(variants.length){
-  for(const v of variants.slice(0,2)){
-   try{if(await test(resolve(v,final),get,resolve,depth+1))return true}catch{}
-  }
-  return false;
- }
- if(!parts.length)return false;
- const [chunk]=await get(resolve(parts[Math.max(parts.length-2,0)],final),32768,true);
- return mediaBytes(chunk);
 }
 const fs=require('node:fs'),https=require('node:https'),dns=require('node:dns'),zlib=require('node:zlib');
 const put=(p,s)=>fs.writeFileSync(p,s);
@@ -171,31 +149,34 @@ function fallback(c){
  return 'https://sargeryz.github.io/iptv/'+file;
 }
 const local=process.argv.includes('--local');
+function readMeasurements(files,entries){
+ const owners=new Map(entries.flatMap(c=>c.urls.map(u=>[u,c.name])));
+ const measurements=new Map();
+ for(const file of files){
+  for(const line of fs.readFileSync(file,'utf8').split(/\r?\n/).filter(Boolean)){
+   const {url,name,...record}=JSON.parse(line);
+   if(owners.get(url)!==name)throw Error('Источник отсутствует в каталоге');
+   const last=measurements.get(url);
+   if(!last||!record.error)measurements.set(url,record);
+  }
+ }
+ if(measurements.size!==owners.size)throw Error('Проверены не все источники');
+ return measurements;
+}
 async function main(){
  const entries=parse(catalogue,groups);
  const old=fs.readFileSync('web.m3u','utf8').trim().split(/\r?\n/);
  const permitted=new Set(entries.flatMap(c=>c.urls));
  const prev=new Set(old.filter(l=>/^https?:\/\//.test(l)));
- if(prev.size<72||[...prev].some(u=>!permitted.has(u)))throw Error('Проверьте изменения списка вручную. Исходный файл сохранён.');
+
  const existing=new Map();
  old.forEach((s,i)=>{if(s.startsWith('#EXTINF:'))existing.set(old[i+1],s)});
- const tasks=[...permitted],ok=new Set(),busy=new Map();
- const meta=metadata(entries);
- async function worker(){
-  while(tasks.length){
-   const i=tasks.findIndex(v=>(busy.get(new URL(v).hostname)||0)<3);
-   if(i<0)break;
-   const u=tasks.splice(i,1)[0],host=new URL(u).hostname;
-   busy.set(host,(busy.get(host)||0)+1);
-   try{if(await test(u,request,resolve))ok.add(u)}catch{}finally{busy.set(host,busy.get(host)-1)}
-  }
- }
- if(local){
-  for(const name of ['safari','confirmed'])for(const url of fs.readFileSync('../'+name+'.txt','utf8').trim().split('\n'))if(permitted.has(url))ok.add(url);
- }else await Promise.all(Array.from({length:14},worker));
- const matched=await meta;
- const rows=choose(entries,ok,prev,existing);
- if(ok.size<10||rows.length<prev.size)throw Error('Слишком мало подтверждений. Публикация отменена.');
+ const quality=readMeasurements(process.argv.slice(2).filter(s=>!s.startsWith('--')),entries);
+ const rows=choose(entries,quality,prev);
+ const lastReport=JSON.parse(fs.readFileSync('status.json','utf8'));
+ if(rows.length<10||lastReport.minHeight===minHeight&&rows.length<prev.size/2)
+  throw Error('Недостаточно подтверждений HD. Проверьте работу узла проверки.');
+ const matched=await metadata(entries);
  fs.mkdirSync('badges',{recursive:true});
  let logos=0;
  for(const c of rows){
@@ -206,10 +187,24 @@ async function main(){
   if(c.logo)logos++;else c.logo=fallback(c);
   if(!c.epg&&tag.includes(' x-backup='))c.epg=tag.match(/tvg-id="([^"]+)"/)?.[1]||'';
  }
- const report={source:local?'local':'GitHub Actions',withBackups:rows.filter(c=>c.alternatives.length).length,checked:new Date().toISOString(),channels:rows.length,available:rows.filter(c=>c.verified).length,streams:permitted.size,passed:ok.size,logos,matchedInCatalogue:matched,
-  reserves:rows.filter(c=>c.alternatives.some(u=>ok.has(u))).length,
-  unconfirmed:rows.filter(c=>!c.verified).map(c=>c.name),
-  rejected:entries.filter(c=>!rows.some(r=>r.name===c.name)).map(c=>c.name)};
+ const passed=[...quality.values()].filter(hd).length;
+ const withBackups=rows.filter(c=>c.alternatives.length).length;
+ const excluded=entries.filter(c=>!rows.some(r=>r.name===c.name));
+ const below=c=>c.urls.some(u=>quality.get(u).height<minHeight);
+ const report={
+  source:local?'local':'GitHub Actions',checked:new Date().toISOString(),minHeight,
+  channels:rows.length,available:rows.length,streams:permitted.size,passed,withBackups,
+  backupStreams:passed-rows.length,logos,matchedInCatalogue:matched,
+  federal:rows.filter(c=>federal.includes(c.name)).length,
+  nature:rows.filter(c=>[groups[15],groups[16]].includes(c.group)).length,
+  resolution:{},belowMinimum:excluded.filter(below).map(c=>c.name),
+  unconfirmed:excluded.filter(c=>!below(c)).map(c=>c.name)
+ };
+ for(const row of rows){
+  const h=quality.get(row.primary).height;
+  report.resolution[h]=(report.resolution[h]||0)+1;
+ }
+ put('quality.json',JSON.stringify(Object.fromEntries([...permitted].map(u=>[u,quality.get(u)])),null,2)+'\n');
  if(fs.existsSync('.guide.xml')){
   const result=require('node:child_process').spawnSync('python3',['guide.py'],{input:JSON.stringify(rows.map(c=>c.epg).filter(Boolean)),encoding:'utf8'});
   if(result.status===0)report.guide=Number(result.stdout);else console.warn('XMLTV:',result.stderr.slice(0,200));
@@ -217,8 +212,9 @@ async function main(){
  }
  writePlaylists(rows);
  put('status.json',JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify(report));
+ console.log('Каналов HD:',rows.length,'включая Full HD и выше:',rows.filter(c=>quality.get(c.primary).height>=1080).length);
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
-  '## Эфир\nВ списке '+rows.length+' каналов. С узла проверки доступно '+report.available+'. У '+report.reserves+' каналов ответил дополнительный источник. Логотипов в каталогах '+logos+'.\n');
+  '## Эфир HD\nПроверено '+permitted.size+' источников. В списке '+rows.length+' каналов от 720 строк и '+report.backupStreams+' резервных ссылок.\n');
 }
-main().catch(e=>{console.error(e.message);process.exitCode=1});
+if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
+module.exports={federal,groups,choose,playlist,hd,parse,readMeasurements};
