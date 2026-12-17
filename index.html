@@ -177,6 +177,15 @@ async function load(){
   }catch{}
  }
  if(!channels.length){$('name').textContent='Список недоступен';message('Обновите страницу или откройте ссылку M3U в плеере.');return}
+ // These two feeds started reliably in the browser. Keep the IPTV source as a fallback.
+ for(const c of channels){
+  if(c.name!=='НТВ'&&c.name!=='Домашний')continue;
+  const i=c.backup.findIndex(url=>url.startsWith('https://zabava-htlive.cdn.ngenix.net/'));
+  if(i>=0){
+   const [preferred]=c.backup.splice(i,1);
+   c.backup.unshift(c.url);c.url=preferred;
+  }
+ }
  for(const g of new Set(channels.map(c=>c.group)))$('group').add(new Option(g,g));
  select(channels[0]);show();
 }
