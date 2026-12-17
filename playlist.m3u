@@ -22,11 +22,11 @@ https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8
 #EXTINF:-1 tvg-chno="11" tvg-id="tvcentr" tvg-name="ТВ Центр" tvg-logo="https://ngrch.github.io/iptv/logos/tv_tsentr.png" group-title="Основные",ТВ Центр
 https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8
 #EXTINF:-1 tvg-chno="12" tvg-id="rentv" tvg-name="РЕН ТВ" tvg-logo="https://ngrch.github.io/iptv/logos/ren_tv.png" group-title="Основные",РЕН ТВ
-https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8
 #EXTINF:-1 tvg-chno="13" tvg-id="spas" tvg-name="Спас" tvg-logo="https://ngrch.github.io/iptv/logos/spas.png" group-title="Основные",Спас
 https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8
 #EXTINF:-1 tvg-chno="14" tvg-id="sts" tvg-name="СТС" tvg-logo="https://ngrch.github.io/iptv/logos/sts.png" group-title="Основные",СТС
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
 #EXTINF:-1 tvg-chno="15" tvg-id="tv3-ru" tvg-name="ТВ-3" tvg-logo="https://ngrch.github.io/iptv/logos/tv3.png" group-title="Основные",ТВ-3
 https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
 #EXTINF:-1 tvg-chno="16" tvg-id="piatnica" tvg-name="Пятница!" tvg-logo="https://ngrch.github.io/iptv/logos/pyatnica.png" group-title="Основные",Пятница!
@@ -42,17 +42,17 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
 #EXTINF:-1 tvg-chno="21" tvg-id="sojuzny" tvg-name="Союзный" tvg-logo="https://abc.doas.top/picons/sojuzny.png" group-title="Основные",Союзный
 https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8
 #EXTINF:-1 tvg-chno="22" tvg-id="che" tvg-name="Че!" tvg-logo="https://ngrch.github.io/iptv/logos/che.png" group-title="Основные",Че!
-https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8
 #EXTINF:-1 tvg-chno="23" tvg-id="super" tvg-name="Суббота!" tvg-logo="https://ngrch.github.io/iptv/logos/subbota.png" group-title="Основные",Суббота!
-https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
+https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8
 #EXTINF:-1 tvg-chno="24" tvg-id="tnt4" tvg-name="ТНТ4" tvg-logo="https://ngrch.github.io/iptv/logos/tnt4.png" group-title="Основные",ТНТ4
-https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8
+https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8
 #EXTINF:-1 tvg-chno="25" tvg-id="sts-love" tvg-name="СТС Love" tvg-logo="https://ngrch.github.io/iptv/logos/sts_love.png" group-title="Основные",СТС Love
-https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
+https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8
 #EXTINF:-1 tvg-chno="26" tvg-id="yu" tvg-name="Ю" tvg-logo="https://ngrch.github.io/iptv/logos/you.png" group-title="Основные",Ю
-http://178.134.1.158:8081/U/index.m3u8
+https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8
 #EXTINF:-1 tvg-chno="27" tvg-id="2na2" tvg-name="2x2" tvg-logo="https://ngrch.github.io/iptv/logos/2x2.png" group-title="Основные",2x2
-http://185.23.80.23:8080/2x2/index.m3u8
+https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8
 #EXTINF:-1 tvg-chno="28" tvg-id="moskva-24" tvg-name="Москва 24" tvg-logo="https://ngrch.github.io/iptv/logos/m24.png" group-title="Новости",Москва 24
 https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8
 #EXTINF:-1 tvg-chno="29" tvg-id="efir-рбксанктпетербург" tvg-name="РБК Санкт-Петербург" tvg-logo="https://i.imgur.com/CwhmJby.png" group-title="Новости",РБК Санкт-Петербург
@@ -118,7 +118,7 @@ https://cdn.ntv.ru/vitrina/index.m3u8
 #EXTINF:-1 tvg-chno="59" tvg-id="soyuz" tvg-name="Союз" tvg-logo="https://abc.doas.top/picons/soyuz.png" group-title="Познавательные и шоу",Союз
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
 #EXTINF:-1 tvg-chno="60" tvg-id="muzhskoy" tvg-name="Мужской" tvg-logo="https://abc.doas.top/picons/muzhskoy.png" group-title="Познавательные и шоу",Мужской
-https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
+https://flussonic.mkpnet.ru/tv-55c94e838b306657/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-chno="61" tvg-id="nasha-tema" tvg-name="Наша тема" tvg-logo="https://abc.doas.top/picons/nasha-tema.png" group-title="Природа и наука",Наша тема
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 tvg-chno="62" tvg-id="nadezhda" tvg-name="Надежда" tvg-logo="https://abc.doas.top/picons/nadezhda.png" group-title="Познавательные и шоу",Надежда
@@ -220,7 +220,7 @@ https://cdn.ntv.ru/th_pravo/playlist.m3u8
 #EXTINF:-1 tvg-chno="110" tvg-id="ntv-style" tvg-name="НТВ Стиль" tvg-logo="https://abc.doas.top/picons/ntv-style.png" group-title="Познавательные и шоу",НТВ Стиль
 https://cdn.ntv.ru/th_style/playlist.m3u8
 #EXTINF:-1 tvg-chno="111" tvg-id="prodvizhenie" tvg-name="Продвижение" tvg-logo="https://abc.doas.top/picons/prodvizhenie.png" group-title="Познавательные и шоу",Продвижение
-https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8
+https://flussonic.mkpnet.ru/tv-86cc4bfff941b275/video.m3u8
 #EXTINF:-1 tvg-chno="112" tvg-id="efir-твоетв" tvg-name="Твоё ТВ" tvg-logo="https://i.imgur.com/kKAM7dP.png" group-title="Познавательные и шоу",Твоё ТВ
 https://tvoetv.space/tvoetv/index.m3u8
 #EXTINF:-1 tvg-chno="113" tvg-id="teotv" tvg-name="Тео ТВ" tvg-logo="https://abc.doas.top/picons/teotv.png" group-title="Познавательные и шоу",Тео ТВ
@@ -554,9 +554,9 @@ http://178.134.1.158:8081/viasatnatur/index.m3u8
 #EXTINF:-1 tvg-chno="277" tvg-id="zoopark" tvg-name="ZooПарк" tvg-logo="https://abc.doas.top/picons/zoopark.png" group-title="Природа и наука",ZooПарк
 http://178.134.1.158:8081/zoopark/index.m3u8
 #EXTINF:-1 tvg-chno="278" tvg-id="viasat-explore" tvg-name="viju Explore" tvg-logo="https://abc.doas.top/picons/viasat-explore.png" group-title="Природа и наука",viju Explore
-http://178.134.1.158:8081/viasatexplor/index.m3u8
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 #EXTINF:-1 tvg-chno="279" tvg-id="viasat-history" tvg-name="viju History" tvg-logo="https://abc.doas.top/picons/viasat-history.png" group-title="Природа и наука",viju History
-http://178.134.1.158:8081/viasathistory/index.m3u8
+https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 tvg-chno="280" tvg-id="nauka-20" tvg-name="Наука" tvg-logo="https://abc.doas.top/picons/nauka-20.png" group-title="Природа и наука",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 tvg-chno="281" tvg-id="nano-hd" tvg-name="Nano HD" tvg-logo="https://abc.doas.top/picons/nano-hd.png" group-title="Природа и наука",Nano HD
@@ -564,7 +564,7 @@ http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-chno="282" tvg-id="oxota-i-rybalka" tvg-name="Охота и рыбалка" tvg-logo="https://abc.doas.top/picons/oxota-i-rybalka.png" group-title="Природа и наука",Охота и рыбалка
 http://178.134.1.158:8081/oxotaribalka/index.m3u8
 #EXTINF:-1 tvg-chno="283" tvg-id="moya-planeta" tvg-name="Моя Планета" tvg-logo="https://abc.doas.top/picons/moya-planeta.png" group-title="Природа и наука",Моя Планета
-http://vod.tuva.ru/myplanet/index.m3u8
+https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
 #EXTINF:-1 tvg-chno="284" tvg-id="texno-24" tvg-name="Т24" tvg-logo="https://abc.doas.top/picons/texno-24.png" group-title="Природа и наука",Т24
 http://178.134.1.158:8081/t24/index.m3u8
 #EXTINF:-1 tvg-chno="285" tvg-id="doktor" tvg-name="Доктор" tvg-logo="https://abc.doas.top/picons/doktor.png" group-title="Природа и наука",Доктор
@@ -616,7 +616,7 @@ https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8
 #EXTINF:-1 tvg-chno="308" tvg-id="match-igra" tvg-name="Матч! Игра" tvg-logo="https://abc.doas.top/picons/match-igra.png" group-title="Спорт",Матч! Игра
 https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8
 #EXTINF:-1 tvg-chno="309" tvg-id="match-premier" tvg-name="Матч! Премьер" tvg-logo="https://abc.doas.top/picons/match-premiere.png" group-title="Спорт",Матч! Премьер
-http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8
+https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8
 #EXTINF:-1 tvg-chno="310" tvg-id="match-nash-sport" tvg-name="Матч! Страна" tvg-logo="https://abc.doas.top/picons/match-strana.png" group-title="Спорт",Матч! Страна
 https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8
 #EXTINF:-1 tvg-chno="311" tvg-id="kxl" tvg-name="КХЛ ТВ" tvg-logo="https://abc.doas.top/picons/kxl.png" group-title="Спорт",КХЛ ТВ
