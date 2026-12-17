@@ -9,17 +9,19 @@ https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 #EXTINF:-1 tvg-chno="5" x-resolution="1920x1080" tvg-id="nano-hd" tvg-name="Nano HD" tvg-logo="https://abc.doas.top/picons/nano-hd.png" group-title="Природа и наука",Nano HD
 http://185.23.80.23:8080/NANO_HD/index.m3u8
-#EXTINF:-1 tvg-chno="6" x-resolution="1920x1080" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN",Animal Planet (EN)
+#EXTINF:-1 tvg-chno="6" x-resolution="1920x1080" tvg-id="zhivi-aktivno" tvg-name="Живи активно" tvg-logo="https://abc.doas.top/picons/zhivi-aktivno.png" group-title="Природа и наука",Живи активно
+https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
+#EXTINF:-1 tvg-chno="7" x-resolution="1920x1080" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN",Animal Planet (EN)
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-#EXTINF:-1 tvg-chno="7" x-resolution="1920x1080" tvg-id="efir-discoverychannelen" tvg-name="Discovery Channel (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Природа и наука • EN",Discovery Channel (EN)
+#EXTINF:-1 tvg-chno="8" x-resolution="1920x1080" tvg-id="efir-discoverychannelen" tvg-name="Discovery Channel (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Природа и наука • EN",Discovery Channel (EN)
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
-#EXTINF:-1 tvg-chno="8" x-resolution="1280x720" tvg-id="efir-natgeowilden" tvg-name="Nat Geo Wild (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Природа и наука • EN",Nat Geo Wild (EN)
+#EXTINF:-1 tvg-chno="9" x-resolution="1280x720" tvg-id="efir-natgeowilden" tvg-name="Nat Geo Wild (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Природа и наука • EN",Nat Geo Wild (EN)
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
-#EXTINF:-1 tvg-chno="9" x-resolution="1920x1080" tvg-id="efir-nationalgeographicen" tvg-name="National Geographic (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Природа и наука • EN",National Geographic (EN)
+#EXTINF:-1 tvg-chno="10" x-resolution="1920x1080" tvg-id="efir-nationalgeographicen" tvg-name="National Geographic (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Природа и наука • EN",National Geographic (EN)
 http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
-#EXTINF:-1 tvg-chno="10" x-resolution="1280x720" tvg-id="efir-investigationdiscoveryen" tvg-name="Investigation Discovery (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Природа и наука • EN",Investigation Discovery (EN)
+#EXTINF:-1 tvg-chno="11" x-resolution="1280x720" tvg-id="efir-investigationdiscoveryen" tvg-name="Investigation Discovery (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/960px-InvestigationDiscoveryLogo2020.svg.png" group-title="Природа и наука • EN",Investigation Discovery (EN)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
-#EXTINF:-1 tvg-chno="11" x-resolution="1280x720" tvg-id="efir-travelchannelen" tvg-name="Travel Channel (EN)" tvg-logo="https://i.imgur.com/RmHGeP1.png" group-title="Природа и наука • EN",Travel Channel (EN)
+#EXTINF:-1 tvg-chno="12" x-resolution="1280x720" tvg-id="efir-travelchannelen" tvg-name="Travel Channel (EN)" tvg-logo="https://i.imgur.com/RmHGeP1.png" group-title="Природа и наука • EN",Travel Channel (EN)
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
-#EXTINF:-1 tvg-chno="12" x-resolution="1920x1080" tvg-id="efir-historywarfarenowen" tvg-name="History & Warfare Now (EN)" tvg-logo="https://sargeryz.github.io/iptv/badges/486973746f727920262057617266617265204e6f772028454e29.svg" group-title="Природа и наука • EN",History & Warfare Now (EN)
+#EXTINF:-1 tvg-chno="13" x-resolution="1920x1080" tvg-id="efir-historywarfarenowen" tvg-name="History & Warfare Now (EN)" tvg-logo="https://sargeryz.github.io/iptv/badges/486973746f727920262057617266617265204e6f772028454e29.svg" group-title="Природа и наука • EN",History & Warfare Now (EN)
 https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8

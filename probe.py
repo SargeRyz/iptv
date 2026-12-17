@@ -107,7 +107,7 @@ def measure(url,depth=0,audio_url='',audio_only=False):
                 row=measure(sub,depth+1,urljoin(base,track) if track else audio_url,audio_only)
                 if audio_only:return row
                 results.append(row)
-                if row['height']>=720:return row
+                if row['height']>=720 and row['width']>=1280:return row
             except Exception as e:errors.append(str(e))
         if results:return max(results,key=lambda r:r['height'])
         raise ValueError(errors[0] if errors else 'no variant')

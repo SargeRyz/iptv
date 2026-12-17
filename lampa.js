@@ -21,10 +21,12 @@
   var rows=[],lines=s.split(/\r?\n/);
   lines.forEach(function(line,i){
    if(line.indexOf('#EXTINF:')!==0||!/^https?:\/\/[^"\s]+$/i.test(lines[i+1]||''))return;
+   var size=line.match(/x-resolution="(\d+x(\d+))"/);
+   if(!size||Number(size[2])<720||parseInt(size[1],10)<1280)return;
    var group=(line.match(/group-title="([^"]+)"/)||[])[1]||'Другие';
    var name=line.slice(line.indexOf(',')+1).replace(/[<>&]/g,' ').trim();
    var id=(line.match(/tvg-id="([^"]+)"/)||[])[1];
-   rows.push({guideId:id,title:name,url:lines[i+1],group:group.replace(/[<>&]/g,' '),source:'Эфир',live:true});
+   rows.push({resolution:size[1].replace('x','×'),guideId:id,title:name,url:lines[i+1],group:group.replace(/[<>&]/g,' '),source:'Эфир',live:true});
   });
   return rows;
  }
@@ -55,7 +57,7 @@
        onSelect:function(item){
         if(item.reserve){load(true);return}
         var channels=rows.filter(function(r){return r.group===item.title});
-        channels.forEach(function(row){row.subtitle=now(row)});
+        channels.forEach(function(row){row.subtitle=[row.resolution,now(row)].filter(Boolean).join(' · ')});
         Lampa.Select.show({title:item.title,items:channels,onBack:groups,onSelect:function(channel){
          Lampa.Player.play(channel);
          if(channels.length>1)Lampa.Player.playlist(channels);

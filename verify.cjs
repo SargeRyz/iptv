@@ -4,10 +4,23 @@ const status=JSON.parse(read('status.json')),guide=JSON.parse(read('guide.json')
 const catalogue=new Map(read('catalogue.txt').trim().split('\n').map(l=>{const r=l.split('|');return [r[0],r.slice(5)]}));
 const {federal,groups,hd,parse,choose}=require('./check.cjs');
 const quality=new Map(Object.entries(JSON.parse(read('quality.json'))));
-assert.equal(status.minHeight,720);
+assert.equal(status.minHeight,720);assert.equal(status.minWidth,1280);
 assert.equal(quality.size,status.streams);
+assert.deepEqual(new Set(quality.keys()),new Set([...catalogue.values()].flat()));
+assert.equal([...quality.values()].filter(hd).length,status.passed);
+for(const [width,height,eligible] of [[720,576,false],[720,720,false],[1280,719,false],[1280,720,true],[1920,1080,true]]){
+ assert.equal(hd({width,height,video:'h264',audio:'aac'}),eligible);
+}
+assert(!hd({width:1920,height:1080,video:'h264',audio:null}));
 const expected=choose(parse(read('catalogue.txt'),groups),quality,new Set());
 const national=federal.filter(name=>expected.some(c=>c.name===name));
+const resolution={};
+for(const c of expected){
+ const {height}=quality.get(c.primary);
+ resolution[height]=(resolution[height]||0)+1;
+}
+assert.deepEqual(status.resolution,resolution);
+assert.equal(status.withBackups,expected.filter(c=>c.alternatives.length).length);
 const names=new Set(),urls=new Set(),ids=new Set(),reserve=new Set();
 const main=read('playlist.m3u');
 assert.equal(main,read('web.m3u').replace(/ x-backup="[^"]*"/g,''));
@@ -23,7 +36,7 @@ for(const name of ['web.m3u','backup.m3u']){
   assert(tag.startsWith('#EXTINF:-1 '));assert(attrs['tvg-id']&&title&&attrs['group-title']);
   assert(attrs['tvg-logo'].startsWith('https://'));assert(catalogue.get(title)?.includes(url),title);
   const video=quality.get(url);
-  assert(hd(video)&&video.height>=720,title+' — нет HD');
+  assert(hd(video)&&video.height>=720&&video.width>=1280,title+' — нет HD');
   assert.equal(attrs['x-resolution'],video.width+'x'+video.height,title);
   assert(!urls.has(url));urls.add(url);
   if(name==='web.m3u'){

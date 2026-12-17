@@ -27,10 +27,10 @@ function ordered(rows){
  const rank=c=>federal.includes(c.name)?federal.indexOf(c.name):federal.length+(c.group==='Основные'?0:1);
  return rows.sort((a,b)=>rank(a)-rank(b));
 }
-const minHeight=720;
+const minWidth=1280,minHeight=720;
 function hd(record){
  return record && Number.isInteger(record.height) && record.height>=minHeight &&
-  record.width>0 && record.video && record.audio && !record.error;
+  Number.isInteger(record.width) && record.width>=minWidth && !!record.video && !!record.audio && !record.error;
 }
 function choose(items,quality,previous){
  const published=[];
@@ -115,7 +115,7 @@ async function metadata(items){
  }catch(e){console.warn('Каталог логотипов',e.message)}
  let guide=[];
  try{
-  let [xml]=local?[fs.readFileSync('../epg.gz')]:await request(EPG,70000000);
+  let [xml]=local?[fs.readFileSync(process.env.EPG_FILE||'../epg.gz')]:await request(EPG,70000000);
   if(xml[0]===31&&xml[1]===139)xml=zlib.gunzipSync(xml,{maxOutputLength:360000000});
   const result=require('node:child_process').spawnSync('python3',['-c',
    'import json,sys,xml.etree.ElementTree as ET\nrows=[]\nfor _,el in ET.iterparse(sys.stdin.buffer):\n if el.tag=="programme": break\n if el.tag=="channel":\n  rows.append([el.get("id"),[x.text for x in el.findall("display-name")],next((x.get("src","") for x in el.findall("icon")),"")])\n  el.clear()\nprint(json.dumps(rows))'
@@ -149,6 +149,7 @@ function fallback(c){
  return 'https://sargeryz.github.io/iptv/'+file;
 }
 const local=process.argv.includes('--local');
+const combine=process.argv.includes('--combine');
 function readMeasurements(files,entries){
  const owners=new Map(entries.flatMap(c=>c.urls.map(u=>[u,c.name])));
  const measurements=new Map();
@@ -172,8 +173,19 @@ async function main(){
  const existing=new Map();
  old.forEach((s,i)=>{if(s.startsWith('#EXTINF:'))existing.set(old[i+1],s)});
  const quality=readMeasurements(process.argv.slice(2).filter(s=>!s.startsWith('--')),entries);
- const rows=choose(entries,quality,prev);
  const lastReport=JSON.parse(fs.readFileSync('status.json','utf8'));
+ if(combine){
+  const age=Date.now()-Date.parse(lastReport.checked);
+  if(!local||lastReport.source!=='GitHub Actions'||!(age>=0&&age<3600000))throw Error('Нужны свежие результаты с GitHub');
+  const remote=JSON.parse(fs.readFileSync('quality.json','utf8'));
+  for(const [url,measured] of quality){
+   const other=remote[url];
+   if(!other)throw Error('Состав каталога изменился');
+   // Prefer the later server measurement when both nodes decoded the URL.
+   if(!other.error||measured.error)quality.set(url,other);
+  }
+ }
+ const rows=choose(entries,quality,prev);
  if(rows.length<10||lastReport.minHeight===minHeight&&rows.length<prev.size/2)
   throw Error('Недостаточно подтверждений HD. Проверьте работу узла проверки.');
  const matched=await metadata(entries);
@@ -190,9 +202,9 @@ async function main(){
  const passed=[...quality.values()].filter(hd).length;
  const withBackups=rows.filter(c=>c.alternatives.length).length;
  const excluded=entries.filter(c=>!rows.some(r=>r.name===c.name));
- const below=c=>c.urls.some(u=>quality.get(u).height<minHeight);
+ const below=c=>c.urls.some(u=>quality.get(u).height<minHeight||quality.get(u).width<minWidth);
  const report={
-  source:local?'local':'GitHub Actions',checked:new Date().toISOString(),minHeight,
+  source:combine?'Mac + GitHub Actions':local?'local':'GitHub Actions',checked:new Date().toISOString(),minWidth,minHeight,
   channels:rows.length,available:rows.length,streams:permitted.size,passed,withBackups,
   backupStreams:passed-rows.length,logos,matchedInCatalogue:matched,
   federal:rows.filter(c=>federal.includes(c.name)).length,
@@ -214,7 +226,7 @@ async function main(){
  put('status.json',JSON.stringify(report,null,2)+'\n');
  console.log('Каналов HD:',rows.length,'включая Full HD и выше:',rows.filter(c=>quality.get(c.primary).height>=1080).length);
  if(process.env.GITHUB_STEP_SUMMARY)fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,
-  '## Эфир HD\nПроверено '+permitted.size+' источников. В списке '+rows.length+' каналов от 720 строк и '+report.backupStreams+' резервных ссылок.\n');
+  '## Эфир HD\nПроверено '+permitted.size+' источников. В списке '+rows.length+' каналов от 1280×720 и '+report.backupStreams+' резервных ссылок.\n');
 }
 if(require.main===module)main().catch(e=>{console.error(e.message);process.exitCode=1});
 module.exports={federal,groups,choose,playlist,hd,parse,readMeasurements};
