@@ -2,7 +2,7 @@
 #EXTINF:-1 tvg-chno="1" tvg-id="nasha-tema" tvg-name="Наша тема" tvg-logo="https://abc.doas.top/picons/nasha-tema.png" group-title="Природа и наука",Наша тема
 https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-id="neizvestnaya-rosia" tvg-name="Неизвестная Россия" tvg-logo="https://abc.doas.top/picons/neizvestnaya-rosia.png" group-title="Природа и наука",Неизвестная Россия
-https://cdn.ntv.ru/unknown_russia/playlist.m3u8
+http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
 #EXTINF:-1 tvg-chno="3" tvg-id="neizvestnaya-planeta" tvg-name="Неизвестная планета" tvg-logo="https://abc.doas.top/picons/neizvestnaya-planeta.png" group-title="Природа и наука",Неизвестная планета
 https://stitch.teletarget.ru/peerstv/terra/index.m3u8
 #EXTINF:-1 tvg-chno="4" tvg-id="bolshaya-azia" tvg-name="Большая Азия" tvg-logo="https://abc.doas.top/picons/bolshaya-azia.png" group-title="Природа и наука",Большая Азия
@@ -14,9 +14,9 @@ http://178.134.1.158:8081/viasatnatur/index.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-id="zoopark" tvg-name="ZooПарк" tvg-logo="https://abc.doas.top/picons/zoopark.png" group-title="Природа и наука",ZooПарк
 http://178.134.1.158:8081/zoopark/index.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-id="viasat-explore" tvg-name="viju Explore" tvg-logo="https://abc.doas.top/picons/viasat-explore.png" group-title="Природа и наука",viju Explore
-https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
+http://178.134.1.158:8081/viasatexplor/index.m3u8
 #EXTINF:-1 tvg-chno="9" tvg-id="viasat-history" tvg-name="viju History" tvg-logo="https://abc.doas.top/picons/viasat-history.png" group-title="Природа и наука",viju History
-https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
+http://178.134.1.158:8081/viasathistory/index.m3u8
 #EXTINF:-1 tvg-chno="10" tvg-id="nauka-20" tvg-name="Наука" tvg-logo="https://abc.doas.top/picons/nauka-20.png" group-title="Природа и наука",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 tvg-chno="11" tvg-id="nano-hd" tvg-name="Nano HD" tvg-logo="https://abc.doas.top/picons/nano-hd.png" group-title="Природа и наука",Nano HD
@@ -24,7 +24,7 @@ http://185.23.80.23:8080/NANO_HD/index.m3u8
 #EXTINF:-1 tvg-chno="12" tvg-id="oxota-i-rybalka" tvg-name="Охота и рыбалка" tvg-logo="https://abc.doas.top/picons/oxota-i-rybalka.png" group-title="Природа и наука",Охота и рыбалка
 http://178.134.1.158:8081/oxotaribalka/index.m3u8
 #EXTINF:-1 tvg-chno="13" tvg-id="moya-planeta" tvg-name="Моя Планета" tvg-logo="https://abc.doas.top/picons/moya-planeta.png" group-title="Природа и наука",Моя Планета
-https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+http://vod.tuva.ru/myplanet/index.m3u8
 #EXTINF:-1 tvg-chno="14" tvg-id="texno-24" tvg-name="Т24" tvg-logo="https://abc.doas.top/picons/texno-24.png" group-title="Природа и наука",Т24
 http://178.134.1.158:8081/t24/index.m3u8
 #EXTINF:-1 tvg-chno="15" tvg-id="doktor" tvg-name="Доктор" tvg-logo="https://abc.doas.top/picons/doktor.png" group-title="Природа и наука",Доктор
