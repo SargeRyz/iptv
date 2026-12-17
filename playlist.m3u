@@ -539,3 +539,17 @@ https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
 https://bloomberg.com/media-manifest/streams/us.m3u8
 #EXTINF:-1 tvg-chno="270" tvg-id="efir-bloombergtv+" tvg-name="Bloomberg TV+" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Мир • Новости" x-backup="",Bloomberg TV+
 https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+#EXTINF:-1 tvg-chno="271" tvg-id="viasat-nature" tvg-name="viju Nature" tvg-logo="https://abc.doas.top/picons/viasat-nature.png" group-title="Природа и наука" x-backup="",viju Nature
+http://178.134.1.158:8081/viasatnatur/index.m3u8
+#EXTINF:-1 tvg-chno="272" tvg-id="zoopark" tvg-name="ZooПарк" tvg-logo="https://abc.doas.top/picons/zoopark.png" group-title="Природа и наука" x-backup="",ZooПарк
+http://178.134.1.158:8081/zoopark/index.m3u8
+#EXTINF:-1 tvg-chno="273" tvg-id="viasat-explore" tvg-name="viju Explore" tvg-logo="https://abc.doas.top/picons/viasat-explore.png" group-title="Природа и наука" x-backup="http://178.134.1.158:8081/viasatexplor/index.m3u8",viju Explore
+https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
+#EXTINF:-1 tvg-chno="274" tvg-id="viasat-history" tvg-name="viju History" tvg-logo="https://abc.doas.top/picons/viasat-history.png" group-title="Природа и наука" x-backup="http://178.134.1.158:8081/viasathistory/index.m3u8",viju History
+https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
+#EXTINF:-1 tvg-chno="275" tvg-id="nauka-20" tvg-name="Наука" tvg-logo="https://abc.doas.top/picons/nauka-20.png" group-title="Природа и наука" x-backup="",Наука
+http://178.134.1.158:8081/nauka/index.m3u8
+#EXTINF:-1 tvg-chno="276" tvg-id="nano-hd" tvg-name="Nano HD" tvg-logo="https://abc.doas.top/picons/nano-hd.png" group-title="Природа и наука" x-backup="",Nano HD
+http://185.23.80.23:8080/NANO_HD/index.m3u8
+#EXTINF:-1 tvg-chno="277" tvg-id="oxota-i-rybalka" tvg-name="Охота и рыбалка" tvg-logo="https://abc.doas.top/picons/oxota-i-rybalka.png" group-title="Природа и наука" x-backup="",Охота и рыбалка
+http://178.134.1.158:8081/oxotaribalka/index.m3u8

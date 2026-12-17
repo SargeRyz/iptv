@@ -125,3 +125,7 @@ https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 #EXTINF:-1 tvg-chno="268" tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://abc.doas.top/picons/cgtn.png" group-title="Мир • Новости",CGTN • резерв 1
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
+#EXTINF:-1 tvg-chno="273" tvg-id="viasat-explore" tvg-name="viju Explore" tvg-logo="https://abc.doas.top/picons/viasat-explore.png" group-title="Природа и наука",viju Explore • резерв 1
+http://178.134.1.158:8081/viasatexplor/index.m3u8
+#EXTINF:-1 tvg-chno="274" tvg-id="viasat-history" tvg-name="viju History" tvg-logo="https://abc.doas.top/picons/viasat-history.png" group-title="Природа и наука",viju History • резерв 1
+http://178.134.1.158:8081/viasathistory/index.m3u8

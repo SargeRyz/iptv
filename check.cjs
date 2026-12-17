@@ -1,4 +1,13 @@
-const groups=["Основные","Новости","Кино и сериалы","Детям","Познавательные и шоу","Спорт","Музыка","Города и регионы","Беларусь","Казахстан","Другие страны","Музыка мира","Мир • Спорт","Мир • Познавательные","Мир • Новости"];
+const groups=["Основные","Новости","Кино и сериалы","Детям","Познавательные и шоу","Спорт","Музыка","Города и регионы","Беларусь","Казахстан","Другие страны","Музыка мира","Мир • Спорт","Мир • Познавательные","Мир • Новости","Природа и наука"];
+// Only these public IPTV origins are allowed to use plain HTTP.
+const httpOrigins=new Set(['http://178.134.1.158:8081','http://185.23.80.23:8080']);
+function streamURL(value){
+ try{
+  const u=new URL(value);
+  return !u.username && !u.password && (httpOrigins.has(u.origin)||
+   (u.protocol==='https:'&&/\.[a-z]{2,}$/i.test(u.hostname)));
+ }catch{return false}
+}
 const catalogue=require('node:fs').readFileSync('catalogue.txt','utf8');
 const RAW='https://raw.githubusercontent.com/SargeRyz/iptv/main/';
 const EPG='https://iptvx.one/EPG_LITE';
@@ -7,7 +16,7 @@ const normal=s=>clean(s).toLowerCase().replace(/ё/g,'е').replace(/[^а-яa-z0-
 function parse(data,groups){
  const items=data.trim().split('\n').map((line,i)=>{
   const [name,g,epg,cid,logo,...urls]=line.split('|');
-  if(!name||!groups[g]||!urls.length||urls.some(u=>!/^https:\/\/[a-z0-9.-]+(:\d+)?\/[^"\s?#]+\.m3u8$/i.test(u)))throw Error('Некорректная запись '+(i+1));
+  if(!name||!groups[g]||!urls.length||urls.some(u=>!streamURL(u)||!/^https?:\/\/[a-z0-9.-]+(:\d+)?\/[^"\s?#]+\.m3u8$/i.test(u)))throw Error('Некорректная запись '+(i+1));
   return {name,group:groups[g],epg,cid,logo:logo.replace(/^~/,'https://ngrch.github.io/iptv/logos/'),urls,base:i<72};
  });
  if(new Set(items.map(c=>normal(c.name))).size!==items.length)throw Error('Повтор канала');
@@ -19,7 +28,8 @@ function choose(items,ok,previous,existingTags){
   const confirmed=c.urls.filter(u=>ok.has(u));
   const old=c.urls.find(u=>previous.has(u));
   if(!confirmed.length&&!old&&!c.base)continue;
-  const primary=(ok.has(old)&&old)||confirmed[0]||old||c.urls[0];
+  const secure=confirmed.find(u=>u.startsWith('https://'));
+  const primary=(ok.has(old)&&old.startsWith('https://')&&old)||secure||(ok.has(old)&&old)||confirmed[0]||old||c.urls[0];
   const saved=existingTags.get(old)?.match(/x-backup="([^"]*)"/)?.[1]?.split('|')||[];
   const alternatives=c.urls.filter(u=>u!==primary&&(ok.has(u)||saved.includes(u)||u===old)).sort((a,b)=>Number(ok.has(b))-Number(ok.has(a)));
   published.push({...c,primary,alternatives,verified:ok.has(primary),old:!!old});
@@ -82,11 +92,12 @@ function lookup(host,options,done){
 }
 async function request(url,limit,part=false,depth=0){
  const target=new URL(url);
- if(depth>4||target.protocol!=='https:'||target.username||target.password||!/\.[a-z]{2,}$/i.test(target.hostname))throw Error('Недопустимый адрес');
+ if(depth>4||!streamURL(url))throw Error('Недопустимый адрес');
  const headers={'User-Agent':'IPTV-Check/1.0 (+https://github.com/SargeRyz/iptv)','Accept-Encoding':'identity'};
  if(part)headers.Range='bytes=0-32767';
  return new Promise((accept,reject)=>{
-  const req=https.get(target,{headers,lookup,agent:false,signal:AbortSignal.timeout(limit>2000000?45000:10000)},res=>{
+  const transport=target.protocol==='http:'?require('node:http'):https;
+  const req=transport.get(target,{headers,lookup,agent:false,signal:AbortSignal.timeout(limit>2000000?45000:10000)},res=>{
    if([301,302,303,307,308].includes(res.statusCode)&&res.headers.location){
     res.destroy();
     try{accept(request(resolve(res.headers.location,url),limit,part,depth+1))}catch(e){reject(e)}
@@ -153,7 +164,7 @@ async function main(){
  const entries=parse(catalogue,groups);
  const old=fs.readFileSync('playlist.m3u','utf8').trim().split(/\r?\n/);
  const permitted=new Set(entries.flatMap(c=>c.urls));
- const prev=new Set(old.filter(l=>l.startsWith('https://')));
+ const prev=new Set(old.filter(l=>/^https?:\/\//.test(l)));
  if(prev.size<72||[...prev].some(u=>!permitted.has(u)))throw Error('Проверьте изменения списка вручную. Исходный файл сохранён.');
  const existing=new Map();
  old.forEach((s,i)=>{if(s.startsWith('#EXTINF:'))existing.set(old[i+1],s)});

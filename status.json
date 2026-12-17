@@ -1,13 +1,13 @@
 {
   "source": "GitHub Actions",
-  "withBackups": 43,
+  "withBackups": 45,
   "checked": "2026-12-16T21:11:53.833Z",
-  "channels": 270,
+  "channels": 277,
   "available": 225,
-  "streams": 382,
+  "streams": 391,
   "passed": 266,
-  "logos": 243,
-  "matchedInCatalogue": 185,
+  "logos": 250,
+  "matchedInCatalogue": 192,
   "reserves": 30,
   "unconfirmed": [
     "Первый отдел",
@@ -98,5 +98,17 @@
     "KN Music TV",
     "Travel & Food TV"
   ],
-  "guide": 151
+  "guide": 158,
+  "localCheck": {
+    "channels": [
+      "viju Nature",
+      "ZooПарк",
+      "viju Explore",
+      "viju History",
+      "Наука",
+      "Nano HD",
+      "Охота и рыбалка"
+    ],
+    "checked": "2026-12-17T07:17:35.043128+00:00"
+  }
 }

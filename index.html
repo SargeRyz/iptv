@@ -102,6 +102,14 @@ function play(c,index=0){
  if(hls){hls.destroy();hls=null}
  video.pause();video.removeAttribute('src');video.load();
  select(c);$('link').onclick=()=>copy($('link'),stream,'Ссылка на эфир');$('cover').hidden=true;message(index?'Пробуем резерв '+index+'…':'Подключаемся…');
+ if(stream.startsWith('http:')&&location.protocol==='https:'){
+  $('cover').hidden=false;
+  $('start').textContent='Скопировать адрес для IPTV';
+  $('start').onclick=()=>copy($('start'),stream,'Скопировать адрес для IPTV');
+  message('Этот поток доступен по HTTP. Откройте его в IPTV-плеере или VLC.');
+  return;
+ }
+ $('start').onclick=()=>play(current);
  function fail(){
   if(run!==session)return;
   run++;clearTimeout(timer);if(streams[index+1])return play(c,index+1);video.onplaying=video.onerror=video.onpause=null;
@@ -137,6 +145,9 @@ function show(){
   const b=document.createElement('button'),num=document.createElement('span');
   b.value=c.n;b.className='row';num.className='num';num.textContent=String(c.n).padStart(2,'0');
   b.append(num);if(c.logo){const icon=new Image();icon.loading='lazy';icon.alt='';icon.width=38;icon.height=30;icon.style.objectFit='contain';icon.onerror=()=>icon.remove();icon.src=c.logo.replace('https://raw.githubusercontent.com/SargeRyz/iptv/main/badges/','badges/');b.append(icon)}b.append(c.name);b.setAttribute('aria-current',String(c===current));
+  if(c.url.startsWith('http:')){
+   const tag=document.createElement('small');tag.textContent='IPTV';tag.style.color='var(--muted)';tag.style.marginLeft='auto';b.append(tag);
+  }
   b.onclick=()=>play(c);list.append(b);
  }
 }
@@ -159,8 +170,8 @@ async function load(){
    if(!res.ok)continue;
    const lines=(await res.text()).split(/\r?\n/);
    for(const [i,line] of lines.entries()){
-    if(!line.startsWith('#EXTINF:')||!lines[i+1]?.startsWith('https://'))continue;
-    channels.push({id:line.match(/tvg-id="([^"]+)"/)?.[1],n:channels.length+1,name:line.slice(line.indexOf(',')+1),group:line.match(/group-title="([^"]+)"/)?.[1]||'Другие',url:lines[i+1].trim(),backup:(line.match(/x-backup="([^"]*)"/)?.[1]||'').split('|').filter(x=>x.startsWith('https://')),logo:line.match(/tvg-logo="(https:\/\/[^"]+)"/)?.[1]});
+    if(!line.startsWith('#EXTINF:')||!/^https?:\/\//.test(lines[i+1]||''))continue;
+    channels.push({id:line.match(/tvg-id="([^"]+)"/)?.[1],n:channels.length+1,name:line.slice(line.indexOf(',')+1),group:line.match(/group-title="([^"]+)"/)?.[1]||'Другие',url:lines[i+1].trim(),backup:(line.match(/x-backup="([^"]*)"/)?.[1]||'').split('|').filter(x=>/^https?:\/\//.test(x)),logo:line.match(/tvg-logo="(https:\/\/[^"]+)"/)?.[1]});
    }
    if(channels.length)break;
   }catch{}

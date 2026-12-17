@@ -20,7 +20,7 @@
  function parse(s){
   var rows=[],lines=s.split(/\r?\n/);
   lines.forEach(function(line,i){
-   if(line.indexOf('#EXTINF:')!==0||!/^https:\/\/[^"\s]+$/i.test(lines[i+1]||''))return;
+   if(line.indexOf('#EXTINF:')!==0||!/^https?:\/\/[^"\s]+$/i.test(lines[i+1]||''))return;
    var group=(line.match(/group-title="([^"]+)"/)||[])[1]||'Другие';
    var name=line.slice(line.indexOf(',')+1).replace(/[<>&]/g,' ').trim();
    var id=(line.match(/tvg-id="([^"]+)"/)||[])[1];

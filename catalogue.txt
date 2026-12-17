@@ -308,3 +308,10 @@ TRT World|14||TRTWorld.tr||https://tv-trtworld.medya.trt.com.tr/master.m3u8
 CGTN|14||CGTN.cn||https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8|https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
 Bloomberg TV US|14||BloombergTV.us||https://bloomberg.com/media-manifest/streams/us.m3u8
 Bloomberg TV+|14||BloombergTV.us||https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+viju Nature|15|viasat-nature|||http://178.134.1.158:8081/viasatnatur/index.m3u8
+ZooПарк|15|zoopark|||http://178.134.1.158:8081/zoopark/index.m3u8
+viju Explore|15|viasat-explore|||https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8|http://178.134.1.158:8081/viasatexplor/index.m3u8
+viju History|15|viasat-history|||https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8|http://178.134.1.158:8081/viasathistory/index.m3u8
+Наука|15|nauka-20|||http://178.134.1.158:8081/nauka/index.m3u8
+Nano HD|15|nano-hd|||http://185.23.80.23:8080/NANO_HD/index.m3u8
+Охота и рыбалка|15|oxota-i-rybalka|||http://178.134.1.158:8081/oxotaribalka/index.m3u8
