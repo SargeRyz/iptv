@@ -319,237 +319,241 @@ https://streaming.astrakhan.ru/telplushd/playlist.m3u8
 https://balancer.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/720-3.m3u8
 #EXTINF:-1 tvg-chno="160" tvg-id="belarus4-gomel" tvg-name="Беларусь 4 Гомель" tvg-logo="https://abc.doas.top/picons/belarus4-gomel.png" group-title="Беларусь" x-backup="",Беларусь 4 Гомель
 https://live.dc.beltelecom.by/trkgomel/trkgomel.stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="161" tvg-id="stv-by" tvg-name="СТВ Беларусь" tvg-logo="https://abc.doas.top/picons/stv-by.png" group-title="Беларусь" x-backup="",СТВ Беларусь
+#EXTINF:-1 tvg-chno="161" tvg-id="belarus4-vitebsk" tvg-name="Беларусь 4 Витебск" tvg-logo="https://abc.doas.top/picons/belarus4-vitebsk.png" group-title="Беларусь" x-backup="",Беларусь 4 Витебск
+https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="162" tvg-id="stv-by" tvg-name="СТВ Беларусь" tvg-logo="https://abc.doas.top/picons/stv-by.png" group-title="Беларусь" x-backup="",СТВ Беларусь
 https://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="162" tvg-id="vitebsk" tvg-name="Витебск" tvg-logo="https://abc.doas.top/picons/vitebsk.png" group-title="Беларусь" x-backup="",Витебск
+#EXTINF:-1 tvg-chno="163" tvg-id="vitebsk" tvg-name="Витебск" tvg-logo="https://abc.doas.top/picons/vitebsk.png" group-title="Беларусь" x-backup="",Витебск
 https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
-#EXTINF:-1 tvg-chno="163" tvg-id="efir-онт" tvg-name="ОНТ" tvg-logo="https://i.imgur.com/LbHdHEk.png" group-title="Беларусь" x-backup="",ОНТ
+#EXTINF:-1 tvg-chno="164" tvg-id="efir-онт" tvg-name="ОНТ" tvg-logo="https://i.imgur.com/LbHdHEk.png" group-title="Беларусь" x-backup="",ОНТ
 https://edge50.dc.beltelecom.by/ont/ont/chunklist_b5160000_sleng.m3u8
-#EXTINF:-1 tvg-chno="164" tvg-id="abaitv" tvg-name="Abai TV" tvg-logo="https://abc.doas.top/picons/abaitv.png" group-title="Казахстан" x-backup="",Abai TV
+#EXTINF:-1 tvg-chno="165" tvg-id="abaitv" tvg-name="Abai TV" tvg-logo="https://abc.doas.top/picons/abaitv.png" group-title="Казахстан" x-backup="",Abai TV
 https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8
-#EXTINF:-1 tvg-chno="165" tvg-id="balapan" tvg-name="Balapan" tvg-logo="https://abc.doas.top/picons/balapan.png" group-title="Казахстан" x-backup="",Balapan
+#EXTINF:-1 tvg-chno="166" tvg-id="balapan" tvg-name="Balapan" tvg-logo="https://abc.doas.top/picons/balapan.png" group-title="Казахстан" x-backup="",Balapan
 https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-#EXTINF:-1 tvg-chno="166" tvg-id="kazakh-tv" tvg-name="Jibek Joly" tvg-logo="https://abc.doas.top/picons/kazakh-tv.png" group-title="Казахстан" x-backup="",Jibek Joly
+#EXTINF:-1 tvg-chno="167" tvg-id="kazakh-tv" tvg-name="Jibek Joly" tvg-logo="https://abc.doas.top/picons/kazakh-tv.png" group-title="Казахстан" x-backup="",Jibek Joly
 https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8
-#EXTINF:-1 tvg-chno="167" tvg-id="ktk-kz" tvg-name="КТК" tvg-logo="https://abc.doas.top/picons/ktk-kz.png" group-title="Казахстан" x-backup="",КТК
+#EXTINF:-1 tvg-chno="168" tvg-id="ktk-kz" tvg-name="КТК" tvg-logo="https://abc.doas.top/picons/ktk-kz.png" group-title="Казахстан" x-backup="",КТК
 https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="168" tvg-id="novoe-televidenie" tvg-name="Новое телевидение" tvg-logo="https://abc.doas.top/picons/novoe-televidenie.png" group-title="Казахстан" x-backup="",Новое телевидение
+#EXTINF:-1 tvg-chno="169" tvg-id="novoe-televidenie" tvg-name="Новое телевидение" tvg-logo="https://abc.doas.top/picons/novoe-televidenie.png" group-title="Казахстан" x-backup="",Новое телевидение
 https://live.zhanafm.kz:8181/memfs/fd715789-382f-4ec6-b4ba-d8e2fde59c7b.m3u8
-#EXTINF:-1 tvg-chno="169" tvg-id="kazakhstan" tvg-name="Qazaqstan" tvg-logo="https://abc.doas.top/picons/kazakhstan.png" group-title="Казахстан" x-backup="",Qazaqstan
+#EXTINF:-1 tvg-chno="170" tvg-id="kazakhstan" tvg-name="Qazaqstan" tvg-logo="https://abc.doas.top/picons/kazakhstan.png" group-title="Казахстан" x-backup="",Qazaqstan
 https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8
-#EXTINF:-1 tvg-chno="170" tvg-id="efir-рикатв" tvg-name="Рика ТВ" tvg-logo="https://i.imgur.com/KJHWZ3B.png" group-title="Казахстан" x-backup="",Рика ТВ
+#EXTINF:-1 tvg-chno="171" tvg-id="efir-рикатв" tvg-name="Рика ТВ" tvg-logo="https://i.imgur.com/KJHWZ3B.png" group-title="Казахстан" x-backup="",Рика ТВ
 https://live-rikatv.cdnvideo.ru/rikatv/rikatv_tcode.sdp/playlist.m3u8
-#EXTINF:-1 tvg-chno="171" tvg-id="silkway" tvg-name="Silk Way" tvg-logo="https://abc.doas.top/picons/silkway.png" group-title="Казахстан" x-backup="",Silk Way
+#EXTINF:-1 tvg-chno="172" tvg-id="silkway" tvg-name="Silk Way" tvg-logo="https://abc.doas.top/picons/silkway.png" group-title="Казахстан" x-backup="",Silk Way
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
-#EXTINF:-1 tvg-chno="172" tvg-id="silk-way-cinema" tvg-name="Silk Way Cinema" tvg-logo="https://abc.doas.top/picons/silk-way-cinema.png" group-title="Казахстан" x-backup="",Silk Way Cinema
+#EXTINF:-1 tvg-chno="173" tvg-id="silk-way-cinema" tvg-name="Silk Way Cinema" tvg-logo="https://abc.doas.top/picons/silk-way-cinema.png" group-title="Казахстан" x-backup="",Silk Way Cinema
 https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
-#EXTINF:-1 tvg-chno="173" tvg-id="ulytau-kz" tvg-name="Ulytau" tvg-logo="https://abc.doas.top/picons/ulytau-kz.png" group-title="Казахстан" x-backup="",Ulytau
+#EXTINF:-1 tvg-chno="174" tvg-id="efir-tdk42" tvg-name="TDK 42" tvg-logo="https://i.imgur.com/iVhdcS7.png" group-title="Казахстан" x-backup="",TDK 42
+https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="175" tvg-id="ulytau-kz" tvg-name="Ulytau" tvg-logo="https://abc.doas.top/picons/ulytau-kz.png" group-title="Казахстан" x-backup="",Ulytau
 https://ulytau.tv/hls/master.m3u8
-#EXTINF:-1 tvg-chno="174" tvg-id="efir-абазатв" tvg-name="АБАЗА-ТВ" tvg-logo="https://i.imgur.com/7Jo7UAf.png" group-title="Другие страны" x-backup="",АБАЗА-ТВ
+#EXTINF:-1 tvg-chno="176" tvg-id="efir-абазатв" tvg-name="АБАЗА-ТВ" tvg-logo="https://i.imgur.com/7Jo7UAf.png" group-title="Другие страны" x-backup="",АБАЗА-ТВ
 https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
-#EXTINF:-1 tvg-chno="175" tvg-id="efir-1tvгрузия" tvg-name="1TV Грузия" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="Другие страны" x-backup="",1TV Грузия
+#EXTINF:-1 tvg-chno="177" tvg-id="efir-1tvгрузия" tvg-name="1TV Грузия" tvg-logo="https://i.imgur.com/FSkYLPK.png" group-title="Другие страны" x-backup="",1TV Грузия
 https://tv.cdn.xsg.ge/gpb-1tv/index.m3u8
-#EXTINF:-1 tvg-chno="176" tvg-id="efir-2tvгрузия" tvg-name="2TV Грузия" tvg-logo="https://i.imgur.com/FJBL6zI.png" group-title="Другие страны" x-backup="",2TV Грузия
+#EXTINF:-1 tvg-chno="178" tvg-id="efir-2tvгрузия" tvg-name="2TV Грузия" tvg-logo="https://i.imgur.com/FJBL6zI.png" group-title="Другие страны" x-backup="",2TV Грузия
 https://tv.cdn.xsg.ge/gpb-2tv/index.m3u8
-#EXTINF:-1 tvg-chno="177" tvg-id="efir-bmgtv" tvg-name="BMG TV" tvg-logo="https://i.imgur.com/vGLkTPA.png" group-title="Другие страны" x-backup="",BMG TV
+#EXTINF:-1 tvg-chno="179" tvg-id="efir-bmgtv" tvg-name="BMG TV" tvg-logo="https://i.imgur.com/vGLkTPA.png" group-title="Другие страны" x-backup="",BMG TV
 https://tv.nucast.tv/lb/ge/bmg/index.m3u8
-#EXTINF:-1 tvg-chno="178" tvg-id="efir-formula" tvg-name="Formula" tvg-logo="https://i.imgur.com/fsqBn8G.png" group-title="Другие страны" x-backup="",Formula
+#EXTINF:-1 tvg-chno="180" tvg-id="efir-formula" tvg-name="Formula" tvg-logo="https://i.imgur.com/fsqBn8G.png" group-title="Другие страны" x-backup="",Formula
 https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8
-#EXTINF:-1 tvg-chno="179" tvg-id="efir-imeditv" tvg-name="Imedi TV" tvg-logo="https://i.imgur.com/94hNyxZ.png" group-title="Другие страны" x-backup="",Imedi TV
+#EXTINF:-1 tvg-chno="181" tvg-id="efir-imeditv" tvg-name="Imedi TV" tvg-logo="https://i.imgur.com/94hNyxZ.png" group-title="Другие страны" x-backup="",Imedi TV
 https://tv.cdn.xsg.ge/imedihd/index.m3u8
-#EXTINF:-1 tvg-chno="180" tvg-id="efir-palitranews" tvg-name="Palitra News" tvg-logo="https://i.imgur.com/BW95PMF.png" group-title="Другие страны" x-backup="",Palitra News
+#EXTINF:-1 tvg-chno="182" tvg-id="efir-palitranews" tvg-name="Palitra News" tvg-logo="https://i.imgur.com/BW95PMF.png" group-title="Другие страны" x-backup="",Palitra News
 https://live.palitranews.ge/hls/palitratv/index.m3u8
-#EXTINF:-1 tvg-chno="181" tvg-id="efir-rionitv" tvg-name="Rioni TV" tvg-logo="https://i.imgur.com/ogMqmth.png" group-title="Другие страны" x-backup="",Rioni TV
+#EXTINF:-1 tvg-chno="183" tvg-id="efir-rionitv" tvg-name="Rioni TV" tvg-logo="https://i.imgur.com/ogMqmth.png" group-title="Другие страны" x-backup="",Rioni TV
 https://video.rionitv.com/hls/live/rioni.m3u8
-#EXTINF:-1 tvg-chno="182" tvg-id="efir-azadtv" tvg-name="Azad TV" tvg-logo="https://i.imgur.com/rDYSoRL.png" group-title="Другие страны" x-backup="",Azad TV
+#EXTINF:-1 tvg-chno="184" tvg-id="efir-azadtv" tvg-name="Azad TV" tvg-logo="https://i.imgur.com/rDYSoRL.png" group-title="Другие страны" x-backup="",Azad TV
 https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1 tvg-chno="183" tvg-id="efir-bakutv" tvg-name="Baku TV" tvg-logo="https://i.imgur.com/r4FzxSg.png" group-title="Другие страны" x-backup="",Baku TV
+#EXTINF:-1 tvg-chno="185" tvg-id="efir-bakutv" tvg-name="Baku TV" tvg-logo="https://i.imgur.com/r4FzxSg.png" group-title="Другие страны" x-backup="",Baku TV
 https://rtmp.baku.tv/hls/bakutv.m3u8
-#EXTINF:-1 tvg-chno="184" tvg-id="efir-ftv" tvg-name="FTV" tvg-logo="https://sargeryz.github.io/iptv/badges/465456.svg" group-title="Другие страны" x-backup="",FTV
+#EXTINF:-1 tvg-chno="186" tvg-id="efir-ftv" tvg-name="FTV" tvg-logo="https://sargeryz.github.io/iptv/badges/465456.svg" group-title="Другие страны" x-backup="",FTV
 https://stream.ftv.az/live/ftv.m3u8
-#EXTINF:-1 tvg-chno="185" tvg-id="efir-kanals" tvg-name="Kanal S" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" group-title="Другие страны" x-backup="",Kanal S
+#EXTINF:-1 tvg-chno="187" tvg-id="efir-kanals" tvg-name="Kanal S" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png" group-title="Другие страны" x-backup="",Kanal S
 https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8
-#EXTINF:-1 tvg-chno="186" tvg-id="efir-vevoreggaetontraphd" tvg-name="Vevo Reggaeton & TrapHD" tvg-logo="https://images.pluto.tv/channels/5f32f397795b750007706448/featuredImage.jpg" group-title="Музыка мира" x-backup="",Vevo Reggaeton & TrapHD
+#EXTINF:-1 tvg-chno="188" tvg-id="efir-vevoreggaetontraphd" tvg-name="Vevo Reggaeton & TrapHD" tvg-logo="https://images.pluto.tv/channels/5f32f397795b750007706448/featuredImage.jpg" group-title="Музыка мира" x-backup="",Vevo Reggaeton & TrapHD
 https://amagicloud-medialive-common016.s3.amazonaws.com/vevo_reggaeton-localnow/playlist.m3u8
-#EXTINF:-1 tvg-chno="187" tvg-id="efir-deluxemusic" tvg-name="Deluxe Music" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="Музыка мира" x-backup="",Deluxe Music
+#EXTINF:-1 tvg-chno="189" tvg-id="efir-deluxemusic" tvg-name="Deluxe Music" tvg-logo="https://i.imgur.com/HimuPPb.png" group-title="Музыка мира" x-backup="",Deluxe Music
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
-#EXTINF:-1 tvg-chno="188" tvg-id="efir-kisstv" tvg-name="Kiss TV" tvg-logo="https://i.imgur.com/NKfVymH.png" group-title="Музыка мира" x-backup="",Kiss TV
+#EXTINF:-1 tvg-chno="190" tvg-id="efir-kisstv" tvg-name="Kiss TV" tvg-logo="https://i.imgur.com/NKfVymH.png" group-title="Музыка мира" x-backup="",Kiss TV
 https://tv.broadcasting.ro/kisstv/a629c031-2170-4ee9-a36d-87a891aa3131.m3u8
-#EXTINF:-1 tvg-chno="189" tvg-id="efir-hotrock" tvg-name="Hot Rock" tvg-logo="https://sargeryz.github.io/iptv/badges/486f7420526f636b.svg" group-title="Музыка мира" x-backup="",Hot Rock
+#EXTINF:-1 tvg-chno="191" tvg-id="efir-hotrock" tvg-name="Hot Rock" tvg-logo="https://sargeryz.github.io/iptv/badges/486f7420526f636b.svg" group-title="Музыка мира" x-backup="",Hot Rock
 https://rpn.bozztv.com/gusa/gusa-hotrock/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-chno="190" tvg-id="efir-v2beat" tvg-name="V2BEAT" tvg-logo="https://www.vibee.tv/wp-content/uploads/2026/05/viib-v2beat-logo-white-300.png" group-title="Музыка мира" x-backup="",V2BEAT
+#EXTINF:-1 tvg-chno="192" tvg-id="efir-v2beat" tvg-name="V2BEAT" tvg-logo="https://www.vibee.tv/wp-content/uploads/2026/05/viib-v2beat-logo-white-300.png" group-title="Музыка мира" x-backup="",V2BEAT
 https://abr.de1se01.v2beat.live/live/live6/chunks.m3u8
-#EXTINF:-1 tvg-chno="191" tvg-id="efir-deejay" tvg-name="DeeJay" tvg-logo="https://i.imgur.com/YV27Chs.png" group-title="Музыка мира" x-backup="",DeeJay
+#EXTINF:-1 tvg-chno="193" tvg-id="efir-deejay" tvg-name="DeeJay" tvg-logo="https://i.imgur.com/YV27Chs.png" group-title="Музыка мира" x-backup="",DeeJay
 https://streamcdnb4-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/playlist.m3u8
-#EXTINF:-1 tvg-chno="192" tvg-id="efir-tvm3" tvg-name="TVM3" tvg-logo="https://i.imgur.com/zNJlFMg.png" group-title="Музыка мира" x-backup="",TVM3
+#EXTINF:-1 tvg-chno="194" tvg-id="efir-tvm3" tvg-name="TVM3" tvg-logo="https://i.imgur.com/zNJlFMg.png" group-title="Музыка мира" x-backup="",TVM3
 https://edge15.vedge.infomaniak.com/livecast/tvm3/index.m3u8
-#EXTINF:-1 tvg-chno="193" tvg-id="efir-spirit" tvg-name="Spirit" tvg-logo="https://i.imgur.com/yCp6vXz.png" group-title="Музыка мира" x-backup="",Spirit
+#EXTINF:-1 tvg-chno="195" tvg-id="efir-spirit" tvg-name="Spirit" tvg-logo="https://i.imgur.com/yCp6vXz.png" group-title="Музыка мира" x-backup="",Spirit
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
-#EXTINF:-1 tvg-chno="194" tvg-id="trace-urban" tvg-name="Trace Urban" tvg-logo="https://abc.doas.top/picons/trace-urban.png" group-title="Музыка мира" x-backup="",Trace Urban
+#EXTINF:-1 tvg-chno="196" tvg-id="trace-urban" tvg-name="Trace Urban" tvg-logo="https://abc.doas.top/picons/trace-urban.png" group-title="Музыка мира" x-backup="",Trace Urban
 https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="195" tvg-id="efir-company" tvg-name="Company" tvg-logo="https://i.imgur.com/ccdwsWj.png" group-title="Музыка мира" x-backup="",Company
+#EXTINF:-1 tvg-chno="197" tvg-id="efir-company" tvg-name="Company" tvg-logo="https://i.imgur.com/ccdwsWj.png" group-title="Музыка мира" x-backup="",Company
 https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist_slita.m3u8
-#EXTINF:-1 tvg-chno="196" tvg-id="efir-supersix" tvg-name="Super Six" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png" group-title="Музыка мира" x-backup="",Super Six
+#EXTINF:-1 tvg-chno="198" tvg-id="efir-supersix" tvg-name="Super Six" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/0a/SuperSix_TV_Logo.png" group-title="Музыка мира" x-backup="",Super Six
 https://5db313b643fd8.streamlock.net:443/SUPERSIXLombardia/SUPERSIXLombardia/playlist.m3u8
-#EXTINF:-1 tvg-chno="197" tvg-id="efir-afrobeats" tvg-name="Afrobeats" tvg-logo="https://sargeryz.github.io/iptv/badges/4166726f6265617473.svg" group-title="Музыка мира" x-backup="",Afrobeats
+#EXTINF:-1 tvg-chno="199" tvg-id="efir-afrobeats" tvg-name="Afrobeats" tvg-logo="https://sargeryz.github.io/iptv/badges/4166726f6265617473.svg" group-title="Музыка мира" x-backup="",Afrobeats
 https://stream.ecable.tv/afrobeats/index.m3u8
-#EXTINF:-1 tvg-chno="198" tvg-id="efir-karolina" tvg-name="Karolina" tvg-logo="https://sargeryz.github.io/iptv/badges/4b61726f6c696e61.svg" group-title="Музыка мира" x-backup="",Karolina
+#EXTINF:-1 tvg-chno="200" tvg-id="efir-karolina" tvg-name="Karolina" tvg-logo="https://sargeryz.github.io/iptv/badges/4b61726f6c696e61.svg" group-title="Музыка мира" x-backup="",Karolina
 https://peer2.tdiradio.com/static/streaming-playlists/hls/4207de1d-52e8-4591-ad9e-218069b864d1/0.m3u8
-#EXTINF:-1 tvg-chno="199" tvg-id="efir-magic" tvg-name="Magic" tvg-logo="https://i.imgur.com/n7bcrrp.png" group-title="Музыка мира" x-backup="",Magic
+#EXTINF:-1 tvg-chno="201" tvg-id="efir-magic" tvg-name="Magic" tvg-logo="https://i.imgur.com/n7bcrrp.png" group-title="Музыка мира" x-backup="",Magic
 https://bss1.neterra.tv/magictv/magictv.m3u8
-#EXTINF:-1 tvg-chno="200" tvg-id="efir-magictv" tvg-name="Magic TV" tvg-logo="https://i.imgur.com/9izrr4d.png" group-title="Музыка мира" x-backup="",Magic TV
+#EXTINF:-1 tvg-chno="202" tvg-id="efir-magictv" tvg-name="Magic TV" tvg-logo="https://i.imgur.com/9izrr4d.png" group-title="Музыка мира" x-backup="",Magic TV
 https://tv.broadcasting.ro/magictv/925f90db-5c88-4190-a53d-5163cdffe6f4.m3u8
-#EXTINF:-1 tvg-chno="201" tvg-id="efir-oxygen" tvg-name="Oxygen" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" group-title="Музыка мира" x-backup="",Oxygen
+#EXTINF:-1 tvg-chno="203" tvg-id="efir-oxygen" tvg-name="Oxygen" tvg-logo="https://oxygenmusic.hu/static/media/logo.png" group-title="Музыка мира" x-backup="",Oxygen
 https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
-#EXTINF:-1 tvg-chno="202" tvg-id="efir-pmcroyale" tvg-name="PMC Royale" tvg-logo="https://sargeryz.github.io/iptv/badges/504d4320526f79616c65.svg" group-title="Музыка мира" x-backup="",PMC Royale
+#EXTINF:-1 tvg-chno="204" tvg-id="efir-pmcroyale" tvg-name="PMC Royale" tvg-logo="https://sargeryz.github.io/iptv/badges/504d4320526f79616c65.svg" group-title="Музыка мира" x-backup="",PMC Royale
 https://pmcrohls.wns.live/hls/stream.m3u8
-#EXTINF:-1 tvg-chno="203" tvg-id="efir-popworld" tvg-name="Popworld" tvg-logo="https://sargeryz.github.io/iptv/badges/506f70776f726c64.svg" group-title="Музыка мира" x-backup="",Popworld
+#EXTINF:-1 tvg-chno="205" tvg-id="efir-popworld" tvg-name="Popworld" tvg-logo="https://sargeryz.github.io/iptv/badges/506f70776f726c64.svg" group-title="Музыка мира" x-backup="",Popworld
 https://janus.xpbroadcasting.com:8443/hls/popworld.m3u8
-#EXTINF:-1 tvg-chno="204" tvg-id="efir-power" tvg-name="Power" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="Музыка мира" x-backup="",Power
+#EXTINF:-1 tvg-chno="206" tvg-id="efir-power" tvg-name="Power" tvg-logo="https://i.imgur.com/XSL1gd7.png" group-title="Музыка мира" x-backup="",Power
 https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlists.m3u8
-#EXTINF:-1 tvg-chno="205" tvg-id="efir-powerdance" tvg-name="Power Dance" tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="Музыка мира" x-backup="https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8",Power Dance
+#EXTINF:-1 tvg-chno="207" tvg-id="efir-powerdance" tvg-name="Power Dance" tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="Музыка мира" x-backup="https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8",Power Dance
 https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="206" tvg-id="efir-powerlove" tvg-name="Power Love" tvg-logo="https://i.imgur.com/0RzUswR.png" group-title="Музыка мира" x-backup="",Power Love
+#EXTINF:-1 tvg-chno="208" tvg-id="efir-powerlove" tvg-name="Power Love" tvg-logo="https://i.imgur.com/0RzUswR.png" group-title="Музыка мира" x-backup="",Power Love
 https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="207" tvg-id="efir-xptv1" tvg-name="XPTV1" tvg-logo="https://i.imgur.com/Ty7GkoN.png" group-title="Музыка мира" x-backup="",XPTV1
+#EXTINF:-1 tvg-chno="209" tvg-id="efir-xptv1" tvg-name="XPTV1" tvg-logo="https://i.imgur.com/Ty7GkoN.png" group-title="Музыка мира" x-backup="",XPTV1
 https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
-#EXTINF:-1 tvg-chno="208" tvg-id="efir-energytvdj" tvg-name="Energy TV DJ" tvg-logo="https://sargeryz.github.io/iptv/badges/456e6572677920545620444a.svg" group-title="Музыка мира" x-backup="",Energy TV DJ
+#EXTINF:-1 tvg-chno="210" tvg-id="efir-energytvdj" tvg-name="Energy TV DJ" tvg-logo="https://sargeryz.github.io/iptv/badges/456e6572677920545620444a.svg" group-title="Музыка мира" x-backup="",Energy TV DJ
 https://59ec5453559f0.streamlock.net/energytvDJ/smil:VIVALIVETV/index.m3u8
-#EXTINF:-1 tvg-chno="209" tvg-id="efir-energytvmusic" tvg-name="Energy TV Music" tvg-logo="https://sargeryz.github.io/iptv/badges/456e65726779205456204d75736963.svg" group-title="Музыка мира" x-backup="",Energy TV Music
+#EXTINF:-1 tvg-chno="211" tvg-id="efir-energytvmusic" tvg-name="Energy TV Music" tvg-logo="https://sargeryz.github.io/iptv/badges/456e65726779205456204d75736963.svg" group-title="Музыка мира" x-backup="",Energy TV Music
 https://59ec5453559f0.streamlock.net/energytvmusic/smil:VIVALIVETV/index.m3u8
-#EXTINF:-1 tvg-chno="210" tvg-id="efir-funradio" tvg-name="Fun Radio" tvg-logo="https://i.imgur.com/wgxuYsQ.png" group-title="Музыка мира" x-backup="",Fun Radio
+#EXTINF:-1 tvg-chno="212" tvg-id="efir-funradio" tvg-name="Fun Radio" tvg-logo="https://i.imgur.com/wgxuYsQ.png" group-title="Музыка мира" x-backup="",Fun Radio
 https://edge15.vedge.infomaniak.com/livecast/ik:funradiovisionhd/manifest.m3u8
-#EXTINF:-1 tvg-chno="211" tvg-id="efir-impact" tvg-name="Impact" tvg-logo="https://sargeryz.github.io/iptv/badges/496d70616374.svg" group-title="Музыка мира" x-backup="",Impact
+#EXTINF:-1 tvg-chno="213" tvg-id="efir-impact" tvg-name="Impact" tvg-logo="https://sargeryz.github.io/iptv/badges/496d70616374.svg" group-title="Музыка мира" x-backup="",Impact
 https://online.tvimpact.live/hls/dancetv.m3u8
-#EXTINF:-1 tvg-chno="212" tvg-id="efir-mix" tvg-name="Mix" tvg-logo="https://sargeryz.github.io/iptv/badges/4d6978.svg" group-title="Музыка мира" x-backup="",Mix
+#EXTINF:-1 tvg-chno="214" tvg-id="efir-mix" tvg-name="Mix" tvg-logo="https://sargeryz.github.io/iptv/badges/4d6978.svg" group-title="Музыка мира" x-backup="",Mix
 https://strm.mixlive.eu/mixfm/index.m3u8
-#EXTINF:-1 tvg-chno="213" tvg-id="efir-stingrayclassicrock" tvg-name="Stingray Classic Rock" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Музыка мира" x-backup="",Stingray Classic Rock
+#EXTINF:-1 tvg-chno="215" tvg-id="efir-stingrayclassicrock" tvg-name="Stingray Classic Rock" tvg-logo="https://i.imgur.com/FBgu8yB.png" group-title="Музыка мира" x-backup="",Stingray Classic Rock
 https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-chno="214" tvg-id="efir-stingrayclassica" tvg-name="Stingray Classica" tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="Музыка мира" x-backup="",Stingray Classica
+#EXTINF:-1 tvg-chno="216" tvg-id="efir-stingrayclassica" tvg-name="Stingray Classica" tvg-logo="https://i.imgur.com/nh1k5RC.png" group-title="Музыка мира" x-backup="",Stingray Classica
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-chno="215" tvg-id="c-music-tv" tvg-name="Stingray CMusic" tvg-logo="https://abc.doas.top/picons/c-music-tv.png" group-title="Музыка мира" x-backup="",Stingray CMusic
+#EXTINF:-1 tvg-chno="217" tvg-id="c-music-tv" tvg-name="Stingray CMusic" tvg-logo="https://abc.doas.top/picons/c-music-tv.png" group-title="Музыка мира" x-backup="",Stingray CMusic
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-chno="216" tvg-id="stingray-djazz" tvg-name="Stingray DJAZZ" tvg-logo="https://abc.doas.top/picons/stingray-djazz.png" group-title="Музыка мира" x-backup="",Stingray DJAZZ
+#EXTINF:-1 tvg-chno="218" tvg-id="stingray-djazz" tvg-name="Stingray DJAZZ" tvg-logo="https://abc.doas.top/picons/stingray-djazz.png" group-title="Музыка мира" x-backup="",Stingray DJAZZ
 https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-chno="217" tvg-id="efir-stingrayeasylistening" tvg-name="Stingray Easy Listening" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Музыка мира" x-backup="",Stingray Easy Listening
+#EXTINF:-1 tvg-chno="219" tvg-id="efir-stingrayeasylistening" tvg-name="Stingray Easy Listening" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png" group-title="Музыка мира" x-backup="",Stingray Easy Listening
 https://lotus.stingray.com/manifest/ose-137ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-chno="218" tvg-id="efir-stingrayflashback70s" tvg-name="Stingray Flashback 70s" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Музыка мира" x-backup="",Stingray Flashback 70s
+#EXTINF:-1 tvg-chno="220" tvg-id="efir-stingrayflashback70s" tvg-name="Stingray Flashback 70s" tvg-logo="https://i.imgur.com/jf5C9QF.png" group-title="Музыка мира" x-backup="",Stingray Flashback 70s
 https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 tvg-chno="219" tvg-id="vantage-dance" tvg-name="Vantage Dance" tvg-logo="https://abc.doas.top/picons/vantage-dance.png" group-title="Музыка мира" x-backup="",Vantage Dance
+#EXTINF:-1 tvg-chno="221" tvg-id="vantage-dance" tvg-name="Vantage Dance" tvg-logo="https://abc.doas.top/picons/vantage-dance.png" group-title="Музыка мира" x-backup="",Vantage Dance
 https://hls.vantagetv.ee/vdance_stream/index.m3u8
-#EXTINF:-1 tvg-chno="220" tvg-id="vantage-rock" tvg-name="Vantage Rock" tvg-logo="https://abc.doas.top/picons/vantage-rock.png" group-title="Музыка мира" x-backup="",Vantage Rock
+#EXTINF:-1 tvg-chno="222" tvg-id="vantage-rock" tvg-name="Vantage Rock" tvg-logo="https://abc.doas.top/picons/vantage-rock.png" group-title="Музыка мира" x-backup="",Vantage Rock
 https://hls.vantagetv.ee/vrock_stream/index.m3u8
-#EXTINF:-1 tvg-chno="221" tvg-id="efir-vantagemusicuk" tvg-name="Vantage Music UK" tvg-logo="https://sargeryz.github.io/iptv/badges/56616e74616765204d7573696320554b.svg" group-title="Музыка мира" x-backup="",Vantage Music UK
+#EXTINF:-1 tvg-chno="223" tvg-id="efir-vantagemusicuk" tvg-name="Vantage Music UK" tvg-logo="https://sargeryz.github.io/iptv/badges/56616e74616765204d7573696320554b.svg" group-title="Музыка мира" x-backup="",Vantage Music UK
 https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
-#EXTINF:-1 tvg-chno="222" tvg-id="efir-clubbing" tvg-name="Clubbing" tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="Музыка мира" x-backup="",Clubbing
+#EXTINF:-1 tvg-chno="224" tvg-id="efir-clubbing" tvg-name="Clubbing" tvg-logo="https://i.imgur.com/MyiA92q.png" group-title="Музыка мира" x-backup="",Clubbing
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
-#EXTINF:-1 tvg-chno="223" tvg-id="efir-dancefm" tvg-name="Dance FM" tvg-logo="https://sargeryz.github.io/iptv/badges/44616e636520464d.svg" group-title="Музыка мира" x-backup="",Dance FM
+#EXTINF:-1 tvg-chno="225" tvg-id="efir-dancefm" tvg-name="Dance FM" tvg-logo="https://sargeryz.github.io/iptv/badges/44616e636520464d.svg" group-title="Музыка мира" x-backup="",Dance FM
 https://5eaccbab48461.streamlock.net:1936/dancefm_1/dancefm_1/playlist.m3u8
-#EXTINF:-1 tvg-chno="224" tvg-id="efir-dancetvhousefloor" tvg-name="Dance TV House Floor" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png" group-title="Музыка мира" x-backup="",Dance TV House Floor
+#EXTINF:-1 tvg-chno="226" tvg-id="efir-dancetvhousefloor" tvg-name="Dance TV House Floor" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hf-logo-uDcW7mhXn7bEtZ18czXFyZDlhj8ayX.png" group-title="Музыка мира" x-backup="",Dance TV House Floor
 https://m2b2.worldcast.tv:7443/dancetelevisionfive/dancetelevisionfive.m3u8
-#EXTINF:-1 tvg-chno="225" tvg-id="efir-dancetvtechno" tvg-name="Dance TV Techno" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png" group-title="Музыка мира" x-backup="",Dance TV Techno
+#EXTINF:-1 tvg-chno="227" tvg-id="efir-dancetvtechno" tvg-name="Dance TV Techno" tvg-logo="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/tw-logo-dqofMpknglzhuurr3HkwtzR7cqGZHj.png" group-title="Музыка мира" x-backup="",Dance TV Techno
 https://m2b2.worldcast.tv:7443/dancetelevisionthree/dancetelevisionthree.m3u8
-#EXTINF:-1 tvg-chno="226" tvg-id="efir-dancetvalgorhythm" tvg-name="Dance TV Algorhythm" tvg-logo="https://sargeryz.github.io/iptv/badges/44616e636520545620416c676f72687974686d.svg" group-title="Музыка мира" x-backup="",Dance TV Algorhythm
+#EXTINF:-1 tvg-chno="228" tvg-id="efir-dancetvalgorhythm" tvg-name="Dance TV Algorhythm" tvg-logo="https://sargeryz.github.io/iptv/badges/44616e636520545620416c676f72687974686d.svg" group-title="Музыка мира" x-backup="",Dance TV Algorhythm
 https://m2b2.worldcast.tv:7443/dancetelevisionfour/dancetelevisionfour.m3u8
-#EXTINF:-1 tvg-chno="227" tvg-id="efir-kanal65music" tvg-name="Kanal 65 Music" tvg-logo="https://sargeryz.github.io/iptv/badges/4b616e616c203635204d75736963.svg" group-title="Музыка мира" x-backup="",Kanal 65 Music
+#EXTINF:-1 tvg-chno="229" tvg-id="efir-kanal65music" tvg-name="Kanal 65 Music" tvg-logo="https://sargeryz.github.io/iptv/badges/4b616e616c203635204d75736963.svg" group-title="Музыка мира" x-backup="",Kanal 65 Music
 https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8
-#EXTINF:-1 tvg-chno="228" tvg-id="efir-musicazerbaijan" tvg-name="Music Azerbaijan" tvg-logo="https://sargeryz.github.io/iptv/badges/4d7573696320417a65726261696a616e.svg" group-title="Музыка мира" x-backup="",Music Azerbaijan
+#EXTINF:-1 tvg-chno="230" tvg-id="efir-musicazerbaijan" tvg-name="Music Azerbaijan" tvg-logo="https://sargeryz.github.io/iptv/badges/4d7573696320417a65726261696a616e.svg" group-title="Музыка мира" x-backup="",Music Azerbaijan
 https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
-#EXTINF:-1 tvg-chno="229" tvg-id="efir-nowmusicaz" tvg-name="Now Music AZ" tvg-logo="https://sargeryz.github.io/iptv/badges/4e6f77204d7573696320415a.svg" group-title="Музыка мира" x-backup="",Now Music AZ
+#EXTINF:-1 tvg-chno="231" tvg-id="efir-nowmusicaz" tvg-name="Now Music AZ" tvg-logo="https://sargeryz.github.io/iptv/badges/4e6f77204d7573696320415a.svg" group-title="Музыка мира" x-backup="",Now Music AZ
 https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8
-#EXTINF:-1 tvg-chno="230" tvg-id="efir-ulduzmusicaz" tvg-name="Ulduz Music AZ" tvg-logo="https://sargeryz.github.io/iptv/badges/556c64757a204d7573696320415a.svg" group-title="Музыка мира" x-backup="",Ulduz Music AZ
+#EXTINF:-1 tvg-chno="232" tvg-id="efir-ulduzmusicaz" tvg-name="Ulduz Music AZ" tvg-logo="https://sargeryz.github.io/iptv/badges/556c64757a204d7573696320415a.svg" group-title="Музыка мира" x-backup="",Ulduz Music AZ
 https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8
-#EXTINF:-1 tvg-chno="231" tvg-id="retro-music-cz" tvg-name="Retro Music TV" tvg-logo="https://abc.doas.top/picons/retro-music-cz.png" group-title="Музыка мира" x-backup="",Retro Music TV
+#EXTINF:-1 tvg-chno="233" tvg-id="retro-music-cz" tvg-name="Retro Music TV" tvg-logo="https://abc.doas.top/picons/retro-music-cz.png" group-title="Музыка мира" x-backup="",Retro Music TV
 https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8
-#EXTINF:-1 tvg-chno="232" tvg-id="efir-number1dance" tvg-name="Number 1 Dance" tvg-logo="https://i.imgur.com/ZM4PSyq.png" group-title="Музыка мира" x-backup="",Number 1 Dance
+#EXTINF:-1 tvg-chno="234" tvg-id="efir-number1dance" tvg-name="Number 1 Dance" tvg-logo="https://i.imgur.com/ZM4PSyq.png" group-title="Музыка мира" x-backup="",Number 1 Dance
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
-#EXTINF:-1 tvg-chno="233" tvg-id="efir-classicartsshowcase" tvg-name="Classic Arts Showcase" tvg-logo="https://i.imgur.com/M6FFkc3.png" group-title="Музыка мира" x-backup="",Classic Arts Showcase
+#EXTINF:-1 tvg-chno="235" tvg-id="efir-classicartsshowcase" tvg-name="Classic Arts Showcase" tvg-logo="https://i.imgur.com/M6FFkc3.png" group-title="Музыка мира" x-backup="",Classic Arts Showcase
 https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
-#EXTINF:-1 tvg-chno="234" tvg-id="efir-cmcusacountrymusicchannel" tvg-name="CMC-USA Country Music Channel" tvg-logo="https://i.imgur.com/QsANRSu.png" group-title="Музыка мира" x-backup="",CMC-USA Country Music Channel
+#EXTINF:-1 tvg-chno="236" tvg-id="efir-cmcusacountrymusicchannel" tvg-name="CMC-USA Country Music Channel" tvg-logo="https://i.imgur.com/QsANRSu.png" group-title="Музыка мира" x-backup="",CMC-USA Country Music Channel
 https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
-#EXTINF:-1 tvg-chno="235" tvg-id="efir-vevopop" tvg-name="Vevo Pop" tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="Музыка мира" x-backup="",Vevo Pop
+#EXTINF:-1 tvg-chno="237" tvg-id="efir-vevopop" tvg-name="Vevo Pop" tvg-logo="https://i.imgur.com/dZHktKR.png" group-title="Музыка мира" x-backup="",Vevo Pop
 https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-chno="236" tvg-id="efir-acisporttv" tvg-name="ACI Sport TV" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="Мир • Спорт" x-backup="",ACI Sport TV
+#EXTINF:-1 tvg-chno="238" tvg-id="efir-acisporttv" tvg-name="ACI Sport TV" tvg-logo="https://i.imgur.com/U8cHMOt.png" group-title="Мир • Спорт" x-backup="",ACI Sport TV
 https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
-#EXTINF:-1 tvg-chno="237" tvg-id="efir-africa24sport" tvg-name="Africa 24 Sport" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="Мир • Спорт" x-backup="",Africa 24 Sport
+#EXTINF:-1 tvg-chno="239" tvg-id="efir-africa24sport" tvg-name="Africa 24 Sport" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="Мир • Спорт" x-backup="",Africa 24 Sport
 https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
-#EXTINF:-1 tvg-chno="238" tvg-id="efir-cbssportsgolazonetwork" tvg-name="CBS Sports Golazo Network" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Мир • Спорт" x-backup="",CBS Sports Golazo Network
+#EXTINF:-1 tvg-chno="240" tvg-id="efir-cbssportsgolazonetwork" tvg-name="CBS Sports Golazo Network" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Мир • Спорт" x-backup="",CBS Sports Golazo Network
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
-#EXTINF:-1 tvg-chno="239" tvg-id="efir-ftfsports" tvg-name="FTF Sports" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="Мир • Спорт" x-backup="https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8",FTF Sports
+#EXTINF:-1 tvg-chno="241" tvg-id="efir-ftfsports" tvg-name="FTF Sports" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="Мир • Спорт" x-backup="https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8",FTF Sports
 https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8
-#EXTINF:-1 tvg-chno="240" tvg-id="efir-tvswomensports" tvg-name="TVS Women Sports" tvg-logo="https://i.imgur.com/8hC4PfF.png" group-title="Мир • Спорт" x-backup="",TVS Women Sports
+#EXTINF:-1 tvg-chno="242" tvg-id="efir-tvswomensports" tvg-name="TVS Women Sports" tvg-logo="https://i.imgur.com/8hC4PfF.png" group-title="Мир • Спорт" x-backup="",TVS Women Sports
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
-#EXTINF:-1 tvg-chno="241" tvg-id="efir-willowsports" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Мир • Спорт" x-backup="",Willow Sports
+#EXTINF:-1 tvg-chno="243" tvg-id="efir-willowsports" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png" group-title="Мир • Спорт" x-backup="",Willow Sports
 https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8
-#EXTINF:-1 tvg-chno="242" tvg-id="efir-sportsfirsttv" tvg-name="Sports First TV" tvg-logo="https://i.imgur.com/Vxnwrjm.png" group-title="Мир • Спорт" x-backup="",Sports First TV
+#EXTINF:-1 tvg-chno="244" tvg-id="efir-sportsfirsttv" tvg-name="Sports First TV" tvg-logo="https://i.imgur.com/Vxnwrjm.png" group-title="Мир • Спорт" x-backup="",Sports First TV
 https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
-#EXTINF:-1 tvg-chno="243" tvg-id="efir-stingraynaturescape" tvg-name="Stingray Naturescape" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Мир • Познавательные" x-backup="",Stingray Naturescape
+#EXTINF:-1 tvg-chno="245" tvg-id="efir-stingraynaturescape" tvg-name="Stingray Naturescape" tvg-logo="https://i.imgur.com/882kd90.png" group-title="Мир • Познавательные" x-backup="",Stingray Naturescape
 https://stream.ads.ottera.tv/cl/240211cn4j7g65sur7fq378vpg/1920x1080_5711200_3_f.m3u8
-#EXTINF:-1 tvg-chno="244" tvg-id="efir-fashion" tvg-name="Fashion" tvg-logo="https://sargeryz.github.io/iptv/badges/46617368696f6e.svg" group-title="Мир • Познавательные" x-backup="",Fashion
+#EXTINF:-1 tvg-chno="246" tvg-id="efir-fashion" tvg-name="Fashion" tvg-logo="https://sargeryz.github.io/iptv/badges/46617368696f6e.svg" group-title="Мир • Познавательные" x-backup="",Fashion
 https://fashionlive.mediacdn.ru/cdn/fashiontv/index.m3u8
-#EXTINF:-1 tvg-chno="245" tvg-id="efir-worldfashion" tvg-name="World Fashion" tvg-logo="https://i.imgur.com/ewH0rNd.png" group-title="Мир • Познавательные" x-backup="",World Fashion
+#EXTINF:-1 tvg-chno="247" tvg-id="efir-worldfashion" tvg-name="World Fashion" tvg-logo="https://i.imgur.com/ewH0rNd.png" group-title="Мир • Познавательные" x-backup="",World Fashion
 https://cdn.wfc.tv/cdn/stream-rus.m3u8
-#EXTINF:-1 tvg-chno="246" tvg-id="luxury" tvg-name="Luxury" tvg-logo="https://abc.doas.top/picons/luxury.png" group-title="Мир • Познавательные" x-backup="",Luxury
+#EXTINF:-1 tvg-chno="248" tvg-id="luxury" tvg-name="Luxury" tvg-logo="https://abc.doas.top/picons/luxury.png" group-title="Мир • Познавательные" x-backup="",Luxury
 https://s1.tv-nano.com/Luxury_rec/video.m3u8
-#EXTINF:-1 tvg-chno="247" tvg-id="efir-fashiontvparisloriginal" tvg-name="FashionTV Paris L'Original" tvg-logo="https://i.imgur.com/GFTAN5Q.png" group-title="Мир • Познавательные" x-backup="",FashionTV Paris L'Original
+#EXTINF:-1 tvg-chno="249" tvg-id="efir-fashiontvparisloriginal" tvg-name="FashionTV Paris L'Original" tvg-logo="https://i.imgur.com/GFTAN5Q.png" group-title="Мир • Познавательные" x-backup="",FashionTV Paris L'Original
 https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-#EXTINF:-1 tvg-chno="248" tvg-id="efir-classiccinema" tvg-name="Classic Cinema" tvg-logo="https://i.imgur.com/FJoPnTb.png" group-title="Мир • Познавательные" x-backup="",Classic Cinema
+#EXTINF:-1 tvg-chno="250" tvg-id="efir-classiccinema" tvg-name="Classic Cinema" tvg-logo="https://i.imgur.com/FJoPnTb.png" group-title="Мир • Познавательные" x-backup="",Classic Cinema
 https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
-#EXTINF:-1 tvg-chno="249" tvg-id="efir-documentary+" tvg-name="Documentary+" tvg-logo="https://i.imgur.com/x57klfS.png" group-title="Мир • Познавательные" x-backup="",Documentary+
+#EXTINF:-1 tvg-chno="251" tvg-id="efir-documentary+" tvg-name="Documentary+" tvg-logo="https://i.imgur.com/x57klfS.png" group-title="Мир • Познавательные" x-backup="",Documentary+
 https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-chno="250" tvg-id="efir-filmriseclassictv" tvg-name="FilmRise Classic TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/028c779c-2a24-4782-a9e4-f66614e170df/FilmRise_ClassicTV_1500x1000_Dark_Logo.png" group-title="Мир • Познавательные" x-backup="",FilmRise Classic TV
+#EXTINF:-1 tvg-chno="252" tvg-id="efir-filmriseclassictv" tvg-name="FilmRise Classic TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/028c779c-2a24-4782-a9e4-f66614e170df/FilmRise_ClassicTV_1500x1000_Dark_Logo.png" group-title="Мир • Познавательные" x-backup="",FilmRise Classic TV
 https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lu4pzh9l4b57p/master.m3u8
-#EXTINF:-1 tvg-chno="251" tvg-id="efir-globalfashionchannel" tvg-name="Global Fashion Channel" tvg-logo="https://i.imgur.com/s4eGYEP.jpg" group-title="Мир • Познавательные" x-backup="",Global Fashion Channel
+#EXTINF:-1 tvg-chno="253" tvg-id="efir-globalfashionchannel" tvg-name="Global Fashion Channel" tvg-logo="https://i.imgur.com/s4eGYEP.jpg" group-title="Мир • Познавательные" x-backup="",Global Fashion Channel
 https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
-#EXTINF:-1 tvg-chno="252" tvg-id="efir-whiplashcinema" tvg-name="Whiplash Cinema" tvg-logo="https://whiplash.cc/assets/img/channels/whiplashcinema.png" group-title="Мир • Познавательные" x-backup="",Whiplash Cinema
+#EXTINF:-1 tvg-chno="254" tvg-id="efir-whiplashcinema" tvg-name="Whiplash Cinema" tvg-logo="https://whiplash.cc/assets/img/channels/whiplashcinema.png" group-title="Мир • Познавательные" x-backup="",Whiplash Cinema
 https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
-#EXTINF:-1 tvg-chno="253" tvg-id="efir-worldchannel" tvg-name="World Channel" tvg-logo="https://i.imgur.com/65dP4BE.png" group-title="Мир • Познавательные" x-backup="",World Channel
+#EXTINF:-1 tvg-chno="255" tvg-id="efir-worldchannel" tvg-name="World Channel" tvg-logo="https://i.imgur.com/65dP4BE.png" group-title="Мир • Познавательные" x-backup="",World Channel
 https://world.lls.pbs.org/index.m3u8
-#EXTINF:-1 tvg-chno="254" tvg-id="efir-cgtndocumentary" tvg-name="CGTN Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Мир • Познавательные" x-backup="https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",CGTN Documentary
+#EXTINF:-1 tvg-chno="256" tvg-id="efir-cgtndocumentary" tvg-name="CGTN Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Мир • Познавательные" x-backup="https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8",CGTN Documentary
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-chno="255" tvg-id="efir-weathernews" tvg-name="Weathernews" tvg-logo="https://i.imgur.com/A8uRSTS.png" group-title="Мир • Познавательные" x-backup="",Weathernews
+#EXTINF:-1 tvg-chno="257" tvg-id="efir-weathernews" tvg-name="Weathernews" tvg-logo="https://i.imgur.com/A8uRSTS.png" group-title="Мир • Познавательные" x-backup="",Weathernews
 https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
-#EXTINF:-1 tvg-chno="256" tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="https://abc.doas.top/picons/nhk-world.png" group-title="Мир • Новости" x-backup="https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8|https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",NHK World-Japan
+#EXTINF:-1 tvg-chno="258" tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="https://abc.doas.top/picons/nhk-world.png" group-title="Мир • Новости" x-backup="https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8|https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8",NHK World-Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
-#EXTINF:-1 tvg-chno="257" tvg-id="efir-abcnews" tvg-name="ABC News" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="Мир • Новости" x-backup="",ABC News
+#EXTINF:-1 tvg-chno="259" tvg-id="efir-abcnews" tvg-name="ABC News" tvg-logo="https://i.imgur.com/BrW7gk8.png" group-title="Мир • Новости" x-backup="",ABC News
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
-#EXTINF:-1 tvg-chno="258" tvg-id="efir-tickernews" tvg-name="ticker News" tvg-logo="https://i.imgur.com/z7M0QxV.png" group-title="Мир • Новости" x-backup="",ticker News
+#EXTINF:-1 tvg-chno="260" tvg-id="efir-tickernews" tvg-name="ticker News" tvg-logo="https://i.imgur.com/z7M0QxV.png" group-title="Мир • Новости" x-backup="",ticker News
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
-#EXTINF:-1 tvg-chno="259" tvg-id="efir-africanewsenglish" tvg-name="Africanews English" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="Мир • Новости" x-backup="",Africanews English
+#EXTINF:-1 tvg-chno="261" tvg-id="efir-africanewsenglish" tvg-name="Africanews English" tvg-logo="https://i.imgur.com/5UxU4zc.png" group-title="Мир • Новости" x-backup="",Africanews English
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
-#EXTINF:-1 tvg-chno="260" tvg-id="efir-euronewsenglish" tvg-name="Euronews English" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews English
+#EXTINF:-1 tvg-chno="262" tvg-id="efir-euronewsenglish" tvg-name="Euronews English" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews English
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
-#EXTINF:-1 tvg-chno="261" tvg-id="efir-euronewsfrench" tvg-name="Euronews French" tvg-logo="https://i.imgur.com/5A0Wnrv.png" group-title="Мир • Новости" x-backup="",Euronews French
+#EXTINF:-1 tvg-chno="263" tvg-id="efir-euronewsfrench" tvg-name="Euronews French" tvg-logo="https://i.imgur.com/5A0Wnrv.png" group-title="Мир • Новости" x-backup="",Euronews French
 https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8
-#EXTINF:-1 tvg-chno="262" tvg-id="efir-euronewsgerman" tvg-name="Euronews German" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews German
+#EXTINF:-1 tvg-chno="264" tvg-id="efir-euronewsgerman" tvg-name="Euronews German" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews German
 https://cdn-euronews.akamaized.net/live/eds/euronews-de/25027/index.m3u8
-#EXTINF:-1 tvg-chno="263" tvg-id="efir-euronewsitalian" tvg-name="Euronews Italian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews Italian
+#EXTINF:-1 tvg-chno="265" tvg-id="efir-euronewsitalian" tvg-name="Euronews Italian" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews Italian
 https://cdn-euronews.akamaized.net/live/eds/euronews-it/25085/index.m3u8
-#EXTINF:-1 tvg-chno="264" tvg-id="efir-euronewsportuguese" tvg-name="Euronews Portuguese" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews Portuguese
+#EXTINF:-1 tvg-chno="266" tvg-id="efir-euronewsportuguese" tvg-name="Euronews Portuguese" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews Portuguese
 https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
-#EXTINF:-1 tvg-chno="265" tvg-id="efir-euronewsspanish" tvg-name="Euronews Spanish" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews Spanish
+#EXTINF:-1 tvg-chno="267" tvg-id="efir-euronewsspanish" tvg-name="Euronews Spanish" tvg-logo="https://i.imgur.com/8t9mdg9.png" group-title="Мир • Новости" x-backup="",Euronews Spanish
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
-#EXTINF:-1 tvg-chno="266" tvg-id="efir-dw" tvg-name="DW" tvg-logo="https://i.imgur.com/MNKkgfa.png" group-title="Мир • Новости" x-backup="",DW
+#EXTINF:-1 tvg-chno="268" tvg-id="efir-dw" tvg-name="DW" tvg-logo="https://i.imgur.com/MNKkgfa.png" group-title="Мир • Новости" x-backup="",DW
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
-#EXTINF:-1 tvg-chno="267" tvg-id="efir-trtworld" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="Мир • Новости" x-backup="",TRT World
+#EXTINF:-1 tvg-chno="269" tvg-id="efir-trtworld" tvg-name="TRT World" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png" group-title="Мир • Новости" x-backup="",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-chno="268" tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://abc.doas.top/picons/cgtn.png" group-title="Мир • Новости" x-backup="https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",CGTN
+#EXTINF:-1 tvg-chno="270" tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://abc.doas.top/picons/cgtn.png" group-title="Мир • Новости" x-backup="https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8",CGTN
 https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-chno="269" tvg-id="efir-bloombergtvus" tvg-name="Bloomberg TV US" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Мир • Новости" x-backup="",Bloomberg TV US
+#EXTINF:-1 tvg-chno="271" tvg-id="efir-bloombergtvus" tvg-name="Bloomberg TV US" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Мир • Новости" x-backup="",Bloomberg TV US
 https://bloomberg.com/media-manifest/streams/us.m3u8
-#EXTINF:-1 tvg-chno="270" tvg-id="efir-bloombergtv+" tvg-name="Bloomberg TV+" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Мир • Новости" x-backup="",Bloomberg TV+
+#EXTINF:-1 tvg-chno="272" tvg-id="efir-bloombergtv+" tvg-name="Bloomberg TV+" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="Мир • Новости" x-backup="",Bloomberg TV+
 https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
-#EXTINF:-1 tvg-chno="271" tvg-id="viasat-nature" tvg-name="viju Nature" tvg-logo="https://abc.doas.top/picons/viasat-nature.png" group-title="Природа и наука" x-backup="",viju Nature
+#EXTINF:-1 tvg-chno="273" tvg-id="viasat-nature" tvg-name="viju Nature" tvg-logo="https://abc.doas.top/picons/viasat-nature.png" group-title="Природа и наука" x-backup="",viju Nature
 http://178.134.1.158:8081/viasatnatur/index.m3u8
-#EXTINF:-1 tvg-chno="272" tvg-id="zoopark" tvg-name="ZooПарк" tvg-logo="https://abc.doas.top/picons/zoopark.png" group-title="Природа и наука" x-backup="",ZooПарк
+#EXTINF:-1 tvg-chno="274" tvg-id="zoopark" tvg-name="ZooПарк" tvg-logo="https://abc.doas.top/picons/zoopark.png" group-title="Природа и наука" x-backup="",ZooПарк
 http://178.134.1.158:8081/zoopark/index.m3u8
-#EXTINF:-1 tvg-chno="273" tvg-id="viasat-explore" tvg-name="viju Explore" tvg-logo="https://abc.doas.top/picons/viasat-explore.png" group-title="Природа и наука" x-backup="http://178.134.1.158:8081/viasatexplor/index.m3u8",viju Explore
+#EXTINF:-1 tvg-chno="275" tvg-id="viasat-explore" tvg-name="viju Explore" tvg-logo="https://abc.doas.top/picons/viasat-explore.png" group-title="Природа и наука" x-backup="http://178.134.1.158:8081/viasatexplor/index.m3u8",viju Explore
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
-#EXTINF:-1 tvg-chno="274" tvg-id="viasat-history" tvg-name="viju History" tvg-logo="https://abc.doas.top/picons/viasat-history.png" group-title="Природа и наука" x-backup="http://178.134.1.158:8081/viasathistory/index.m3u8",viju History
+#EXTINF:-1 tvg-chno="276" tvg-id="viasat-history" tvg-name="viju History" tvg-logo="https://abc.doas.top/picons/viasat-history.png" group-title="Природа и наука" x-backup="http://178.134.1.158:8081/viasathistory/index.m3u8",viju History
 https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
-#EXTINF:-1 tvg-chno="275" tvg-id="nauka-20" tvg-name="Наука" tvg-logo="https://abc.doas.top/picons/nauka-20.png" group-title="Природа и наука" x-backup="",Наука
+#EXTINF:-1 tvg-chno="277" tvg-id="nauka-20" tvg-name="Наука" tvg-logo="https://abc.doas.top/picons/nauka-20.png" group-title="Природа и наука" x-backup="",Наука
 http://178.134.1.158:8081/nauka/index.m3u8
-#EXTINF:-1 tvg-chno="276" tvg-id="nano-hd" tvg-name="Nano HD" tvg-logo="https://abc.doas.top/picons/nano-hd.png" group-title="Природа и наука" x-backup="",Nano HD
+#EXTINF:-1 tvg-chno="278" tvg-id="nano-hd" tvg-name="Nano HD" tvg-logo="https://abc.doas.top/picons/nano-hd.png" group-title="Природа и наука" x-backup="",Nano HD
 http://185.23.80.23:8080/NANO_HD/index.m3u8
-#EXTINF:-1 tvg-chno="277" tvg-id="oxota-i-rybalka" tvg-name="Охота и рыбалка" tvg-logo="https://abc.doas.top/picons/oxota-i-rybalka.png" group-title="Природа и наука" x-backup="",Охота и рыбалка
+#EXTINF:-1 tvg-chno="279" tvg-id="oxota-i-rybalka" tvg-name="Охота и рыбалка" tvg-logo="https://abc.doas.top/picons/oxota-i-rybalka.png" group-title="Природа и наука" x-backup="",Охота и рыбалка
 http://178.134.1.158:8081/oxotaribalka/index.m3u8
