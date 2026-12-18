@@ -23,9 +23,23 @@
     "audio": "aac",
     "scan": "tt"
   },
+  "https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v1a1/mono.ts.m3u8": {
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
+  },
+  "https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v2a1/mono.ts.m3u8": {
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
+  },
   "https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8": {
-    "height": 360,
-    "width": 640,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
@@ -317,47 +331,67 @@
     "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8": {
-    "error": "not HLS"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8": {
-    "error": "not HLS"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/Pes/index.m3u8": {
-    "height": 360,
-    "width": 640,
+    "height": 720,
+    "width": 1280,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/Pes/tracks-v1a1/rewind-240.ts.m3u8": {
-    "error": "not HLS"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/Balabol/index.m3u8": {
-    "height": 360,
-    "width": 640,
+    "height": 720,
+    "width": 1280,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8": {
-    "error": "not HLS"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/Shef/index.m3u8": {
-    "height": 360,
-    "width": 640,
+    "height": 720,
+    "width": 1280,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8": {
-    "height": 360,
-    "width": 640,
+    "height": 720,
+    "width": 1280,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/Skoraja_pomosh/tracks-v1a1/rewind-240.ts.m3u8": {
-    "error": "not HLS"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8": {
     "height": 1080,
@@ -387,7 +421,7 @@
     "height": 576,
     "width": 1024,
     "video": "h264",
-    "audio": null,
+    "audio": "aac",
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8": {
@@ -513,8 +547,8 @@
     "scan": "progressive"
   },
   "https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
@@ -593,11 +627,15 @@
     "scan": "progressive"
   },
   "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8": {
-    "error": "not HLS"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
@@ -1001,7 +1039,11 @@
     "scan": "progressive"
   },
   "https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream_480p/playlist.m3u8": {
-    "error": "not HLS"
+    "height": 480,
+    "width": 854,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8": {
     "height": 1080,
@@ -1090,7 +1132,11 @@
     "scan": "progressive"
   },
   "https://cdn-dvr.ntv.ru/sledstvie/tracks-v1a1/rewind-240.ts.m3u8": {
-    "error": "not HLS"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8": {
     "height": 1080,
@@ -1312,7 +1358,11 @@
     "error": "HTTP 404"
   },
   "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8": {
-    "error": "HTTP 404"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stitch.teletarget.ru/vintera/motodrive/index.m3u8": {
     "height": 1080,
@@ -1346,7 +1396,11 @@
     "scan": "progressive"
   },
   "https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/index.m3u8": {
-    "error": "HTTP 403"
+    "height": 404,
+    "width": 720,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://bsttv.bonus-tv.ru/cdn/kurai/index.m3u8": {
     "height": 576,
@@ -1575,11 +1629,7 @@
     "scan": "progressive"
   },
   "https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive"
+    "error": "HTTP 404"
   },
   "https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8": {
     "error": "connection failed"
@@ -1618,8 +1668,8 @@
     "scan": "progressive"
   },
   "https://abaitv-stream.qazcdn.com/abaitv/abaitv/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
@@ -1634,8 +1684,8 @@
     "error": "HTTP 403"
   },
   "https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
@@ -1647,8 +1697,8 @@
     "error": "HTTP 403"
   },
   "https://stream.qazcdn.net/ex6r514/jjtv/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
@@ -1673,14 +1723,18 @@
     "error": "HTTP 403"
   },
   "https://qazaqstantv-stream.qazcdn.com/qazaqstantv/qazaqstantv/playlist.m3u8": {
-    "height": 540,
-    "width": 960,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
   },
   "https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8": {
-    "error": "closed"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://s.qonaevtv.kz/live/qonaev/playlist.m3u8": {
     "error": "connection failed"
@@ -1712,18 +1766,14 @@
     "scan": "progressive"
   },
   "https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8": {
-    "height": 360,
-    "width": 640,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
   },
   "https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive"
+    "error": "HTTP 503"
   },
   "https://ulytau.tv/hls/master.m3u8": {
     "height": 720,
@@ -2133,18 +2183,14 @@
     "scan": "progressive"
   },
   "https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8": {
-    "height": 546,
+    "height": 720,
     "width": 1280,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
   },
   "https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8": {
-    "height": 720,
-    "width": 1280,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive"
+    "error": "no video"
   },
   "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8": {
     "height": 576,
@@ -2203,7 +2249,11 @@
     "scan": "progressive"
   },
   "https://1593604785.rsc.cdn77.org/FTF/FTF_SCTE.m3u8": {
-    "error": "HTTP 404"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8": {
     "height": 720,
@@ -2213,8 +2263,8 @@
     "scan": "progressive"
   },
   "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8": {
-    "height": 360,
-    "width": 480,
+    "height": 480,
+    "width": 632,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
@@ -2307,7 +2357,11 @@
     "scan": "progressive"
   },
   "https://world.lls.pbs.org/index.m3u8": {
-    "error": "not HLS"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8": {
     "height": 1080,
@@ -2422,8 +2476,8 @@
     "scan": "progressive"
   },
   "https://tv-trtworld.medya.trt.com.tr/master.m3u8": {
-    "height": 1080,
-    "width": 1920,
+    "height": 1440,
+    "width": 2560,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive"
@@ -2545,7 +2599,7 @@
     "width": 720,
     "video": "mpeg2video",
     "audio": "mp2",
-    "scan": "progressive"
+    "scan": "tt"
   },
   "http://178.134.1.158:8081/t24/index.m3u8": {
     "height": 576,
@@ -2699,7 +2753,7 @@
     "width": 720,
     "video": "mpeg2video",
     "audio": "mp2",
-    "scan": "tt"
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8": {
     "height": 576,
