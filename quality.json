@@ -7,7 +7,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8": {
     "height": 1080,
@@ -45,7 +49,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://cdn.ntv.ru/ntv-msk_hd/index.m3u8": {
     "error": "HTTP 403"
@@ -71,7 +79,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stream.smotrim.ru/hls2/russia_k/playlist_5.m3u8": {
     "error": "no audio"
@@ -91,7 +103,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8": {
     "height": 576,
@@ -108,7 +124,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8": {
     "height": 1080,
@@ -125,7 +145,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_SPAS/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://bonusspas.mediacdn.ru/cdn/spas/playlist.m3u8": {
     "height": 576,
@@ -152,7 +176,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8": {
     "height": 1080,
@@ -162,7 +190,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8": {
     "height": 1080,
@@ -244,7 +276,11 @@
     "scan": "progressive"
   },
   "https://s91030.cdn.ngenix.net/hls/CH_R25_RBKTVHD_VLDK/variant.m3u8": {
-    "error": "closed"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8": {
     "height": 1080,
@@ -408,7 +444,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8": {
     "height": 576,
@@ -425,7 +465,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8": {
     "height": 576,
@@ -676,7 +720,11 @@
     "scan": "progressive"
   },
   "https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8": {
     "height": 1080,
@@ -735,7 +783,11 @@
     "scan": "progressive"
   },
   "https://air.tvk6.ru/tvk24/playlist.m3u8": {
-    "error": "connection failed"
+    "height": 360,
+    "width": 640,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8": {
     "height": 1080,
@@ -849,13 +901,21 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://serv30.vintera.tv/restream/1_old/playlist.m3u8": {
     "error": "HTTP 403"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8": {
     "height": 576,
@@ -865,7 +925,11 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8": {
     "height": 576,
@@ -875,10 +939,18 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8": {
     "height": 576,
@@ -895,7 +967,11 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8": {
     "height": 576,
@@ -912,7 +988,11 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8": {
     "height": 576,
@@ -922,19 +1002,39 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8": {
     "height": 576,
@@ -944,7 +1044,11 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8": {
     "height": 576,
@@ -954,7 +1058,11 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8": {
     "height": 576,
@@ -964,7 +1072,11 @@
     "scan": "tt"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8": {
     "height": 576,
@@ -974,10 +1086,18 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://cdn-01.bonus-tv.ru/u/index.m3u8": {
-    "error": "HTTP 403"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8": {
     "height": 576,
@@ -994,7 +1114,11 @@
     "scan": "progressive"
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8": {
-    "error": "closed"
+    "height": 450,
+    "width": 800,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8": {
     "height": 576,
@@ -1156,7 +1280,11 @@
     "scan": "progressive"
   },
   "https://shayan.bonus-tv.ru/cdn/shayan/index.m3u8": {
-    "error": "HTTP 403"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://rutvkids.ru/live/efir/index.m3u8": {
     "error": "HTTP 403"
@@ -1178,7 +1306,11 @@
     "error": "HTTP 403"
   },
   "https://prodvizhenie.mediacdn.ru/cdn/prodvizhenie/playlist.m3u8": {
-    "error": "HTTP 403"
+    "height": 576,
+    "width": 1024,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-86cc4bfff941b275/video.m3u8": {
     "height": 576,
@@ -1195,7 +1327,11 @@
     "scan": "progressive"
   },
   "https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/playlist.m3u8": {
-    "error": "closed"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://v4.proofix.ru/7tv-live/index.m3u8": {
     "height": 576,
@@ -1331,7 +1467,11 @@
     "scan": "progressive"
   },
   "https://cdn-01.bonus-tv.ru/rtdoc/index.m3u8": {
-    "error": "HTTP 403"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8": {
     "height": 1080,
@@ -1379,7 +1519,11 @@
     "scan": "progressive"
   },
   "https://cdn-01.bonus-tv.ru/tntmusic/index.m3u8": {
-    "error": "HTTP 403"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://flussonic.mkpnet.ru/tv-6683d71aa818d0a0/video.m3u8": {
     "height": 576,
@@ -1534,7 +1678,11 @@
     "scan": "progressive"
   },
   "https://tvtogliatti24.ru/hls/live1080/index.m3u8": {
-    "error": "connection failed"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://live-saha.cdnvideo.ru/saha2/yak24rtmp_live.smil/playlist.m3u8": {
     "height": 1080,
@@ -1551,7 +1699,11 @@
     "scan": "progressive"
   },
   "https://stream.afontovo.ru/hd.m3u8": {
-    "error": "connection failed"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://gtk.tv/hls/gtyar.m3u8": {
     "error": "connection failed"
@@ -1564,19 +1716,35 @@
     "scan": "progressive"
   },
   "https://cdn.1tvcrimea.ru/24tvcrimea.m3u8": {
-    "error": "connection failed"
+    "height": 540,
+    "width": 960,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://sevas.1tvcrimea.ru/legendarniy24.m3u8": {
     "error": "connection failed"
   },
   "https://live1.1tvcrimea.ru/milletlive.m3u8": {
-    "error": "connection failed"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://live1.1tvcrimea.ru/1tvcrimea.m3u8": {
-    "error": "connection failed"
+    "height": 540,
+    "width": 960,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://simf.1tvcrimea.ru/simferopol24.m3u8": {
-    "error": "connection failed"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8": {
     "height": 1080,
@@ -1707,7 +1875,11 @@
     "error": "HTTP 403"
   },
   "https://wz-kt.ktk.kz/ktklive/smil:ktk-live.smil/playlist.m3u8": {
-    "error": "connection failed"
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stream.kaztrk.kz/regional/mangystautv/index.m3u8": {
     "error": "HTTP 403"
@@ -2190,7 +2362,11 @@
     "scan": "progressive"
   },
   "https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8": {
-    "error": "no video"
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive"
   },
   "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8": {
     "height": 576,
