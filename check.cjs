@@ -28,9 +28,13 @@ function ordered(rows){
  return rows.sort((a,b)=>rank(a)-rank(b));
 }
 const minWidth=1280,minHeight=720;
-function hd(record){
+function meetsMinimum(record){
  return record && Number.isInteger(record.height) && record.height>=minHeight &&
-  Number.isInteger(record.width) && record.width>=minWidth && !!record.video && !!record.audio && !record.error;
+  Number.isInteger(record.width) && record.width>=minWidth &&
+  (record.height>=1080 || record.scan==='progressive');
+}
+function hd(record){
+ return meetsMinimum(record) && !!record.video && !!record.audio && !record.error;
 }
 function choose(items,quality,previous){
  const published=[];
@@ -202,7 +206,10 @@ async function main(){
  const passed=[...quality.values()].filter(hd).length;
  const withBackups=rows.filter(c=>c.alternatives.length).length;
  const excluded=entries.filter(c=>!rows.some(r=>r.name===c.name));
- const below=c=>c.urls.some(u=>quality.get(u).height<minHeight||quality.get(u).width<minWidth);
+ const below=c=>c.urls.some(u=>{
+  const q=quality.get(u);
+  return !!q.video && !meetsMinimum(q);
+ });
  const report={
   source:combine?'Mac + GitHub Actions':local?'local':'GitHub Actions',checked:new Date().toISOString(),minWidth,minHeight,
   channels:rows.length,available:rows.length,streams:permitted.size,passed,withBackups,
@@ -216,7 +223,7 @@ async function main(){
   const h=quality.get(row.primary).height;
   report.resolution[h]=(report.resolution[h]||0)+1;
  }
- put('quality.json',JSON.stringify(Object.fromEntries([...permitted].map(u=>[u,quality.get(u)])),null,2)+'\n');
+ put('quality.json',JSON.stringify(Object.fromEntries([...permitted].map(u=>[u,{...quality.get(u),eligible:hd(quality.get(u))}])),null,2)+'\n');
  if(fs.existsSync('.guide.xml')){
   const result=require('node:child_process').spawnSync('python3',['guide.py'],{input:JSON.stringify(rows.map(c=>c.epg).filter(Boolean)),encoding:'utf8'});
   if(result.status===0)report.guide=Number(result.stdout);else console.warn('XMLTV:',result.stderr.slice(0,200));

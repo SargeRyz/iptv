@@ -9,9 +9,14 @@ assert.equal(quality.size,status.streams);
 assert.deepEqual(new Set(quality.keys()),new Set([...catalogue.values()].flat()));
 assert.equal([...quality.values()].filter(hd).length,status.passed);
 for(const [width,height,eligible] of [[720,576,false],[720,720,false],[1280,719,false],[1280,720,true],[1920,1080,true]]){
- assert.equal(hd({width,height,video:'h264',audio:'aac'}),eligible);
+ assert.equal(hd({width,height,scan:'progressive',video:'h264',audio:'aac'}),eligible);
 }
 assert(!hd({width:1920,height:1080,video:'h264',audio:null}));
+for(const scan of ['tt','bb','tb','bt','unknown','']){
+ assert(!hd({width:1280,height:720,scan,video:'h264',audio:'aac'}));
+}
+assert(hd({width:1920,height:1080,scan:'tt',video:'h264',audio:'aac'}));
+for(const q of quality.values())assert.equal(q.eligible,hd(q));
 const expected=choose(parse(read('catalogue.txt'),groups),quality,new Set());
 const national=federal.filter(name=>expected.some(c=>c.name===name));
 const resolution={};
