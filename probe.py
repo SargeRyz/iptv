@@ -1,5 +1,5 @@
 """Measure live HLS video using a recent segment, never the channel label."""
-import argparse, concurrent.futures, ipaddress, json, os, re, socket, subprocess, tempfile
+import argparse, concurrent.futures, gzip, io, ipaddress, json, os, re, socket, subprocess, tempfile
 from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
@@ -45,6 +45,11 @@ def fetch(url, media=False, byte_range=''):
             continue
         if code not in (200,206):raise ValueError('HTTP '+str(code) if code else 'connection failed')
         if not data:raise ValueError('empty response')
+        if not media and data.startswith(b'\x1f\x8b'):
+            # Some CDNs send gzipped HLS manifests even without Accept-Encoding.
+            with gzip.GzipFile(fileobj=io.BytesIO(data)) as archive:
+                data=archive.read(1048577)
+            if len(data)>1048576:raise ValueError('large manifest')
         return data,url
     raise ValueError('redirects')
 
