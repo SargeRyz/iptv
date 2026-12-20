@@ -1,21 +1,21 @@
 {
   "source": "GitHub Actions",
-  "checked": "2026-12-19T07:52:44.168Z",
+  "checked": "2026-12-20T08:04:11.252Z",
   "minWidth": 1280,
   "minHeight": 720,
-  "channels": 221,
-  "available": 221,
+  "channels": 220,
+  "available": 220,
   "streams": 476,
-  "passed": 257,
+  "passed": 256,
   "withBackups": 31,
   "backupStreams": 36,
-  "logos": 181,
+  "logos": 180,
   "matchedInCatalogue": 226,
   "federal": 7,
   "nature": 13,
   "resolution": {
-    "720": 79,
-    "1080": 142
+    "720": 75,
+    "1080": 145
   },
   "belowMinimum": [
     "ТВ Центр",
@@ -60,6 +60,7 @@
     "Рика ТВ",
     "Palitra News",
     "Now Music AZ",
+    "Retro Music TV",
     "TVS Women Sports",
     "Classic Cinema",
     "viju Nature",
@@ -154,9 +155,9 @@
     "Ictimai TV",
     "Xezer TV",
     "Vevo Reggaeton & TrapHD",
+    "XPTV1",
     "KN Music TV",
-    "Retro Music TV",
     "Travel & Food TV"
   ],
-  "guide": 104
+  "guide": 105
 }

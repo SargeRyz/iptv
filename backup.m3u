@@ -51,23 +51,23 @@ https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8
 https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
 #EXTINF:-1 tvg-chno="147" x-resolution="1920x1080" tvg-id="efir-powerdance" tvg-name="Power Dance" tvg-logo="https://i.imgur.com/QpPteBO.png" group-title="Музыка мира",Power Dance • резерв 1
 https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8
-#EXTINF:-1 tvg-chno="179" x-resolution="1280x720" tvg-id="efir-ftfsports" tvg-name="FTF Sports" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="Мир • Спорт",FTF Sports • резерв 1
+#EXTINF:-1 tvg-chno="178" x-resolution="1280x720" tvg-id="efir-ftfsports" tvg-name="FTF Sports" tvg-logo="https://i.imgur.com/yvUjOI3.png" group-title="Мир • Спорт",FTF Sports • резерв 1
 https://1657061170.rsc.cdn77.org/HLS/FTF-LINEAR.m3u8
-#EXTINF:-1 tvg-chno="192" x-resolution="1920x1080" tvg-id="efir-cgtndocumentary" tvg-name="CGTN Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Мир • Познавательные",CGTN Documentary • резерв 1
+#EXTINF:-1 tvg-chno="191" x-resolution="1920x1080" tvg-id="efir-cgtndocumentary" tvg-name="CGTN Documentary" tvg-logo="https://i.imgur.com/JHv0WxM.png" group-title="Мир • Познавательные",CGTN Documentary • резерв 1
 https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.m3u8
-#EXTINF:-1 tvg-chno="194" x-resolution="1280x720" tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="https://abc.doas.top/picons/nhk-world.png" group-title="Мир • Новости",NHK World-Japan • резерв 1
+#EXTINF:-1 tvg-chno="193" x-resolution="1280x720" tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="https://abc.doas.top/picons/nhk-world.png" group-title="Мир • Новости",NHK World-Japan • резерв 1
 https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-chno="194" x-resolution="1280x720" tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="https://abc.doas.top/picons/nhk-world.png" group-title="Мир • Новости",NHK World-Japan • резерв 2
+#EXTINF:-1 tvg-chno="193" x-resolution="1280x720" tvg-id="nhk-world" tvg-name="NHK World-Japan" tvg-logo="https://abc.doas.top/picons/nhk-world.png" group-title="Мир • Новости",NHK World-Japan • резерв 2
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
-#EXTINF:-1 tvg-chno="206" x-resolution="1920x1080" tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://abc.doas.top/picons/cgtn.png" group-title="Мир • Новости",CGTN • резерв 1
+#EXTINF:-1 tvg-chno="205" x-resolution="1920x1080" tvg-id="cgtn" tvg-name="CGTN" tvg-logo="https://abc.doas.top/picons/cgtn.png" group-title="Мир • Новости",CGTN • резерв 1
 https://hlspackager.akamaized.net/live/DB/CGTN_ENGLISH/HLS/CGTN_ENGLISH.m3u8
-#EXTINF:-1 tvg-chno="215" x-resolution="1280x720" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN",Animal Planet (EN) • резерв 1
-http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
-#EXTINF:-1 tvg-chno="215" x-resolution="1280x720" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN",Animal Planet (EN) • резерв 2
+#EXTINF:-1 tvg-chno="214" x-resolution="1920x1080" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN",Animal Planet (EN) • резерв 1
 http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
-#EXTINF:-1 tvg-chno="216" x-resolution="1280x720" tvg-id="efir-discoverychannelen" tvg-name="Discovery Channel (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Природа и наука • EN",Discovery Channel (EN) • резерв 1
+#EXTINF:-1 tvg-chno="214" x-resolution="1280x720" tvg-id="efir-animalplaneten" tvg-name="Animal Planet (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Природа и наука • EN",Animal Planet (EN) • резерв 2
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+#EXTINF:-1 tvg-chno="215" x-resolution="1280x720" tvg-id="efir-discoverychannelen" tvg-name="Discovery Channel (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Природа и наука • EN",Discovery Channel (EN) • резерв 1
 http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
-#EXTINF:-1 tvg-chno="217" x-resolution="1280x720" tvg-id="efir-natgeowilden" tvg-name="Nat Geo Wild (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Природа и наука • EN",Nat Geo Wild (EN) • резерв 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
-#EXTINF:-1 tvg-chno="218" x-resolution="1280x720" tvg-id="efir-nationalgeographicen" tvg-name="National Geographic (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Природа и наука • EN",National Geographic (EN) • резерв 1
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+#EXTINF:-1 tvg-chno="216" x-resolution="1280x720" tvg-id="efir-natgeowilden" tvg-name="Nat Geo Wild (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Природа и наука • EN",Nat Geo Wild (EN) • резерв 1
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+#EXTINF:-1 tvg-chno="217" x-resolution="1280x720" tvg-id="efir-nationalgeographicen" tvg-name="National Geographic (EN)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="Природа и наука • EN",National Geographic (EN) • резерв 1
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8

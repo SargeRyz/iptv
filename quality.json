@@ -2364,12 +2364,8 @@
     "eligible": true
   },
   "https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
-    "eligible": true
+    "error": "HTTP 404",
+    "eligible": false
   },
   "https://59ec5453559f0.streamlock.net/energytvDJ/smil:VIVALIVETV/index.m3u8": {
     "height": 1080,
@@ -2545,7 +2541,7 @@
   },
   "https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8": {
     "height": 480,
-    "width": 854,
+    "width": 640,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -2560,7 +2556,11 @@
     "eligible": true
   },
   "https://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8": {
-    "error": "HTTP 404",
+    "height": 576,
+    "width": 1024,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive",
     "eligible": false
   },
   "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8": {
@@ -2636,8 +2636,8 @@
     "eligible": true
   },
   "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8": {
-    "height": 360,
-    "width": 480,
+    "height": 480,
+    "width": 632,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -3196,7 +3196,7 @@
     "width": 720,
     "video": "mpeg2video",
     "audio": "mp2",
-    "scan": "progressive",
+    "scan": "tt",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8": {
@@ -3304,8 +3304,8 @@
     "eligible": true
   },
   "http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -3344,8 +3344,8 @@
     "eligible": true
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -3360,24 +3360,24 @@
     "eligible": true
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
     "eligible": true
   },
   "http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
     "eligible": true
   },
   "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
