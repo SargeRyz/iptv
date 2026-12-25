@@ -20,11 +20,7 @@
     "eligible": true
   },
   "https://flussonic.mkpnet.ru/tv-d696bdfd6a0e4373/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://cdn-dvr.ntv.ru/ntv0_hd/tracks-v1a1/mono.ts.m3u8": {
@@ -68,11 +64,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-1bc5d712ea5ace74/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8": {
@@ -92,11 +84,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-111deaa2142146ee/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8": {
@@ -228,11 +216,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-6c5b49dbcf811fc6/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8": {
@@ -480,11 +464,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://tv.mediacdn.ru/live/solntse/playlist.m3u8": {
@@ -500,11 +480,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
+    "error": "connection failed",
     "eligible": false
   },
   "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8": {
@@ -680,11 +656,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-55c94e838b306657/tracks-v1a1/mono.ts.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8": {
@@ -696,11 +668,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-c922a9201f5073f8/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8": {
@@ -968,19 +936,11 @@
     "eligible": true
   },
   "https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8": {
@@ -996,11 +956,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-a5ff8c7a86c8b951/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8": {
@@ -1008,11 +964,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-22ed9087cd194d2b/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8": {
@@ -1024,11 +976,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-44dfec2799c5738e/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://185.23.80.23:8080/REN/index.m3u8": {
@@ -1044,19 +992,11 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8": {
@@ -1064,11 +1004,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8": {
@@ -1092,11 +1028,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8": {
@@ -1104,11 +1036,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-2e0a7cc949958b60/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4/variant.m3u8": {
@@ -1116,11 +1044,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-5f6d3cfda1af8989/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8": {
@@ -1128,11 +1052,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-b9f0884f9a81b8c6/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_U/variant.m3u8": {
@@ -1144,11 +1064,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-3b21847ece4b1c19/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
+    "error": "connection failed",
     "eligible": false
   },
   "http://178.134.1.158:8081/U/index.m3u8": {
@@ -1164,11 +1080,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-17540fb90079a865/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://185.23.80.23:8080/2x2/index.m3u8": {
@@ -1248,11 +1160,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-3c6edc849aea7c07/video.m3u8": {
-    "height": 480,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
+    "error": "connection failed",
     "eligible": false
   },
   "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8": {
@@ -1376,11 +1284,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-86cc4bfff941b275/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://tvoetv.space/tvoetv/index.m3u8": {
@@ -1532,12 +1436,8 @@
     "eligible": true
   },
   "https://flussonic.mkpnet.ru/tv-d5d21f78cdf69c47/video.m3u8": {
-    "height": 720,
-    "width": 1280,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8": {
     "height": 1080,
@@ -1552,12 +1452,8 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8": {
     "height": 1080,
@@ -1608,11 +1504,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-6683d71aa818d0a0/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
+    "error": "connection failed",
     "eligible": false
   },
   "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8": {
@@ -2068,12 +1960,8 @@
     "eligible": true
   },
   "https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
-    "eligible": true
+    "error": "HTTP 503",
+    "eligible": false
   },
   "https://ulytau.tv/hls/master.m3u8": {
     "height": 720,
@@ -2584,8 +2472,12 @@
     "eligible": true
   },
   "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8": {
-    "error": "HTTP 503",
-    "eligible": false
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive",
+    "eligible": true
   },
   "https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8": {
     "height": 1080,
@@ -2936,11 +2828,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
+    "error": "connection failed",
     "eligible": false
   },
   "http://178.134.1.158:8081/viasatexplor/index.m3u8": {
@@ -2952,11 +2840,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
+    "error": "connection failed",
     "eligible": false
   },
   "http://178.134.1.158:8081/viasathistory/index.m3u8": {
@@ -3008,11 +2892,7 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://vod.tuva.ru/myplanet/index.m3u8": {
@@ -3040,43 +2920,23 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-a651b413f5cb4c44/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://178.134.1.158:8081/mosfilm/index.m3u8": {
@@ -3088,43 +2948,23 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://178.134.1.158:8081/TVXXI/index.m3u8": {
@@ -3160,35 +3000,19 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-66968914d630446e/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://178.134.1.158:8081/viasatsport/index.m3u8": {
@@ -3196,39 +3020,23 @@
     "width": 720,
     "video": "mpeg2video",
     "audio": "mp2",
-    "scan": "progressive",
+    "scan": "tt",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-9dda1dd9d740a9a4/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-1bfac9df3d938c1f/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-ee3651e1e7ce5cbf/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8": {
@@ -3240,19 +3048,11 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-6db4f59c21aec361/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-e3d23fc7511b5fcd/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://178.134.1.158:8081/BRIDGE/index.m3u8": {
@@ -3272,27 +3072,15 @@
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-297099e2d5179304/video.m3u8": {
-    "height": 576,
-    "width": 720,
-    "video": "h264",
-    "audio": "mp2",
-    "scan": "tt",
+    "error": "connection failed",
     "eligible": false
   },
   "http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8": {
