@@ -100,8 +100,8 @@
     "eligible": false
   },
   "https://tvc-hls.cdnvideo.ru/tvc-res/smil:vd9221.smil/playlist.m3u8": {
-    "height": 404,
-    "width": 720,
+    "height": 480,
+    "width": 854,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -172,8 +172,12 @@
     "eligible": true
   },
   "https://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8": {
-    "error": "HTTP 503",
-    "eligible": false
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive",
+    "eligible": true
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8": {
     "error": "closed",
@@ -472,7 +476,7 @@
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8": {
-    "error": "closed",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8": {
@@ -492,7 +496,7 @@
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8": {
-    "error": "closed",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8": {
@@ -852,12 +856,8 @@
     "eligible": false
   },
   "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
-    "eligible": true
+    "error": "HTTP 503",
+    "eligible": false
   },
   "https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8": {
     "height": 720,
@@ -1080,11 +1080,11 @@
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8": {
-    "error": "closed",
+    "error": "connection failed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8": {
-    "error": "closed",
+    "error": "connection failed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8": {
@@ -1176,8 +1176,8 @@
     "eligible": true
   },
   "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -1328,7 +1328,7 @@
     "eligible": true
   },
   "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/playlist.m3u8": {
-    "error": "HTTP 503",
+    "error": "connection failed",
     "eligible": false
   },
   "https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8": {
@@ -1344,7 +1344,7 @@
     "eligible": false
   },
   "https://rutvkids.ru/live/efir/index.m3u8": {
-    "error": "HTTP 403",
+    "error": "connection failed",
     "eligible": false
   },
   "https://cdn.ntv.ru/unknown_russia/playlist.m3u8": {
@@ -2060,8 +2060,12 @@
     "eligible": true
   },
   "https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8": {
-    "error": "HTTP 503",
-    "eligible": false
+    "height": 720,
+    "width": 1280,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive",
+    "eligible": true
   },
   "https://ulytau.tv/hls/master.m3u8": {
     "height": 720,
@@ -2108,16 +2112,16 @@
     "eligible": true
   },
   "https://c4635.cdn.xsg.ge/c4635/TVFormula/index.m3u8": {
-    "height": 1080,
-    "width": 1350,
+    "height": 540,
+    "width": 960,
     "video": "h264",
-    "audio": "aac",
+    "audio": null,
     "scan": "progressive",
-    "eligible": true
+    "eligible": false
   },
   "https://tv.cdn.xsg.ge/imedihd/index.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -2148,8 +2152,12 @@
     "eligible": true
   },
   "https://rtmp.baku.tv/hls/bakutv.m3u8": {
-    "error": "HTTP 403",
-    "eligible": false
+    "height": 1080,
+    "width": 1920,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive",
+    "eligible": true
   },
   "https://stream.ftv.az/live/ftv.m3u8": {
     "height": 720,
@@ -2348,8 +2356,8 @@
     "eligible": true
   },
   "https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -2624,12 +2632,12 @@
     "eligible": true
   },
   "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8": {
-    "height": 480,
-    "width": 632,
+    "height": 720,
+    "width": 1280,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
-    "eligible": false
+    "eligible": true
   },
   "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8": {
     "height": 1080,
@@ -2868,8 +2876,8 @@
     "eligible": true
   },
   "https://tv-trtworld.medya.trt.com.tr/master.m3u8": {
-    "height": 1440,
-    "width": 2560,
+    "height": 1080,
+    "width": 1920,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
@@ -2968,7 +2976,7 @@
     "width": 720,
     "video": "mpeg2video",
     "audio": "mp2",
-    "scan": "tt",
+    "scan": "progressive",
     "eligible": false
   },
   "http://185.23.80.23:8080/NANO_HD/index.m3u8": {
@@ -3008,7 +3016,7 @@
     "width": 720,
     "video": "mpeg2video",
     "audio": "mp2",
-    "scan": "progressive",
+    "scan": "tt",
     "eligible": false
   },
   "http://178.134.1.158:8081/t24/index.m3u8": {
