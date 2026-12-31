@@ -476,7 +476,7 @@
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8": {
-    "error": "connection failed",
+    "error": "closed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-132f51b35b47b897/video.m3u8": {
@@ -496,7 +496,7 @@
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY/variant.m3u8": {
-    "error": "connection failed",
+    "error": "closed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-ac43800065b9b1b7/video.m3u8": {
@@ -1080,11 +1080,11 @@
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8": {
-    "error": "connection failed",
+    "error": "closed",
     "eligible": false
   },
   "https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8": {
-    "error": "connection failed",
+    "error": "closed",
     "eligible": false
   },
   "https://flussonic.mkpnet.ru/tv-cf5a26a180f402ef/video.m3u8": {
@@ -1328,7 +1328,7 @@
     "eligible": true
   },
   "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-02.smil/playlist.m3u8": {
-    "error": "connection failed",
+    "error": "HTTP 503",
     "eligible": false
   },
   "https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8": {
@@ -1344,7 +1344,7 @@
     "eligible": false
   },
   "https://rutvkids.ru/live/efir/index.m3u8": {
-    "error": "connection failed",
+    "error": "HTTP 403",
     "eligible": false
   },
   "https://cdn.ntv.ru/unknown_russia/playlist.m3u8": {
@@ -1620,7 +1620,11 @@
     "eligible": true
   },
   "https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/index.m3u8": {
-    "error": "HTTP 403",
+    "height": 404,
+    "width": 720,
+    "video": "h264",
+    "audio": "aac",
+    "scan": "progressive",
     "eligible": false
   },
   "https://bsttv.bonus-tv.ru/cdn/kurai/index.m3u8": {
@@ -2060,12 +2064,12 @@
     "eligible": true
   },
   "https://live-tdk42kz.cdnvideo.ru/tdk42kz/tdk42kz_720.smil/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 600,
+    "width": 1066,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
-    "eligible": true
+    "eligible": false
   },
   "https://ulytau.tv/hls/master.m3u8": {
     "height": 720,
@@ -2120,12 +2124,8 @@
     "eligible": false
   },
   "https://tv.cdn.xsg.ge/imedihd/index.m3u8": {
-    "height": 1080,
-    "width": 1920,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
-    "eligible": true
+    "error": "HTTP 404",
+    "eligible": false
   },
   "https://live.palitranews.ge/hls/palitratv/index.m3u8": {
     "height": 480,
@@ -2528,12 +2528,8 @@
     "eligible": false
   },
   "https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
-    "eligible": true
+    "error": "HTTP 403",
+    "eligible": false
   },
   "https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8": {
     "height": 720,
@@ -2576,12 +2572,8 @@
     "eligible": true
   },
   "https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8": {
-    "height": 720,
-    "width": 1280,
-    "video": "h264",
-    "audio": "aac",
-    "scan": "progressive",
-    "eligible": true
+    "error": "connection failed",
+    "eligible": false
   },
   "https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8": {
     "height": 1080,
@@ -2632,12 +2624,12 @@
     "eligible": true
   },
   "https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8": {
-    "height": 720,
-    "width": 1280,
+    "height": 360,
+    "width": 480,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
-    "eligible": true
+    "eligible": false
   },
   "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV1080p.m3u8": {
     "height": 1080,
@@ -2976,7 +2968,7 @@
     "width": 720,
     "video": "mpeg2video",
     "audio": "mp2",
-    "scan": "progressive",
+    "scan": "tt",
     "eligible": false
   },
   "http://185.23.80.23:8080/NANO_HD/index.m3u8": {
@@ -3340,8 +3332,8 @@
     "eligible": false
   },
   "http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8": {
-    "height": 1080,
-    "width": 1920,
+    "height": 720,
+    "width": 1280,
     "video": "h264",
     "audio": "aac",
     "scan": "progressive",
