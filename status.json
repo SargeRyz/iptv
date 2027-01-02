@@ -1,12 +1,12 @@
 {
   "source": "GitHub Actions",
-  "checked": "2027-01-01T09:44:16.698Z",
+  "checked": "2027-01-02T09:06:14.524Z",
   "minWidth": 1280,
   "minHeight": 720,
-  "channels": 215,
-  "available": 215,
+  "channels": 216,
+  "available": 216,
   "streams": 476,
-  "passed": 248,
+  "passed": 249,
   "withBackups": 29,
   "backupStreams": 33,
   "logos": 155,
@@ -15,7 +15,8 @@
   "nature": 11,
   "resolution": {
     "720": 75,
-    "1080": 140
+    "1080": 140,
+    "1440": 1
   },
   "belowMinimum": [
     "ТВ Центр",
@@ -59,6 +60,7 @@
     "Рика ТВ",
     "Formula",
     "Palitra News",
+    "Now Music AZ",
     "Retro Music TV",
     "Classic Cinema",
     "viju Nature",
@@ -83,6 +85,7 @@
     "Baby Time",
     "Gulli Girl",
     "TiJi",
+    "Мультиландия",
     "СуперГерои",
     "viju+ Sport",
     "Extreme Sports",
@@ -153,14 +156,11 @@
     "Qyzylorda",
     "Saryarqa",
     "ТСВ",
-    "Baku TV",
     "Ictimai TV",
     "Xezer TV",
     "Vevo Reggaeton & TrapHD",
     "KN Music TV",
-    "Ulduz Music AZ",
     "Travel & Food TV",
-    "Мультиландия",
     "Investigation Discovery (EN)",
     "Travel Channel (EN)"
   ],
